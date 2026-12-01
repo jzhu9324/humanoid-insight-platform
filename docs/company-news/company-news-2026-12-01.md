@@ -6,411 +6,328 @@ type: company-news
 
 # 人形机器人公司动态 - 2026-12-01
 
-本期收录 7 家公司的 56 条动态。
+本期收录 7 家公司的 59 条动态。
 
 ## Tesla
 
-### Elon Musk Says Tesla Will ‘Probably Rent’ Optimus Robots 5x More Productive Than Humans Since They Never - Benzinga
+### Elon Musk Says Tesla's AI5 Chips Are Headed for Optimus. That's a Bigger Deal for Shareholders Than It Sounds. - The Motley Fool
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMikwJBVV95cUxNeVFnRGlxYnp0TTBQcF8zYUpaUTJvdjFpdTZ5dE5xUjlObUgzZWUxSnZwSWJWUDZadXdsU2tzVVdCLVdvV291TFIyZjJpX2RiLTJyWTVST3BLWnZVVlhTSERTTzh1REc4Z2V6bE1PajB2aHdaR1J2Wm9BMTl6T183NEI0ejZIZ2QybHBZSFp0UTd5ekl1WVFHekNnSUY5OEVqZmxiVkpuOXA5QnlHWVF1MFBBOU1qSHA5UjllazB1VmZpZ01Ya3FKaFU2RjRWUTUxMlo1SkRZaVdUajdlandfMHh3ZzVLT0RVZFpuZlJfQ2lGZWIwWXBIT3RONDVReW1FMU9vTnQzbktVT3VQblNmUnk1TQ?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPczBFaE01emFXTGhDYzdtOVNNemdlMkJfbzBLSXA1TkNNQVlFU01yU1I0SEdvWUxqeUc2ejl2TlIyLUhvcWxGbUVuaWJMV1FzNTduSFlrMzJEMFNiNkhJX3p6VTYxMTlOcE9vbkJwUk1mZnoxcG9lWW82b0Q4ZVdfMUg5R1BPeDhtQ1JXX3hJUHBSZU83bkRTZzB0aV9YZjJVVHpKUElNQ0Utczlpal9OU2xlNWVteFlna0wza2dmbEpnZjhtQ1p0M1AtX2o3cGlkSHpGUzM2RlJVVWdlTmlobnllYw?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMikwJBVV95cUxNeVFnRGlxYnp0TTBQcF8zYUpaUTJvdjFpdTZ5dE5xUjlObUgzZWUxSnZwSWJWUDZadXdsU2tzVVdCLVdvV291TFIyZjJpX2RiLTJyWTVST3BLWnZVVlhTSERTTzh1REc4Z2V6bE1Paj
+<a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxPczBFaE01emFXTGhDYzdtOVNNemdlMkJfbzBLSXA1TkNNQVlFU01yU1I0SEdvWUxqeUc2ejl2TlIyLUhvcWxGbUVuaWJMV1FzNTduSFlrMzJEMFNiNkhJX3p6VTYxMTlOcE9vbkJwUk
 
 ---
 
-### Elon Musk Says Tesla's AI5 Chips Are Headed for Optimus. That's a Bigger Deal for Shareholders Than It Sounds. - Yahoo Finance
+### Can Tesla’s Robots Save The AI Trade In 2027? - Trefis
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZWpWTTA3cW85aS1JODFOZUU1TWdFNGdMcEVQcEY3WUxxX3BVcmoxemxDd1VzLWNGaFpybFExQW94ZlRfYUQ1SGpiTmpBZDRVeG9XU25YN3lpbWEtNS0xaUJfR2lTOFNxSG5ZRjdtd1I5V1J4Zm9QUktGZG0ycFJhSnlsTGZQUlloeUYzdzNVeno3aVMxZ1U3MUhSVXg2dHFIeGJuQXM0ZGo?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZWpWTTA3cW85aS1JODFOZUU1TWdFNGdMcEVQcEY3WUxxX3BVcmoxemxDd1VzLWNGaFpybFExQW94ZlRfYUQ1SGpiTmpBZDRVeG9XU25YN3lpbWEtNS0xaUJfR2lTOFNxSG5ZRjdtd1
+
+---
+
+### Tesla Rival XPeng’s $45,000 Humanoid Robot Could Deliver Nearly 4X the Profit Margin of Its Cars, Says CE - Benzinga
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMipwJBVV95cUxOdDZ3WDBYX1FGcWo0RHlTWGlob2FoQ3NsQmFKQzYxZzNaN3dlVTRaNjQ1eGxWYXZkbjVYY0ZuQzRZb1ZHUXBTZHNzRUoxQWV1NzBFZGg1NWZSWl9SSTZxMVJndXl0cHdXVGZoZHRqVHE3MUw0UU1CQ1UzOG1qNmZmdUtkY2RTU09rNXBGRF9sYWotRWRwNWxmZVd2WG40b0JWYkwxYmI4UElvak1IdG9IeE9lQ2JwSEJDcFZFRzdhWWF1SjhUbVhzVWpwMzRNbnVaa3plTlpmQnJCcmh1ZkFabW0xMEJ1dGczZEhib2ZRMWR0Vlg4Q3htSHpBVFRaS3ZPcF9Hb09LRzk1SzFDV0d2U252VHhVWTV2RW9ac0RZclQzNEZJelZn?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMipwJBVV95cUxOdDZ3WDBYX1FGcWo0RHlTWGlob2FoQ3NsQmFKQzYxZzNaN3dlVTRaNjQ1eGxWYXZkbjVYY0ZuQzRZb1ZHUXBTZHNzRUoxQWV1NzBFZGg1NWZSWl9SSTZxMVJndXl0cHdXVGZoZHRqVH
+
+---
+
+### Tesla plans EMAG acquisition as EU prepares vote on assisted-driving system - internationalfinance.com
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlNiajFma1JMVjBJM0ZwbWd5a05Pa2d3dWZTcGhWYzAzUTU4a0I4djIxYjNCak45emluSHZVTkt5a3lKWXhpQWxuQTdHZXd1Q0R1UnJROVhWbnBPTlZhcWFxSXFRM0RBUFFrYzlnaEZWeno0Vm9UaW9tb1l5RHVvRFZ3SHljNGJmTmk1X2V0Z2RkdDBKWUtWa1pmN0ZUdnFiMmlvSE1FN2RpcHYwZVRieDB0N2YxcFE5MHdB?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlNiajFma1JMVjBJM0ZwbWd5a05Pa2d3dWZTcGhWYzAzUTU4a0I4djIxYjNCak45emluSHZVTkt5a3lKWXhpQWxuQTdHZXd1Q0R1UnJROVhWbnBPTlZhcWFxSXFRM0RBUFFrYzlnaE
+
+---
+
+### China’s new export rules may block US access to robotics hardware - Ars Technica
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTEzdjdTeGFFS0lKMVFFNXNtRnVLTzZEdjcxUl9aMFUtdlF6b1FBSEtYSWRuVVRNUjV0MFNib0JYNXVwTkY2eEJzVE9qdXppM28yMUU5MGFPQmRHd0dzZVZyVm44S1NtZS05OGJXbjdLNlBSQ1hXMUJrcGZ2V1FfX1l3ZVMwVWhwUXE4MjEwa1JISFU?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2ZuWS1pWFpySHZuWDZhR1JPdG1pdEhuODF4V2hfSTBJNXMwSEtBRFBLcThjSkVaa19jQTUzQVJXLTFiZkF1ODRZTEdTR0REX2hEV2pqMlFNR2UyeGliNDk4dXB6dXgzbGZVQjhnUko5andYM1hlNlZEZXZxUjFlMUk2TGRsTEhIYll1bU5GZDVVTm5GYUo1M2wwZXRDei1ub3p6cy1KMjY?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTEzdjdTeGFFS0lKMVFFNXNtRnVLTzZEdjcxUl9aMFUtdlF6b1FBSEtYSWRuVVRNUjV0MFNib0JYNXVwTkY2eEJzVE9qdXppM28yMUU5MGFPQmRHd0dzZVZyVm44S1NtZS05OGJXbj
+<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2ZuWS1pWFpySHZuWDZhR1JPdG1pdEhuODF4V2hfSTBJNXMwSEtBRFBLcThjSkVaa19jQTUzQVJXLTFiZkF1ODRZTEdTR0REX2hEV2pqMlFNR2UyeGliNDk4dXB6dXgzbGZVQjhnUk
 
 ---
 
-### Tesla Optimus to Appear at Humanoids Summit Along With FSD Demo Drives - Drive Tesla Canada
+### Tesla plans AI5 chips for Optimus robots, boosting power and production potential by 2027. - Pluang
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMickFVX3lxTE04alE1TktmcC1TeU9Qb3VsVmR5YVhheFlTQXgzZ3dHbTI2RkFCbHNiUFlBZjdBczhfbmFZZVZVN2stVzZUYXBHVHpubTdYYnpoaHJsM1h5aDBnN1lINzJoWGVPdm1qNll1WURRV2JJTTk2UQ?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlViQ3Ywd185c1BaYWlIUURZSUFMN0g4RGxTQV81RnBNRHJaaG5aWG5VbEFPVGdyRElnUU1QZEhnQmsyVEI0VUN0MXJ6NWROdU9ENkU0bGJNeXV2X19FZTh3cFlKLWZrV0lVam9OMmV4TnlqY3Z3NFVOeUc5al9wMGRoMlNZUTJHMkE?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMickFVX3lxTE04alE1TktmcC1TeU9Qb3VsVmR5YVhheFlTQXgzZ3dHbTI2RkFCbHNiUFlBZjdBczhfbmFZZVZVN2stVzZUYXBHVHpubTdYYnpoaHJsM1h5aDBnN1lINzJoWGVPdm1qNll1WURRV2JJTT
-
----
-
-### Tesla Optimus Aims for 1M Robots a Year, $20,000 Target - shattered.io
-
-**发布日期**: 2026-11-28
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2g0ZDgxS29SYmR0QmpqNUNZNnBmdzgyYzlYbWJucXFmekRvOThpTmU3a0M1a0lwRm9UMGRnNEhoYURRTUhZeldUdFpWc2JkX3RCS1oxd2VKVWlUMDI2dXBCUzN4aURuOWtXWHRTZUh6cDZqRVIzeUpPS1F6dUN3cEl1WVJuZ1ROYnc?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2g0ZDgxS29SYmR0QmpqNUNZNnBmdzgyYzlYbWJucXFmekRvOThpTmU3a0M1a0lwRm9UMGRnNEhoYURRTUhZeldUdFpWc2JkX3RCS1oxd2VKVWlUMDI2dXBCUzN4aURuOWtXWHRTZU
+<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlViQ3Ywd185c1BaYWlIUURZSUFMN0g4RGxTQV81RnBNRHJaaG5aWG5VbEFPVGdyRElnUU1QZEhnQmsyVEI0VUN0MXJ6NWROdU9ENkU0bGJNeXV2X19FZTh3cFlKLWZrV0lVam9OMm
 
 ---
 
-### Third-Generation Optimus Set for Debut This Week; 46 China A-Share Humanoid Robot Stocks Hit Limit-Up - BigGo Finance
+### Tesla plans AI5 chips for Optimus robots, boosting power and production at Fremont by 2027. - Pluang
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE5XenNJaVBKTkNySHFpV2NFakVaQ1RDbmhyY0hxSF9sc2I2amhhY0ZScnJBUmR5TWl0TzFwUDRMTk1RSXdPSHJYclFCYy1HMnB0djY4YUVSY0c5LXBWbGVuNnNLQXBCUUdLMjlkQlVrSzdiTTk2eWc?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTRCX09SRG9ncFdEdF9wSVpKZzBDYW8wZmN5aXdEWlNTVXcyTnR4QjZtMXd6TmQ4UXVraHdsazJoWjVBUkl6RVpmZFowbl9ZMXV5VGZ3bHF0U051UlhxblBjMENTMUtTYTVITGNsMzlxNUlnYWV5dGZNRFJIcE1IbUZ3?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5XenNJaVBKTkNySHFpV2NFakVaQ1RDbmhyY0hxSF9sc2I2amhhY0ZScnJBUmR5TWl0TzFwUDRMTk1RSXdPSHJYclFCYy1HMnB0djY4YUVSY0c5LXBWbGVuNnNLQXBCUUdLMjlkQlVrSz
+<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTRCX09SRG9ncFdEdF9wSVpKZzBDYW8wZmN5aXdEWlNTVXcyTnR4QjZtMXd6TmQ4UXVraHdsazJoWjVBUkl6RVpmZFowbl9ZMXV5VGZ3bHF0U051UlhxblBjMENTMUtTYTVITGNsMz
 
 ---
 
-### Tesla expects AI5 chip volume production by April 2027 as Optimus gets priority - Crypto Briefing
+### Optimus Gen 3 Expected to Debut at Silicon Valley Robotics Summit, Tesla Shares Could Rise Another 10% - TradingKey
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMibkFVX3lxTE04N0dpTUo5RjdVWExLaGNuOUxsNTZYNzJ5dFBRNkE0TG9jX1gzVzF4MzZtYWVQUm94eWpEOEJ5OE1lZ3czOWhCdjVKclpZMjM2MU4xeXUzMW8wWG1KZFl6Yk1QNVExbTZfTVQ1M0F3?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWFlLNlotOVRJVmxxeWN0Vm1FNzN1MjZGdjZZZ1ZlWGtBeXB6VVVqNUtodDhWaWNqbkQtSVY5SkNZQUxqSnd2SndnTXc3MHBCUXhfU2ZCelRlTG1teUdaXzNHLXdQRHhKenJtMnZORF9SM0F5WXRIVkxpaTRXY1FhZjhrVnhsNTd1NV9oSUVKZjlSYV9iOWptRWd6QXBKcWFFeXc?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE04N0dpTUo5RjdVWExLaGNuOUxsNTZYNzJ5dFBRNkE0TG9jX1gzVzF4MzZtYWVQUm94eWpEOEJ5OE1lZ3czOWhCdjVKclpZMjM2MU4xeXUzMW8wWG1KZFl6Yk1QNVExbTZfTVQ1M0F3?o
+<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPWFlLNlotOVRJVmxxeWN0Vm1FNzN1MjZGdjZZZ1ZlWGtBeXB6VVVqNUtodDhWaWNqbkQtSVY5SkNZQUxqSnd2SndnTXc3MHBCUXhfU2ZCelRlTG1teUdaXzNHLXdQRHhKenJtMnZORF
 
 ---
 
-### Key facts: Optimus chores forecast; SpaceX ties risk dilution - TradingView
+### Tesla plans to acquire German machine maker EMA... - Pluang
+
+**发布日期**: 2026-11-27
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkxOdmxkdnNqZXVKOTdHU29za1JBOUVuSmYzUlZxMENTUTBNN3lTWWljbXlmcnFoVWhzTkdjYW1oYWhqbm0wby1QQjdaZGdkVGRHeWJKWkNLTVJsZXBIUjgtZDk2djJITTJfSnUzYkVma2wwUTBicHlNWXpxSG1yNFNpSjB4NnlwTXpsdlZxb3NHSVRQbkl3YTBMX09nVFJO?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkxOdmxkdnNqZXVKOTdHU29za1JBOUVuSmYzUlZxMENTUTBNN3lTWWljbXlmcnFoVWhzTkdjYW1oYWhqbm0wby1QQjdaZGdkVGRHeWJKWkNLTVJsZXBIUjgtZDk2djJITTJfSnUzYk
+
+---
+
+### Elon Musk tells Tesla investors there is ‘only one way’ to eliminate poverty - TheStreet
+
+**发布日期**: 2026-11-25
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVW45ZGFNa25sNXNYQmhJb29ORk5tN2ZwQXhNVDFWX3JuSDhmbmZVTnZ4QkpPTU95RmdjdV9sb205NEhTQlV0cjc4dnc5SGFJM1dHcWJ4MEUweGlYR1E3cGt1YTE1cDU0Y2FIVnk2SUxUWjhhTi1OaGJrY2pSX05zWVpBcXd1UXVhbHpEUnhlSEM3dDZacllzb19Ob0J4QzJmdnFZQW5ZbXI?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVW45ZGFNa25sNXNYQmhJb29ORk5tN2ZwQXhNVDFWX3JuSDhmbmZVTnZ4QkpPTU95RmdjdV9sb205NEhTQlV0cjc4dnc5SGFJM1dHcWJ4MEUweGlYR1E3cGt1YTE1cDU0Y2FIVnk2SU
+
+---
+
+### Elon Musk Plans to Livestream Diablo IV With Tesla’s Groktimus - TeslaNorth.com
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxPWEh3RUc3ZTF1OVBwRTBwWmluMnhKREticGgzWWdGYjBpdVI3endWbHNtWGRhN294YmFtM2ZFTFkzZFNBOFAxZ295TzVNVzMwbDBXTVM5d0IwMzlzSzIyS3F6bG4zX1JrS0E5ZTdIUFdYMlAxdlJJbXlKbXBPaDh1X3BIWWVfeVBNWXNXMndISlktbk1uQ19lc215dzc0d2x1dVpka2ZRa00taUtpTjdmUENSc1NabXJORzlnVmRR?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMie0FVX3lxTE05d3ZmSnFkMXptbE5RNXZhamtkRUlWMUpjaFdLWVlIb2gyZUJsdzFEOEZkNlo3QUlKVUU1R1lwZDhnVDczZlB5SlRldnpWN2hQSE8yMllLajFUWVp6TkZ6ZDlqTTBqcktoU1pRQWd4RTV2LUhXdUtHcTRIWQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPWEh3RUc3ZTF1OVBwRTBwWmluMnhKREticGgzWWdGYjBpdVI3endWbHNtWGRhN294YmFtM2ZFTFkzZFNBOFAxZ295TzVNVzMwbDBXTVM5d0IwMzlzSzIyS3F6bG4zX1JrS0E5ZTdIUF
+<a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE05d3ZmSnFkMXptbE5RNXZhamtkRUlWMUpjaFdLWVlIb2gyZUJsdzFEOEZkNlo3QUlKVUU1R1lwZDhnVDczZlB5SlRldnpWN2hQSE8yMllLajFUWVp6TkZ6ZDlqTTBqcktoU1pRQWd4RT
 
 ---
 
-### Tesla Targets April 2027 AI5 Production For Optimus Robots - Dataconomy
+### Tesla Moves to Buy German Robotics Manufacturer - Not a Tesla App
+
+**发布日期**: 2026-11-27
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMnpQbW1pYzUteW9Lbl8zXzRwV1paM2FmQVZnMGZNdDVtZ3plVW5FbE1HUndFc1FiOVduMjZvVjNjTGNveGdsQkI4bjkyVEowcFplYXlXLVFDVnk2TnB5NWpUdUtadUZ2ZVM4OWJBQ2Yzbjg1ZjlXb3pheE9iR2tVdXM3ZmpWcTlEc3JYUzdpcw?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQMnpQbW1pYzUteW9Lbl8zXzRwV1paM2FmQVZnMGZNdDVtZ3plVW5FbE1HUndFc1FiOVduMjZvVjNjTGNveGdsQkI4bjkyVEowcFplYXlXLVFDVnk2TnB5NWpUdUtadUZ2ZVM4OWJBQ2
+
+---
+
+### Musk Says Tesla Will Likely Rent Optimus Robots - Wisevoter
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkI2akF0NkdORlBoZk91ZWN1bHhnT3o3VkhTMHlXU3lnS2h3OGE4bmkyaGducTl4djZVcEd2Y1gzSk9Oc29XeUFFMlBxNU8ydEVkR0l5RG42SThodVdicEd4WjlWLVk4c0lUOFNLaUlOZDFHVlpXOWpxOHpTRWJZOEhabnBETmVTNWdOUGdmNXQxbGpKLTJ6LQ?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMifEFVX3lxTE5pMGxjRkVVYjhkQzg0Ty1MN0twWkllVVMxWjBibHY0SHUxUnQyTWtwN3FZdGJKM2JOd3IxR2ZmVjJlTVV4Y1ZFclM0U1BtVlNrNWpHaUl0S0hIZmw5aXRmSGtQZzVHNVBsUmFvQTJVaENndDdsRWhWNmZ6dlM?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkI2akF0NkdORlBoZk91ZWN1bHhnT3o3VkhTMHlXU3lnS2h3OGE4bmkyaGducTl4djZVcEd2Y1gzSk9Oc29XeUFFMlBxNU8ydEVkR0l5RG42SThodVdicEd4WjlWLVk4c0lUOFNLaU
-
----
-
-### Tesla AI5 Volume Target: April 2027, Optimus First - shattered.io
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaG1XUkdHWFlzSnltMHlMWGxhcXhuWGdOdERpa1kxZEtMRVBleXZ3SnllSURCaDNEY29sNENoVlhTcWt1NVBFLU45SEtsS21NbDhreE5yaC1zODhfRGo5MXFubHp4cHY0UHFxYUFGdU5faFFCSmdIRnlHMHRwaFZaSjVFRGhETnlyMVhLTg?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPaG1XUkdHWFlzSnltMHlMWGxhcXhuWGdOdERpa1kxZEtMRVBleXZ3SnllSURCaDNEY29sNENoVlhTcWt1NVBFLU45SEtsS21NbDhreE5yaC1zODhfRGo5MXFubHp4cHY0UHFxYUFGdU
+<a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE5pMGxjRkVVYjhkQzg0Ty1MN0twWkllVVMxWjBibHY0SHUxUnQyTWtwN3FZdGJKM2JOd3IxR2ZmVjJlTVV4Y1ZFclM0U1BtVlNrNWpHaUl0S0hIZmw5aXRmSGtQZzVHNVBsUmFvQTJVaE
 
 ---
 
-### Unitree Robots to Move Into Yijing Stores as Tesla Buys German Equipment Maker to Pave Way for Optimus Mass Production - BigGo Finance
+## Sanctuary AI
 
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE9LRHV2Zlc2RTdIOTg1d2VZbEdTOURWeVhxbEtTZEFCNGFrNVhGTjQxV192WVFXVlpsUVlpRDluRnc0R1I0dnZUMERfRko2QVI5V01rRWl0UHBsdTZ3bmZ0VWRmM0pwN0RCZmQ1VUw5eWhmcmN5YVE?oc=5)
+### Humanoid robots make debut in commercial property settings - The Globe and Mail
 
-<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9LRHV2Zlc2RTdIOTg1d2VZbEdTOURWeVhxbEtTZEFCNGFrNVhGTjQxV192WVFXVlpsUVlpRDluRnc0R1I0dnZUMERfRko2QVI5V01rRWl0UHBsdTZ3bmZ0VWRmM0pwN0RCZmQ1VUw5eW
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS2ZsOGliWm9RM24zQWlnNGc5YVkyNU1kYmo5Vl9OYTdXRkFaTHprOVNZcERYNUROa3dBRmJ3S3BFWWhpTVVjblJtNHFlY0FLaXY5Ny1TLVJvRkF1TmFfdG0xYzZvMkp5SjVxQ2VEd0hlZGFLejRKUUtHczhDZG1ERWVHcUwxMkxTYk1rVUFLQzFpTmZqRTFDZUZncjNMUGdxbkZQdFY2LWlIcHhBcVdLd3huYWgtSGJkd2pLckZiSWJSWnBzaTFJWkM0MGI2MXUxemRBZg?oc=5)
 
----
-
-## Boston Dynamics
-
-### Samsung plans to unveil its first humanoid robot at CES 2027: What we know so far - Firstpost
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeHZZWU5RVENRR0Rtc3BJQ3htZHVyakZYeUk5bnY1UEVDMGI3aFpRb0JUb3QtbXN4NWUxem1fbC1pcDNmZndoNXY0SWQ3MGFOUGNsNXNVcW1wU1ktWXdfMnN4QmtjSUFISVVhSGVkMGE5clQ2aWFiN1RqYlYzeGRDLU5JX2VTUTQ5RW15RjU4VXh2ZGs3WFFvZk9pNllpZFZuM3FKY2Ewa0RFcUc0ZFVnVWlybFBPRlZWMlRYV09zbjB2OFHSAcgBQVVfeXFMTlg1MmRPSnExb3pzQUpRMk1rQ0VTT3JnR3FkcnRGeVk2QU43a291d2hoUzl2blp2U2o3dVVuQXNKd0RLemVpQk1rdGU3SVhFb0xZUS1fX0RSN0x2VnU1Y3l6S29adC1haS1aeUl6cDFDczZDLVZrNUl5S2YzTzltVzB6eWVJSF9aVUdhOHVGVWRoOHV3blQ5ZG45aUQxR29iZHRSZmhWWnd4elY3UzN2OE9IU25zeWcwWnhzaXN5bDdhbDdkdEwtUkg?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeHZZWU5RVENRR0Rtc3BJQ3htZHVyakZYeUk5bnY1UEVDMGI3aFpRb0JUb3QtbXN4NWUxem1fbC1pcDNmZndoNXY0SWQ3MGFOUGNsNXNVcW1wU1ktWXdfMnN4QmtjSUFISVVhSGVkMG
-
----
-
-## Figure AI
-
-### PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens - Yahoo Finance UK
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTFtb0QtRmlZSEc5akp5QUdWLWZpTkFnNkQ1UHFhS19ScmJLa0Myd3dENlBjSGZKSjYwZnVZbkR6STRLWHlFNWUwRl81dHRCWVc4VURuR2tHd1VQZHVyaF95V3U2QVBBdzRFLVlPYkpXbXlKV1lJc1dZQ3VBMGZjOXFJVzNYbms?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTFtb0QtRmlZSEc5akp5QUdWLWZpTkFnNkQ1UHFhS19ScmJLa0Myd3dENlBjSGZKSjYwZnVZbkR6STRLWHlFNWUwRl81dHRCWVc4VURuR2tHd1VQZHVyaF95V3U2QVBBdzRFLVlPYk
-
----
-
-### Figure AI Fires Back at Musk With 41-Second Apple Demo - shattered.io
-
-**发布日期**: 2026-11-26
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3BwRmtaeERwMGFyT3YyNG91YnV2Q014QjduZ3pKUmRxeUxTTnpKdlN3Z21WbGlUekVRTUR6WnhvN2QyVkdJbU0zUDladHgtUExMU1ZzOFdlNnhKQkVIcVB2UzVtaVIxdFBucTVsemhSbkhyOExsYjJnSFN4MTZGXw?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3BwRmtaeERwMGFyT3YyNG91YnV2Q014QjduZ3pKUmRxeUxTTnpKdlN3Z21WbGlUekVRTUR6WnhvN2QyVkdJbU0zUDladHgtUExMU1ZzOFdlNnhKQkVIcVB2UzVtaVIxdFBucTVsem
-
----
-
-### Figure AI: Tesla rival counters Elon Musk’s robot criticism with an apple - Notebookcheck
-
-**发布日期**: 2026-11-26
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPellUM2JpSTJYSWo4ajhkcnRveXFoaUhuQW9JclpNTkpJVnU4VGdkNkNMeFFEb3VLTEVSWk1JQjFoU1BMTlMtTE92ekpqR0E2MFQ5eG5xQUw2N1Z5Q3JGZ0g3NFJ6S0YzWkFkQ0doNXlMQ3phcUJhMHdEeFpNTnJ6TGVFbFNNZmpScXJHRVJFbzlYXzlONDVMRXdzMlJHVDdwVUNndlpfci1SUF9TeHpVdkdoRGpIWGFC?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPellUM2JpSTJYSWo4ajhkcnRveXFoaUhuQW9JclpNTkpJVnU4VGdkNkNMeFFEb3VLTEVSWk1JQjFoU1BMTlMtTE92ekpqR0E2MFQ5eG5xQUw2N1Z5Q3JGZ0g3NFJ6S0YzWkFkQ0doNX
-
----
-
-### Samsung plans to unveil its first humanoid robot at CES 2027: What we know so far - شبكة تواصل الإخبارية
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aUzROdUEzRkNYTDBvekRVcHhucFBHNkZjc3VybnJfTG5rcWN1blVwUzU4ZDZsMk13cG8tUTJBSmY4cUtjZHFfUGF1QnVrdHhwcktZ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aUzROdUEzRkNYTDBvekRVcHhucFBHNkZjc3VybnJfTG5rcWN1blVwUzU4ZDZsMk13cG8tUTJBSmY4cUtjZHFfUGF1QnVrdHhwcktZ?oc=5" target="_blank">Samsung plans t
-
----
-
-### XPeng VLA 3.0 AI Adds Body-Control Layer for Cars and Robots but Omits Speed and Size - Tech Times
-
-**发布日期**: 2026-11-26
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWpfcm15ai1XRE5acG92eWthTGZxbjdSdnV4YktuYzVaNjZvNVVTa1JMdzBET2N3TzRqWF9ZVnZ4VE1PcVU2djJyTXNRSWZTSzUyZERHbDg4WE44RDFCZllvQ2pfc3k3bGlpS3RxVURzdFBkZzFIV1FuRmxYNmljNlNGajRlQWZHa2RtMHhOcWpucW1JVUoyVkpBTmQ1LU15TzcwWndwQmlwdXVOeE9yek1RRkRzbUIydjR3UUtwNUk?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWpfcm15ai1XRE5acG92eWthTGZxbjdSdnV4YktuYzVaNjZvNVVTa1JMdzBET2N3TzRqWF9ZVnZ4VE1PcVU2djJyTXNRSWZTSzUyZERHbDg4WE44RDFCZllvQ2pfc3k3bGlpS3RxVU
+<a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS2ZsOGliWm9RM24zQWlnNGc5YVkyNU1kYmo5Vl9OYTdXRkFaTHprOVNZcERYNUROa3dBRmJ3S3BFWWhpTVVjblJtNHFlY0FLaXY5Ny1TLVJvRkF1TmFfdG0xYzZvMkp5SjVxQ2VEd0
 
 ---
 
 ## Unitree Robotics
 
-### Samsung Plans CES Humanoid Robot Debut as Unitree Faces Pressure - www.tokenpost.com
+### China restricts exports of humanoid robots — and underlying tech - CNBC
 
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nSjFoc1NGVVNCVzdISjIyUFNBcUNpWjFTcFpJNFRmZnBnN3FNc3JHRlpJdnpaYUQzVjB4aWhUQkRHQkhSWmtPSkFiTTkzVG9hTGUzUmtXN3VxZVE?oc=5)
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE93b05sRm4tSjM1TFpkZUVJTThESnNya1NDSEF1VFZjTmhoVmdFS0NydllSSWVkWG9Nc2lfSmNMR2tTRjVPQzVrUXI1LTBreTBRaUx1YXU0MzRhSkljSUVLRktmZjZVN2tET2M1eTV5b3R5SlBjWEJyN3U2MGNPZ9IBgwFBVV95cUxOVUxpdmN4MGxvVmJXUWVMMlBBNlgtVmZaR21VUUNLTHZERE9wWnUwbktqdE5VOF9nNzRkdTdxZ3JxVC1jTXFYaTlzTzNqdUdrNWNMTE1ZcDY5SVRZRGpDM3hwX2ZrOUlfVENKSHJMekZ3WVlkU1lGMHlpVF9IN3dTS08xWQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nSjFoc1NGVVNCVzdISjIyUFNBcUNpWjFTcFpJNFRmZnBnN3FNc3JHRlpJdnpaYUQzVjB4aWhUQkRHQkhSWmtPSkFiTTkzVG9hTGUzUmtXN3VxZVE?oc=5" target="_blank">Sams
-
----
-
-### Unitree Embodied Avatar V3.0 Guardian Turns Human Motion Into Robot Action in Real-Time - TechEBlog -
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGktWmZJME5nTmh6UENjYk5uQVRXTm1nM1IteUw2cFd0MVR4THk5cmliZGk3Nmp0a2JmUTBIME83bV9pMDE1X0gycWNCeFJpMG5LOFN6LXRiR05HVzQ1RTVTekRfcEFCSENUWXBZQ3dBVTZMUGlaTi1QcWZIUm5qVFpNOXdBeXNJUHhNNExnbEwtVXJUcVhr?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGktWmZJME5nTmh6UENjYk5uQVRXTm1nM1IteUw2cFd0MVR4THk5cmliZGk3Nmp0a2JmUTBIME83bV9pMDE1X0gycWNCeFJpMG5LOFN6LXRiR05HVzQ1RTVTekRfcEFCSENUWXBZQ3
+<a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE93b05sRm4tSjM1TFpkZUVJTThESnNya1NDSEF1VFZjTmhoVmdFS0NydllSSWVkWG9Nc2lfSmNMR2tTRjVPQzVrUXI1LTBreTBRaUx1YXU0MzRhSkljSUVLRktmZjZVN2tET2M1eTV5b3
 
 ---
 
-### China's Robot Export Controls Spare Some Humanoids but Not Their Software - Startup Fortune
+### China tightens robot export controls, Unitree shares slide | Daily Sabah - Daily Sabah
 
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm56ajM0dnY1ZElkamM1MmVFNDRES3VId2lMNFpWLW56S3phTUNGY09uSWJ1bVFtWi12X2VINjdDdnczNTdjTmJ2SXZ2cUFTYktUaXo1dm1mQzFHMXN0TGJZamdRUHJwVDF1bk54ZTNmWGlQRWc5NFVhMGpIQkF4VXIxWWxjTHp1S1g4aVFjUVI5QmU0NmtYNzU4QWdsSzlqRkE?oc=5)
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUZENTlIQzB2R1lsRUlxLV9IN1d4RDhLeUVLMVhZcVgtbGg0UzhFcDRqdG9oWnBhQnd3WDZqY1c2cE1ObEgxY1RtNWhBVmN5NEo0bTZ2eDR3UUJsRkZJX2tMQXVIQ09obGdoUWhtOW5naE16aGJwOEUwM2xwY2c5OXM3ZDNtOWJMamZBSU9LYkFzTFJ5eG9uZFBkcVl3Q3U0RmpN0gGoAUFVX3lxTFBYWUhMY2hrOEtxTFJnMmVkTUJpdjN1ai1mZHNpZzFDQ1NWSEpPM2tIREVydGpoQ3RhcWVGNEdoNVVhaWoxQjZ0NWNzSmpxUzhTT040WnRlRFRtUTMtSF84SzZVMjRSTzRXN3MyZW51eWNKRVpJOFg1Qnd3ZzNTTWVzdGpLUjQ4b2lqTy1mZk9yLUdyb0UwcUxIbTVVaTJnY1hYTFFfZHRScw?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm56ajM0dnY1ZElkamM1MmVFNDRES3VId2lMNFpWLW56S3phTUNGY09uSWJ1bVFtWi12X2VINjdDdnczNTdjTmJ2SXZ2cUFTYktUaXo1dm1mQzFHMXN0TGJZamdRUHJwVDF1bk54ZT
-
----
-
-### Dongfeng-Huawei brand Epicland, Unitree Robotics sign deal to develop ‘vehicle-robot’ products - Global Times
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CSF9sRUNMc29GS3BWbWM1TGRDYXRnVE1OTEs4aE9NUnZsU2VNbl9GTnIwNkNQVkxxOEZjb0g5cFVOWmNkZUlWVHcwM21kNEFJYXZabkRSX1ZXT0ZnMElDYWlR?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CSF9sRUNMc29GS3BWbWM1TGRDYXRnVE1OTEs4aE9NUnZsU2VNbl9GTnIwNkNQVkxxOEZjb0g5cFVOWmNkZUlWVHcwM21kNEFJYXZabkRSX1ZXT0ZnMElDYWlR?oc=5" target="_bl
+<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUZENTlIQzB2R1lsRUlxLV9IN1d4RDhLeUVLMVhZcVgtbGg0UzhFcDRqdG9oWnBhQnd3WDZqY1c2cE1ObEgxY1RtNWhBVmN5NEo0bTZ2eDR3UUJsRkZJX2tMQXVIQ09obGdoUWhtOW
 
 ---
 
-### Humanoid robots are coming—sooner than you think - The Economist
+### ‘A lot of red tape’: why China’s new robotics export controls will hurt US tech - South China Morning Post
 
-**发布日期**: 2026-11-26
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVcwd25vNlVhVThFSlJUVHRacFpnZzgtbElYaExPOGt4cHA3SEFCWE9XcmZMVUJCWDNhNi0ycDdOWTV5ajU4N0J3akZzTGVqR3NDZmQyQ1h5UGptRnItcGxWOXdNQ3o2eHEzRzVBc2QxREdPV3Yxclc3Qkt0MXVEc1MyUk9GSzY2U25GSU0xcmhuZy1XWEx2Znpn?oc=5)
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUxTM2dmOC1YLWp1TU5FdlI5VV9EOFJReU1GSWt5T2tEZkFtRkNYZGUydm9DN3ZkLUxVczlpQVoybC1td3pOaFZnUmtXT3dNYVM2VnhMUjlFZFVwZnVQOFFaTHpDYWNSREZmeHNXNkk3U28zNE8wRm5aUTVxcnpHcTViZzk1V1V5X0Y5RXB0N21KMWp1NHpobHh0clJLbXdCQjdPTldpTGYwcVNXSUtGRDFyNWlPd1lwdU1CeWVwVXlxQdIBwgFBVV95cUxQY0hja2VMdGwtT002WVNHSm9oa0YzSW9panZVbS1PREZ0eTZsWGVTVUxDQ3BQdllsbFJZRmRWa0dQWEhiNTlWdC0xNHFpQVRzVnEzMFVhNjA2ZUxaR240U3p6WlowWEdaQlpnWGEyR1l2a21STl9VSlktckNIT3ZpRzRrN2w0V0h4TUc4b3hDQXlsQTlTTTdEZFJvaGlqS3h6WHZDSGJrcmV2cjNzQ1h2RkN0djE2QXB1S0JQcE1HNHZOQQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVcwd25vNlVhVThFSlJUVHRacFpnZzgtbElYaExPOGt4cHA3SEFCWE9XcmZMVUJCWDNhNi0ycDdOWTV5ajU4N0J3akZzTGVqR3NDZmQyQ1h5UGptRnItcGxWOXdNQ3o2eHEzRzVBc2
-
----
-
-### US Blocks Chinese Robot Imports, Moves to Counter China's 95% Grip on Global Humanoid Market - BigGo Finance
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE5KcVJweGVvejlpY3RzQkVTQjNITnFWekJudU1VQmVneWlBTEpKSkhjeWNfRHliUWZUNzdmbFVWSm9UOVJFb0RSMUNBdEh3ZFQ5QW5rVGxLYU1qMF9FMFdXelloTi1JTnBhYkxIMVZlRFdlMnRDUFE?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5KcVJweGVvejlpY3RzQkVTQjNITnFWekJudU1VQmVneWlBTEpKSkhjeWNfRHliUWZUNzdmbFVWSm9UOVJFb0RSMUNBdEh3ZFQ5QW5rVGxLYU1qMF9FMFdXelloTi1JTnBhYkxIMVZlRF
+<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUxTM2dmOC1YLWp1TU5FdlI5VV9EOFJReU1GSWt5T2tEZkFtRkNYZGUydm9DN3ZkLUxVczlpQVoybC1td3pOaFZnUmtXT3dNYVM2VnhMUjlFZFVwZnVQOFFaTHpDYWNSREZmeHNXNk
 
 ---
 
-### Samsung is preparing its first humanoid robot and will present it publicly at CES 2027 in Las Vegas - Informat.ro
+### China's New Export Licensing Rules for Legged Robots Near Implementation; Unitree Robotics Plunges Nearly 8% Intraday - BigGo Finance
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMidkFVX3lxTFBlRDI2SVFxY2ViTzBLdDEzQ1JFSmxzQWQtaFFoR1ZhSmdJOHlQWjUwZHc1QjZudjE2MW4zUkdYdjRUcHlfSC1weDFKVGdOcFZDVUpDT29uZzhsTGRERFVlSzNUMGxELXRITVhhLXZvZXJ0WVBkdHc?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBlRDI2SVFxY2ViTzBLdDEzQ1JFSmxzQWQtaFFoR1ZhSmdJOHlQWjUwZHc1QjZudjE2MW4zUkdYdjRUcHlfSC1weDFKVGdOcFZDVUpDT29uZzhsTGRERFVlSzNUMGxELXRITVhhLXZvZX
+
+---
+
+### Embodied Intelligence Industry: What Remains After a Year of Bubble Deflation? - eu.36kr.com
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XazJNMVVia2NuNnQ4ZkpSR1JzLW5PMjVDRGVFTFlRLTQyS0FCSkNjRkROTDJxQmxoYXBZc3Rma2tyS3RReG5nNzFWODRaTDgyRFBZ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XazJNMVVia2NuNnQ4ZkpSR1JzLW5PMjVDRGVFTFlRLTQyS0FCSkNjRkROTDJxQmxoYXBZc3Rma2tyS3RReG5nNzFWODRaTDgyRFBZ?oc=5" target="_blank">Embodied Intell
+
+---
+
+### Samsung to Unveil Its First Humanoid Robot at CES 2027 - Yahoo Tech
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVG8wd2d1NldXb2ZsTC16aUhMck5VUVdIYXNJdlNyMDNQWU5hWnNvalZOWHoxNnItc3lJMjFVZFh0S0JYRU9qaS1WdEItM2tCUW54bFZaeDZCRkgtOTREUmhTOEZzQTdhZE4tRnUyRXpGdGNtd1Nydmt5dERObGQ2RU5vWjhTWjdKT2xRNnVuZ0xfWC1MOVA4djNvV3NaSHNt?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWRpMTVRTUNFLXJqYzJaWHM0azZ3eHhqd3dXT1ZqSklLdmtDMUd3SjJ5WjBTVEtzSXY1cDZvMDlrcHcxcVZBdlNZWnBpcXRYX1V1Qm5ndWEyNF9VX2VtUkRYdU51NExBdS1ldG5lRC1ocHk3c0g5czV4SVhYUVlwQ2NTcjNZSmhFUnZkYm9oVkMtTVhZ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOVG8wd2d1NldXb2ZsTC16aUhMck5VUVdIYXNJdlNyMDNQWU5hWnNvalZOWHoxNnItc3lJMjFVZFh0S0JYRU9qaS1WdEItM2tCUW54bFZaeDZCRkgtOTREUmhTOEZzQTdhZE4tRnUyRX
+<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWRpMTVRTUNFLXJqYzJaWHM0azZ3eHhqd3dXT1ZqSklLdmtDMUd3SjJ5WjBTVEtzSXY1cDZvMDlrcHcxcVZBdlNZWnBpcXRYX1V1Qm5ndWEyNF9VX2VtUkRYdU51NExBdS1ldG5lRC
+
+---
+
+### China curbs humanoid robot exports over security concerns - The Straits Times
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmxWeGs1VVI5dm9TR0d4bHc2MGpBSnVnZVc2cU5ZMkRuYkl1SWF3a1BwTTJ1d2JBd2lCRkdWaUloWmNIcWlfYm9mRzlLWUdxTXJJWGpJX2kzVHJ3Q1FmSW9wbTI0d0Y1dTk4VTJXZTFqTDk5b2owaVhNUzZCNlNzRnRXaU1obVVwclgxcU9GSGhhMTNZRHVSVW5NMGlvb1cxWE1z?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmxWeGs1VVI5dm9TR0d4bHc2MGpBSnVnZVc2cU5ZMkRuYkl1SWF3a1BwTTJ1d2JBd2lCRkdWaUloWmNIcWlfYm9mRzlLWUdxTXJJWGpJX2kzVHJ3Q1FmSW9wbTI0d0Y1dTk4VTJXZT
+
+---
+
+### China to impose export controls on some legged robots, related items - The Standard (HK)
+
+**发布日期**: 2026-11-30
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVE41RG5Gbm9PU3BNcHFxUHdRMXBfaEdlSnZzOGtuSFJNS1lHUFR4UW1MNmVWU0V5end0a1psd0RkRjJJSXFfR1Jld2FPWUQyNTR1czNMeFFKTE82OUVBRmJuanBxX1g4N2pGTnZjZ08xclZFa013MDB4Q3pUV3VzME5yVldpcWh6NWdqejhUcENLWFRhUC1VVXZST3poWEN1WWxERzNqSzBOdzRYSkdwakp1T2JpYkVrQTdJ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVE41RG5Gbm9PU3BNcHFxUHdRMXBfaEdlSnZzOGtuSFJNS1lHUFR4UW1MNmVWU0V5end0a1psd0RkRjJJSXFfR1Jld2FPWUQyNTR1czNMeFFKTE82OUVBRmJuanBxX1g4N2pGTnZjZ0
+
+---
+
+### Samsung to unveil humanoid robot prototype at C... - Pluang
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlJLZDU5dFlHQmlrSzNIdERCRXNfZG5hQWlsVk1icU1wQ3paeE4yMFR6WENlUWRVblJtRHR6TGEzZkh3U0xNSzF3RC1udjYwVG84NEtyam8wa25ZdkFqZ24waG4tMTBSYW40MXdCZDRGeWFfWko1Z21QVEliRGozOTBId2VfZGtxOTNDZEFfRnBPb0IxVTYw?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlJLZDU5dFlHQmlrSzNIdERCRXNfZG5hQWlsVk1icU1wQ3paeE4yMFR6WENlUWRVblJtRHR6TGEzZkh3U0xNSzF3RC1udjYwVG84NEtyam8wa25ZdkFqZ24waG4tMTBSYW40MXdCZD
+
+---
+
+### Samsung’s first humanoid robot could debut at CES 2027— can it challenge Tesla and Unitree? Here’s what we know - Livemint
+
+**发布日期**: 2026-11-30
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVWMtQTdsMGRTUVg2RUVsbWNvb0RDRTlsWjJyd2NiZl9aTXlNVEV0Z2xOMkRTZmdZS1FHWmxkUzhjZDRiT0VYS3lGNy1GTXUzY3Vqd3gzVHZXeHFIVUpwQVVYRWdINGpJbURxOFVjQmtnbEtNRFUxTjhDOUhpc2hlaERvamI0dXhjM19PWGgzc2VsQTltT2ZGWnczQmhoMUdSb3JLbmJlMDVJNC1xODc4TlFqQ0dfNmZyUVBKd1RNdTl1am1Hdi1pc2prZk1MVXBkS0dmZEplLTFuV1FGeUd3YXN5Qko4M1BfcGptckItaHp4VmhaZVFZ0gH8AUFVX3lxTFBNQWFiaHZvMkJ5UkVQaUJZaFg1TWRyTnVFd1hKbHdIX0FQNXdINFZEanZDMEJnaHFkcFpCcEFCSjRKbUVicjZxa3dNUjhwMFU1QXJyNE9PdHNrU0o2MXY2TVcxRDM0MEVLN3ZvZFJlMGI5dVhzNEJGYVFlYzRfVzdzdV9lUS1tTVJ3WlBPVF9LSWpxWlBhMV9oU25uZUtkU0F1QUhaZmZRSlVpdWQ1ZV9DNmJnLWNMMkIyYjlFUWRVQnZkbTUtSTl1dkFSVmJvTEdLSDR3WExfUFlaNlFmWWhEYmJOWmplLTl0dTRrYXU4bkdnYVFsUkV5aDBURw?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVWMtQTdsMGRTUVg2RUVsbWNvb0RDRTlsWjJyd2NiZl9aTXlNVEV0Z2xOMkRTZmdZS1FHWmxkUzhjZDRiT0VYS3lGNy1GTXUzY3Vqd3gzVHZXeHFIVUpwQVVYRWdINGpJbURxOFVjQm
+
+---
+
+### China Restricts Humanoid Robot Exports Over Security Concerns - BeritaJejaring.co.id
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMid0FVX3lxTE1GN3J3R3JUel9teUdfeWVIU3BFcWNiTE8tOHNQU2FJbmROUVF6dWh5NnRsZ3JnUkh5NEs4VWh3SC11dDkxdGxDQ2tGT3UwMTh6MkdfYWlxdFJEN0ZxUEh6OTY5NUpqaDYtSFdGNEdhT040bXVxT21N?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE1GN3J3R3JUel9teUdfeWVIU3BFcWNiTE8tOHNQU2FJbmROUVF6dWh5NnRsZ3JnUkh5NEs4VWh3SC11dDkxdGxDQ2tGT3UwMTh6MkdfYWlxdFJEN0ZxUEh6OTY5NUpqaDYtSFdGNEdhT0
+
+---
+
+### Samsung May Unveil Its First Humanoid Robot at CES 2027 - Sakshi Post
+
+**发布日期**: 2026-11-30
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxONGY2cEpGSTVwM2pKZFNtZGd0OTJhWFpZOFRuZlJBYTI1aEwyWGk5R3JkSHNhalVzU016QzFodmFSa1dKZGR3bzUxZGVoX040UDI4NlZPSnJMYzVwdTNPWkxScDhlQ0JFeXYzNXJELU5iWTVNbzdEblk4SmNlVkNCX25QUFFkQnhJUDFiUzhEWWNRSW5HMWpSSEw4TmdaZXRFOGNuaQ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxONGY2cEpGSTVwM2pKZFNtZGd0OTJhWFpZOFRuZlJBYTI1aEwyWGk5R3JkSHNhalVzU016QzFodmFSa1dKZGR3bzUxZGVoX040UDI4NlZPSnJMYzVwdTNPWkxScDhlQ0JFeXYzNXJELU
 
 ---
 
 ## 优必选
 
-### UBTECH’s Walker S3 humanoid packs 2,070 tops, 30-second battery swap - Interesting Engineering
+### UBTECH's Walker S3 Cuts Costs by 30%; Daiwa Rates It a Buy, 2026 Shipment Target Unchanged - BigGo Finance
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE94TEhSd2QxSVltSjhsbXc2WkZ5bmlOTFRLWTQ1SEgzclVTOV9mVW9LeTdZU1FGa21DS3VfQXVoOFZ4eG1CZnF4X0hYR21IWVZlV3pob1did1I4WThxaVVtaXZyakwwN0Y5UGRLcUVKaVNFcFA3Unc?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE94TEhSd2QxSVltSjhsbXc2WkZ5bmlOTFRLWTQ1SEgzclVTOV9mVW9LeTdZU1FGa21DS3VfQXVoOFZ4eG1CZnF4X0hYR21IWVZlV3pob1did1I4WThxaVVtaXZyakwwN0Y5UGRLcUVKaV
+
+---
+
+### 优必选发布Walker S3：减重14%，押注纯视觉降本-证券之星 - 证券之星
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE5JUFJBbUF2bWNMZ2l5MHhZai0ycExXeWtXNHlyd0NnaXpQeTdSZTdxa1JabEtJV1Vjb3g2T256WG95ZVJJMVdFT1VyeHZFSENUYmk0RzdWZzFVQjFUUEFkTFlxbHZ4NVZ5Nmd5b1BDdTZaSHJzczdDN1FUeTg1Zw?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kWXdPLW16VWhGbXRIWV9odXd0eFh3bTNMQTd1MEFKYmg1N2lFMTkyN3BKZlZvelltbGRDT1B2Vm83YkJXeE92eUtZTXFOQjBLSXJlN0ZkUWhmV0tnRUE?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5JUFJBbUF2bWNMZ2l5MHhZai0ycExXeWtXNHlyd0NnaXpQeTdSZTdxa1JabEtJV1Vjb3g2T256WG95ZVJJMVdFT1VyeHZFSENUYmk0RzdWZzFVQjFUUEFkTFlxbHZ4NVZ5Nmd5b1BDdT
+<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kWXdPLW16VWhGbXRIWV9odXd0eFh3bTNMQTd1MEFKYmg1N2lFMTkyN3BKZlZvelltbGRDT1B2Vm83YkJXeE92eUtZTXFOQjBLSXJlN0ZkUWhmV0tnRUE?oc=5" target="_blank">
 
 ---
 
-### Ubtech targets industrial automation with Walker S3's 2,070-TOPS humanoid robot platform - digitimes
+### 人形机器人开始“打卡”上班，记分牌从台数换成了工时 - 潮起网
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Qa183Sl9PMXU3Q3pfbUlwUlJlaGpKVmRVTUM3RHJ3VFV4a0doUWNNMXFtUWM5TlI1M3ZDQTd6NzdkR05scmpCRjRCckI4ZExYQlZoY0tVSUh1aS0xX2twNXM1bw?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Qa183Sl9PMXU3Q3pfbUlwUlJlaGpKVmRVTUM3RHJ3VFV4a0doUWNNMXFtUWM5TlI1M3ZDQTd6NzdkR05scmpCRjRCckI4ZExYQlZoY0tVSUh1aS0xX2twNXM1bw?oc=5" target="_
+
+---
+
+### 具身智能挤了一年泡沫，还剩什么？ - ThePaper.cn
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mN2I3Z0VuQTd1bGp1MVlseVgxTW5nb2psdU5STDZzaTJlSmVFQ2d5UE5GVlAxbHdJYkxtRVBaMlRzTno3LXlpaFJoRDVGaERadHJWNUpTSHgyZEg2bmlFUA?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mN2I3Z0VuQTd1bGp1MVlseVgxTW5nb2psdU5STDZzaTJlSmVFQ2d5UE5GVlAxbHdJYkxtRVBaMlRzTno3LXlpaFJoRDVGaERadHJWNUpTSHgyZEg2bmlFUA?oc=5" target="_blan
+
+---
+
+### 人形机器人产业链上市公司加码技术研发 - 新浪网
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZm51NVBQWUd6MjVMaktJV2lSdVMzLXZtOTN0bldhVjc0M3habkEwVVVwWmFfN3pKN1o3dG1KN3ZsVjM4bWphRFV0MmZXLUp1cUlfa05NY3gzMVJ5aW5ESnBxaXBldTBzVzhnVzNaRHJTVHJZV2RCdUxCOGVlekNJT21qd1ZUYzRVazhFREctZjVwVjJfUk9ySGtB?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rNkNnRVVqSWhKZ2pxWDlxODg4M1ZuVVhDTjB6ZFdwZzhOdGJXbXZmVTdTeUI2eDJaUE5DYkhsOWhDcy1Lel9xeGVmSQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPZm51NVBQWUd6MjVMaktJV2lSdVMzLXZtOTN0bldhVjc0M3habkEwVVVwWmFfN3pKN1o3dG1KN3ZsVjM4bWphRFV0MmZXLUp1cUlfa05NY3gzMVJ5aW5ESnBxaXBldTBzVzhnVzNaRH
+<a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rNkNnRVVqSWhKZ2pxWDlxODg4M1ZuVVhDTjB6ZFdwZzhOdGJXbXZmVTdTeUI2eDJaUE5DYkhsOWhDcy1Lel9xeGVmSQ?oc=5" target="_blank">人形机器人产业链上市公司加码技术研发</a>&nb
 
 ---
 
-### UBTech Walker S3 Humanoid Lists 2,070 TOPS AI Compute, Nvidia Thor's Peak Rating; No Chip Named - Tech Times
+### 大和：优必选(09880)新一代Walker S3更智能、平价_市场分析 - 中金在线
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE9OZFRnLVpPSjdYTXNFb0p5MHozOFJRRkwzWjZZek1ScTdGMmUyX2RISmdORVgwUHNZd2hWTVpwNjRZdFZMRnc2RTE0eXJCZ0thY3F6Sm9BYnF1MkRET2JpeXpieEdKTi1OYjVsbEtzYw?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9OZFRnLVpPSjdYTXNFb0p5MHozOFJRRkwzWjZZek1ScTdGMmUyX2RISmdORVgwUHNZd2hWTVpwNjRZdFZMRnc2RTE0eXJCZ0thY3F6Sm9BYnF1MkRET2JpeXpieEdKTi1OYjVsbEtzYw
+
+---
+
+### 光洋股份7 天 5 板，人形机器人概念为何突然升温？|埃隆·马斯克|光洋股份|特斯拉|优必选|三星|人形机器人_新浪新闻 - 新浪网
+
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Gd1h0RVhRd19CcnFkVnEzSkd1dkZ5ZEtPUDhKazN0YW5Bc3lzNzBoNzhpdkpndnJfeTQzeW92UExXSC1NeW9rcjE2amY3UWxXckN2NHNJUmNTd3VsM0d5THpEOA?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Gd1h0RVhRd19CcnFkVnEzSkd1dkZ5ZEtPUDhKazN0YW5Bc3lzNzBoNzhpdkpndnJfeTQzeW92UExXSC1NeW9rcjE2amY3UWxXckN2NHNJUmNTd3VsM0d5THpEOA?oc=5" target="_
+
+---
+
+### 机器人行业日报(11.29) : 机器人股飙升 - Sohu
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdV91aVdKT240TnJlbGtQTDdPWGs3SEhtTG9nMzVadUtza2tNQWhVd3h2U1piQU4zZi1SVU1ZZzBoVHdCbW82dW1fTF9nRWk0TFdiN05aQWMyZW5DWkZKS0dQUjhqSXl5YnQwWTVhWkpDTXRWTUI2dnBMbVhNTE5DSXRzZHFUWkFITmVudzZqcXpWMTZnOFJpZm9LZEM4Z2tFWmhQaUt5UEhvY1ZEWFJJbG9DazVIM3ZpWUg1UEVSVnBJWVRxcnlMb040X3ZHRUdlSmZhX00zLW1ObzZxdmFn?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3g2dWtaSzZ5VTBDeHk1YU5NMVhaQkRndFBTUEdXSlFVeWpEdUdBbU9Uajd3S0hMdVJfWGdSWkZGUXNWb1hYcmJvQUpkWVpYcndkVkpBQ2RybTNUamVpejlROWJ4SGcxMzJxbE9heWNEUUpVdzNqOF9RR05xZkFXWTdHRUhfZnVK?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdV91aVdKT240TnJlbGtQTDdPWGs3SEhtTG9nMzVadUtza2tNQWhVd3h2U1piQU4zZi1SVU1ZZzBoVHdCbW82dW1fTF9nRWk0TFdiN05aQWMyZW5DWkZKS0dQUjhqSXl5YnQwWTVhWk
+<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3g2dWtaSzZ5VTBDeHk1YU5NMVhaQkRndFBTUEdXSlFVeWpEdUdBbU9Uajd3S0hMdVJfWGdSWkZGUXNWb1hYcmJvQUpkWVpYcndkVkpBQ2RybTNUamVpejlROWJ4SGcxMzJxbE9heW
 
 ---
 
-### UBTech unveils Walker S3 humanoid with eight-hour battery life - TechNode
+### 优必选UBTECH发布Walker S3人形机械人 8小时续航30秒极速换电 - 香港01
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeWZJVUZ2Q0RrWF9YM3JLenVGV0w0eENOQm9fUFFHN0lUOW1qY09rUE50UWZIemcyUmdOSEpfYjQ5LXBHVlhLTEd0N0FFQlZDUUg3c3ZDWXBXR1NNd1UwLUxmTTA5cTBkdGRPcUREREltekkyOVBCV0stQUFtSDVLcnNIQ2JQMlppT3FRYmhuMzA5Zk92akktVW5Jdw?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSWlCWkVSdzZ5UmNzdTlhYWc4TTZFUG5lQS1NNGN1Zmwwb18yWnJZWmVIaTFMOVpmSG9YR29zRExNck55MVBUSTJGaGxQcEVYczBEanVWbzBzZnRZZGlxdnQzVnlyazJ1U1UyaVRHX285NHpfV0h2QkFQdEtEU0lYZGlsbTVCRHZSdDFzZ2NrcDJfZTd3dFpwN1NyQmt0aUtjZWc3VE1Vd29nY0taTTlqd3A5UFNtSGJIRXJtc2U1dWl1SGZRaDFENlRYNXo3YWVfbFByM1lOUGhQM2dQbVVaUjBPUFBfcG4yeGttNUtkU2w5cUUxS2xFLVBGS09PQ09qOUZHeElSYTQ0eDJDbzg5TVlmcjRsc19UajVoYmhiVmNXTHJVSFUxSkwyZk1wNDRfWVIwQkdQSUtwdVZpU3NTc2xBclpGUkFBaUlUWWhOUXVSNUpBRWVvdU43WHRKcDI0OW1UNTRzb2pMc2VkSjZCUURyN2NDbHM?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQeWZJVUZ2Q0RrWF9YM3JLenVGV0w0eENOQm9fUFFHN0lUOW1qY09rUE50UWZIemcyUmdOSEpfYjQ5LXBHVlhLTEd0N0FFQlZDUUg3c3ZDWXBXR1NNd1UwLUxmTTA5cTBkdGRPcURERE
-
----
-
-### UBTech Walker S3 Humanoid Robot Works 8 Hour Factory Shifts - Technetbook
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlcweklVY3dhZlJFajlma1FhdjY1WElKRzVQY3ZCek5iMFNGVW1NdVpfVERIY0tvWUhDUlJLYjBmeEtTMUYtaGRubURBbWRGQ2RMZ1NFYnJ5b2dKbzJ3d040NGhZaWZOSXBJSC12WUJQa3ZNb2I3Zks3Y2hFczV0czdTMkZ2WnNY?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlcweklVY3dhZlJFajlma1FhdjY1WElKRzVQY3ZCek5iMFNGVW1NdVpfVERIY0tvWUhDUlJLYjBmeEtTMUYtaGRubURBbWRGQ2RMZ1NFYnJ5b2dKbzJ3d040NGhZaWZOSXBJSC12WU
-
----
-
-### UBTech Unveils Walker S3 Industrial Humanoid - Wisevoter
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2c2eUFvY2JBUUsybHF1MV9hbHRGSGkyQnUtVFN1MktKTjFKWVJRMGxva1JLZndibHFIWE04YloyUlV1TFhISTZaSGNDWFlaMmVTcE9XdlAzT014STN2YU9QV1ppQldjcXlTZ2FLWEJjX25LNGNIYV91YnR6SHI4czdLTDRaZXdUYW5PMQ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2c2eUFvY2JBUUsybHF1MV9hbHRGSGkyQnUtVFN1MktKTjFKWVJRMGxva1JLZndibHFIWE04YloyUlV1TFhISTZaSGNDWFlaMmVTcE9XdlAzT014STN2YU9QV1ppQldjcXlTZ2FLWE
-
----
-
-### Ubtech's Walker S3 Promises Eight-Hour Shifts and 30-Second Battery Swaps, but the Price Tag Is Stil - ad-hoc-news.de
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggJBVV95cUxPY2h3X0VQYmFZZW5TYTI5T19TZXVvRG1TZlE0OEpLTVhCOWZCaHdRMzVpRXN4eFJXQ29aOVNNQ3NVUTNiclg1aFVMTGtuR3JxM3Ntd29UMGtwQ2IybGtBbV9oZzJVcnFUZG9MUldWZXlnMnB3SWdkWk5tRy1IdFVwZW14bUY4dS1VVnJPSUhmS3hxOFg2eVczbzljNkc2US1ZWWZlUXk1VEJDbUZjcHBVQ0RKVWhpNGdjZkh0QkVhMThIT1FYQlJ2YWMzWXpldVlZTm9kOTZPdWxzSkdYZ1g1ZFFGdTRnY2ZaQ20zVjRIWUx2cEdNQTJiZXp2NzBHQmZwM1E?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxPY2h3X0VQYmFZZW5TYTI5T19TZXVvRG1TZlE0OEpLTVhCOWZCaHdRMzVpRXN4eFJXQ29aOVNNQ3NVUTNiclg1aFVMTGtuR3JxM3Ntd29UMGtwQ2IybGtBbV9oZzJVcnFUZG9MUldWZX
-
----
-
-### UBTECH details Walker S3 robot with eight-hour operation and 30-second battery swaps - Business Upturn
-
-**发布日期**: 2026-11-29
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSllWdVl3Q2gxeWtFM3NwMGFrZzZZeXRZdHhkRUJPOGtQenpFSzZHanBNUE00TlZVRE5pdmFtRVhOMXBXX0VNTFd0YUd5Zk13Wl9wQk12UEhBLW41alJIVGtKRm1Eb1hCR3FYeGE2TWRnNmFnRGdPdllPVlZFX1JlYlJHMDJIak1Db0FPVTRYd1dQWFdZMDFuYmJ2UXVWTVpnbHBlRktRNVFsUGtzRzQtVEJiT2FTeGxPOWVoZ3MwTWE?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSllWdVl3Q2gxeWtFM3NwMGFrZzZZeXRZdHhkRUJPOGtQenpFSzZHanBNUE00TlZVRE5pdmFtRVhOMXBXX0VNTFd0YUd5Zk13Wl9wQk12UEhBLW41alJIVGtKRm1Eb1hCR3FYeGE2TW
-
----
-
-### 优必选兜售“打工机器人” - Sohu
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxONTZwaGl3THRndXNxMWx4MzZyNzJ4dWxuNGlJQ0xkZGxESlpQZFY1YkhFemYtQ2RfTVhVRkwzTVhnOFl2OHVzOG1DRWRQWGEwbFhhcG8xbUk3M1dza1NJRjlwVWxnQ3hEd2FVMks2cl91SUdQc0VmNDVsYUxxbDNCcS1KbFBxY2dITmtSVQ?oc=5)
-
-<ol><li><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxONTZwaGl3THRndXNxMWx4MzZyNzJ4dWxuNGlJQ0xkZGxESlpQZFY1YkhFemYtQ2RfTVhVRkwzTVhnOFl2OHVzOG1DRWRQWGEwbFhhcG8xbUk3M1dza1NJRjlwVWxnQ3hEd2
-
----
-
-### 机器人厂也开始数线束了：优必选新款直接砍掉三分之二 - 电子工程专辑EE Times China
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlOERDbWo0Y0QyamtJTHdTVnpDeTNfQ3N2OHFodVlYX0ZTVzZYU3pBT1pEaWR5MmJBcTNzQ2ozLUxQcWN4ZG1reUNWemJpVnZvcDI4?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlOERDbWo0Y0QyamtJTHdTVnpDeTNfQ3N2OHFodVlYX0ZTVzZYU3pBT1pEaWR5MmJBcTNzQ2ozLUxQcWN4ZG1reUNWemJpVnZvcDI4?oc=5" target="_blank">机器人厂也开始数线束了：优必选
-
----
-
-### 优必选发布全新一代人形机器人Walker S3 - 东方财富
-
-**发布日期**: 2026-11-29
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nM0RFTDJnZ3Qza0dPaGNlQ0tVQVRVcFpaUUFMUTNyZFF4N1YtdTJRc2txNlM4VlhEazAyQnh5WkpHMFhHenRRWlVXLVBLemh0VV92QU1mdkJTOXQ2YjU4dnA1UzNiZw?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nM0RFTDJnZ3Qza0dPaGNlQ0tVQVRVcFpaUUFMUTNyZFF4N1YtdTJRc2txNlM4VlhEazAyQnh5WkpHMFhHenRRWlVXLVBLemh0VV92QU1mdkJTOXQ2YjU4dnA1UzNiZw?oc=5" targe
-
----
-
-### 优必选发布Walker S3人形机器人，最长可连续作业8小时 - 动点科技
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMifEFVX3lxTE41REpxUTBxMVkxY25wNmlMWTBHY2VfanpWcGVJVXlwY2NJMGY0UkIxaEFRdUE0WEV0dVpLRFpfRlRfSVRlaGg4c0trRTc4Q010dFQyd1ZlWGh4a09Rb0hNRVdCTXdheUNMbHJHUDZ2UmJNbjRIY1lOMGMxenA?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE41REpxUTBxMVkxY25wNmlMWTBHY2VfanpWcGVJVXlwY2NJMGY0UkIxaEFRdUE0WEV0dVpLRFpfRlRfSVRlaGg4c0trRTc4Q010dFQyd1ZlWGh4a09Rb0hNRVdCTXdheUNMbHJHUDZ2Um
-
----
-
-### 优必选发布新一代人形机器人Walker S3 单次作业最长可达8小时 - Sohu
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93LUs1OGp1QXFLdU5CdnB4dnZIa0cwUDl6NzFzTnZvREhoSWltWTUxS0FwR2FUcHhvcmF0aEpiTXA2MGhTYUNVakpzRFF6NUtHYlc2NEtn?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE93LUs1OGp1QXFLdU5CdnB4dnZIa0cwUDl6NzFzTnZvREhoSWltWTUxS0FwR2FUcHhvcmF0aEpiTXA2MGhTYUNVakpzRFF6NUtHYlc2NEtn?oc=5" target="_blank">优必选发布新一代人形机
-
----
-
-### 人形机器人干“特种兵”的活？Walker S3试训画面公开-证券之星 - 证券之星
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Sb0NwU1Jyd0RDUTBIdi1YSVJ1WDNLS21kTWFhV1FoNnZkVWczOG5kTnhPNk9Zd1Z4NHN4RlM4ZGNORUZvUVJPaW9EUVVwcEdrYkRxVkc5MEk3SW9aYUE?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Sb0NwU1Jyd0RDUTBIdi1YSVJ1WDNLS21kTWFhV1FoNnZkVWczOG5kTnhPNk9Zd1Z4NHN4RlM4ZGNORUZvUVJPaW9EUVVwcEdrYkRxVkc5MEk3SW9aYUE?oc=5" target="_blank">
-
----
-
-### 人形机器人龙头，最新发布 - 东方财富
-
-**发布日期**: 2026-11-29
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0td09acGg5bXJIWFU4d1B4UGFCbEp3UFl5SjdYNFVjRnhZMmhERUJxSnlNcGw2TUp3VG05S2t6SHBISnZNLTVmUzQzQjRlWUZZblVvZkJORHJGemlVSzE4RG1va2ZxQQ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE0td09acGg5bXJIWFU4d1B4UGFCbEp3UFl5SjdYNFVjRnhZMmhERUJxSnlNcGw2TUp3VG05S2t6SHBISnZNLTVmUzQzQjRlWUZZblVvZkJORHJGemlVSzE4RG1va2ZxQQ?oc=5" targe
-
----
-
-### 优必选发布全新一代人形机器人Walker S3 - caiwennews.com
-
-**发布日期**: 2026-11-29
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yNjVwZjVyR1g2NUlEVFI1M2VQQ041VU9oV2huYWpGWEp1SXJuS0lrekI1Wk92c3Iwb0gwdHJUVWtsX3BGV2JtOFhwVEFzd09mVHRuMDI3Uk1uYS00?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yNjVwZjVyR1g2NUlEVFI1M2VQQ041VU9oV2huYWpGWEp1SXJuS0lrekI1Wk92c3Iwb0gwdHJUVWtsX3BGV2JtOFhwVEFzd09mVHRuMDI3Uk1uYS00?oc=5" target="_blank">优必选
-
----
-
-### 优必选发布新一代人形机器人Walker S3：能搬担架，还能用绳索下滑 - Sohu
-
-**发布日期**: 2026-11-29
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZG9FWTV4Ui1tTTNoaGQtcGRGZlBmR1lSSEVQYjgtT216MFBGNjF1aHFpaEM1YzhWT0IwZXlIbGFseW5aLWw0Nmd1ZEhfQlBSMnF3UXZKQTJHdUptclFIeGk3LXFnX19fN05qd2xCblVMMmNwb1k0b21OaFJOZEZHbC1UVnM3clVf?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZG9FWTV4Ui1tTTNoaGQtcGRGZlBmR1lSSEVQYjgtT216MFBGNjF1aHFpaEM1YzhWT0IwZXlIbGFseW5aLWw0Nmd1ZEhfQlBSMnF3UXZKQTJHdUptclFIeGk3LXFnX19fN05qd2xCbl
-
----
-
-### 人形机器人开始“打卡”上班，记分牌从台数换成了工时 - 腾讯新闻
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyY0x6RUZnMHZwTlJ2c3hQbHA0TEFfd1VxeEhxd3lTeWVyOGNaTEI5bUdEMllJSXFFQWo0bkxaMWpnVlJaX0hMNnZEOFVjcTFTV000ZGt3?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyY0x6RUZnMHZwTlJ2c3hQbHA0TEFfd1VxeEhxd3lTeWVyOGNaTEI5bUdEMllJSXFFQWo0bkxaMWpnVlJaX0hMNnZEOFVjcTFTV000ZGt3?oc=5" target="_blank">人形机器人开始“打卡”
-
----
-
-### 优必选Walker S3瞄准智能工厂应用 智元、宇树加速量产交付 - DIGITIMES
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHdJNjJXNnk1V1NCSDdpcUlpQVc5aXduVElHTTN4MDVuNGJ6UUthU1hCbTZvRjFIdXZUTXhqSWRHbngwSzgzMEwxS3JzSGJ5QTdBelcyNFZINk5faU9ubU0zSDkxVkdwTDRrT21tT1hNcl9MYWdEWmtYN24wOHZvdnp2SVFhLWd5ZThSLS00VDlUQ3JJeEl5YjBMSEs?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHdJNjJXNnk1V1NCSDdpcUlpQVc5aXduVElHTTN4MDVuNGJ6UUthU1hCbTZvRjFIdXZUTXhqSWRHbngwSzgzMEwxS3JzSGJ5QTdBelcyNFZINk5faU9ubU0zSDkxVkdwTDRrT21tT1
-
----
-
-### 优必选发布新一代人形机器人：可自主拆解和分配任务，支持作业技能自进化 - 哈富证券
-
-**发布日期**: 2026-11-29
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zOVNYRng3S190a3dYZjJONGNDWF8xQnZsMzNqejRmR2xkM2NXNTZnYWtqY0ZpS1Q2bnNKODVOYW5CajdrQUVYOXlBRFU1dFFaMXZIdnZicW9NRENvSTRlM2o5VERtekxZU1ZMeQ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE8zOVNYRng3S190a3dYZjJONGNDWF8xQnZsMzNqejRmR2xkM2NXNTZnYWtqY0ZpS1Q2bnNKODVOYW5CajdrQUVYOXlBRFU1dFFaMXZIdnZicW9NRENvSTRlM2o5VERtekxZU1ZMeQ?oc=
-
----
-
-### 中国电信天翼终端与优必选签约 将通过租赁降低尝鲜门槛 - 具身之家
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yRE4tVkRuNUNObFZaZHlJeVViMnh2N1dGbHF6SFpXSVk4Z2JEOWYxMVhLejJKUU5Bdlo5N0Y4WTVpdVdsY1JUMmlYOUdCTGNWLVlrcmtnOWQ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yRE4tVkRuNUNObFZaZHlJeVViMnh2N1dGbHF6SFpXSVk4Z2JEOWYxMVhLejJKUU5Bdlo5N0Y4WTVpdVdsY1JUMmlYOUdCTGNWLVlrcmtnOWQ?oc=5" target="_blank">中国电信天翼终端
+<a href="https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSWlCWkVSdzZ5UmNzdTlhYWc4TTZFUG5lQS1NNGN1Zmwwb18yWnJZWmVIaTFMOVpmSG9YR29zRExNck55MVBUSTJGaGxQcEVYczBEanVWbzBzZnRZZGlxdnQzVnlyazJ1U1UyaVRHX2
 
 ---
 
@@ -418,109 +335,219 @@ type: company-news
 
 ### 小米机器人已在汽车工厂“实习” - SEMI大半导体产业网
 
+**发布日期**: 2026-11-30
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlb3pUZ1hXbFF0c1dHX1ZraTFZZWRZbGticmY1UGF0anY3YUh2ZUpEU2g2bU1sT1lEdy1zblNUZVFpUnVmdTVBUU42ZHJsTHVqa0xjRXBrdmg?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlb3pUZ1hXbFF0c1dHX1ZraTFZZWRZbGticmY1UGF0anY3YUh2ZUpEU2g2bU1sT1lEdy1zblNUZVFpUnVmdTVBUU42ZHJsTHVqa0xjRXBrdmg?oc=5" target="_blank">小米机器人已在汽
+
+---
+
+### 广州车展小米小鹏展台门对门，何小鹏携机器人到访 - 手机新浪网
+
 **发布日期**: 2026-11-29
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrUVdpX0d2M2VDSnZrSjdSeGx2bHFNTjB6c1J3aU1EU0FoZHN1SWFpZHdHeVM5emNvWWhlWGF5T1hUYWNMX2l3bnpkcktxNkZ2ZDFHSEZCOXZ2TmlrMlE?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMic0FVX3lxTE9RNEEzcmRDNmxnVTQ3U1ZTODM0cVFwR3JxMzRpTFRQRnl2VHkwZi1NUFNEVjdTMkNkcGtNMlZHdFdiU3BnQjljejlWMzhHVUUwS3lLalVDYXFSdWlzWmQ4N1poVl9iY05oTTRFbU5FNVlBcDQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrUVdpX0d2M2VDSnZrSjdSeGx2bHFNTjB6c1J3aU1EU0FoZHN1SWFpZHdHeVM5emNvWWhlWGF5T1hUYWNMX2l3bnpkcktxNkZ2ZDFHSEZCOXZ2TmlrMlE?oc=5" target="_blank">
-
----
-
-### 扫地机器人小米值得买吗？2000元档3个维度说清该闭眼选还是慎入+FAQ - 新浪网
-
-**发布日期**: 2026-12-01
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tdUk5RlBiRFZjOVlWSDVEVktGUnRTaU9MV0JCOTB6S2ZNTkZLYmhCTHZKaEc5eXVZMmJ4UXNacFdjMzdhTlZXYnVMdjhFUG03NUFEajNmMzlWVThVOUFR?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tdUk5RlBiRFZjOVlWSDVEVktGUnRTaU9MV0JCOTB6S2ZNTkZLYmhCTHZKaEc5eXVZMmJ4UXNacFdjMzdhTlZXYnVMdjhFUG03NUFEajNmMzlWVThVOUFR?oc=5" target="_blank"
+<a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9RNEEzcmRDNmxnVTQ3U1ZTODM0cVFwR3JxMzRpTFRQRnl2VHkwZi1NUFNEVjdTMkNkcGtNMlZHdFdiU3BnQjljejlWMzhHVUUwS3lLalVDYXFSdWlzWmQ4N1poVl9iY05oTTRFbU5FNV
 
 ---
 
-### 雷军：小米持续加大研发投入：今年第三季度研发投入 92 亿元； - 智电网
+### 车展速递丨小鹏汽车携人形机器人IRON逛小米汽车展台 何小鹏、李肖爽互祝“汽车大卖” - 凤凰网
+
+**发布日期**: 2026-11-27
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JVHFtOHlaZFh6RFBXc0dlVVd1YngxR1g4T1NlS09veHByVnJ2al9xaGlrQVNibDBVUTZ5UGp6Tkl2NGVJQ1diZldpXzQ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JVHFtOHlaZFh6RFBXc0dlVVd1YngxR1g4T1NlS09veHByVnJ2al9xaGlrQVNibDBVUTZ5UGp6Tkl2NGVJQ1diZldpXzQ?oc=5" target="_blank">车展速递丨小鹏汽车携人形机器人IRON逛小米汽车
+
+---
+
+### 【大咖观点】小米雷军：“AI+ 手机”“AI+ 具身智能机器人”等有很大想象空间，未来三四年会诞生颠覆性时刻 - 手机新浪网
 
 **发布日期**: 2026-11-30
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qQ3FST3NSeVVXWHprRndMM0xwRHktRVJIdjhNRWcwNENNVGtBQmo5VnFQeS1wX0hWZlNlbW5DdXg3cWV5OUFqWS1PazB2VjNXMXFQS2NCYjA?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnUxeUJlU3M5OEN3VXZxYV9iWDBqWHpiWG44d0hVMmVnZU1pd1RqODJTZE5SY3RtWk5rX3J0ZnZPYWJHTUpGYlFBZmJhcXNfMnphZXNsSlJ3TkJBcnJIODNPZENFOExRbXJGU3pOU283THhETG02QnViSnBneE0?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qQ3FST3NSeVVXWHprRndMM0xwRHktRVJIdjhNRWcwNENNVGtBQmo5VnFQeS1wX0hWZlNlbW5DdXg3cWV5OUFqWS1PazB2VjNXMXFQS2NCYjA?oc=5" target="_blank">雷军：小米持续加
+<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnUxeUJlU3M5OEN3VXZxYV9iWDBqWHpiWG44d0hVMmVnZU1pd1RqODJTZE5SY3RtWk5rX3J0ZnZPYWJHTUpGYlFBZmJhcXNfMnphZXNsSlJ3TkJBcnJIODNPZENFOExRbXJGU3pOU2
+
+---
+
+### 何小鹏带3台IRON逛展并前往小米展台 - 手机新浪网
+
+**发布日期**: 2026-11-30
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1BScDlHOEJTdGh0d0t6ZURaUmtXdm82cUVFRDc5cGxUX2ttbFJleXJ0NHlwSHh1ZHp6TG53Rmo1MF8yOEFyMFRXc0xmVWxxMGdTSU1udVk3LVBXYmhPT1JVMG5FMVh1WDh6UW9vWW83RlVyMlpNQi1oWElia1JSem9R?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1BScDlHOEJTdGh0d0t6ZURaUmtXdm82cUVFRDc5cGxUX2ttbFJleXJ0NHlwSHh1ZHp6TG53Rmo1MF8yOEFyMFRXc0xmVWxxMGdTSU1udVk3LVBXYmhPT1JVMG5FMVh1WDh6UW9vWW
+
+---
+
+### 广州车展首日何小鹏带机器人到小米展台，李肖爽送爆米花 - 手机新浪网
+
+**发布日期**: 2026-11-29
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1FBWkVvRWFFSGNHZFp5QmFrU1prZW5aeE5tU0VNVG9HTFB6T290SDlleDZ6Yi1RQm5peWh5VVAwM2poTXV0Zjk1bGc0TmxJTDR1a1h0UFJGbXhkR255b2VIOUVrUDkzbzhBcU91MGkzTkVzd3dHNURKN194QmpBMFpR?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1FBWkVvRWFFSGNHZFp5QmFrU1prZW5aeE5tU0VNVG9HTFB6T290SDlleDZ6Yi1RQm5peWh5VVAwM2poTXV0Zjk1bGc0TmxJTDR1a1h0UFJGbXhkR255b2VIOUVrUDkzbzhBcU91MG
+
+---
+
+### 何小鹏带着 IRON 机器人去小米展台串门 - 手机新浪网
+
+**发布日期**: 2026-11-28
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlJMTzhIU3JTVS15cjh3MExNbGZhYkkxc0VFeVZoaFYtTEh5bGhva0MzUFJUUkZUQU1vNzRfVktibVBXQUc2dUJ2VHhNeU5hRXBuaGlRZnZaOENheFh5S3lpdkVQUFVYZkJZbEhIT2pscW1YZjNoQkZxWlVSZUVzdnZn?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlJMTzhIU3JTVS15cjh3MExNbGZhYkkxc0VFeVZoaFYtTEh5bGhva0MzUFJUUkZUQU1vNzRfVktibVBXQUc2dUJ2VHhNeU5hRXBuaGlRZnZaOENheFh5S3lpdkVQUFVYZkJZbEhIT2
+
+---
+
+### 小鹏机器人首日上岗代CEO讲解，广州车展与小米面对面 - 手机新浪网
+
+**发布日期**: 2026-11-29
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMic0FVX3lxTFAtS19NZmVPelFOVnhMRzhxOGFQa0tzV0NITm5pbDVLSHkwbzRBOFZ5ZjFYVWJ5S0tGejJ1Q3RlUUlHMTdOX0hPX0hOVkhFcWEtMHF2REFnUGFvdG0yeW41X014ZFlSRjg3SjZjVlBtSWtIN1E?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFAtS19NZmVPelFOVnhMRzhxOGFQa0tzV0NITm5pbDVLSHkwbzRBOFZ5ZjFYVWJ5S0tGejJ1Q3RlUUlHMTdOX0hPX0hOVkhFcWEtMHF2REFnUGFvdG0yeW41X014ZFlSRjg3SjZjVlBtSW
+
+---
+
+### 何小鹏与机器人IRON到小米展台互动，IRON现场讲解澎程 - 新浪财经
+
+**发布日期**: 2026-11-27
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRXRxSE5MSXV3aE4zZHhWSWJKTHozZDgzQTBEWWg0bnBkREY3XzA0NmZ1MHZ2TUNPbVJheUl2UWtWcjRpSnlmbHBaMzlKek1fUXBEY2RuWUpmbzBoR2VQWlFsdWY5dFNQRW1WZmJUbTQtYXRrdGk0RDQ4S2hiZWN6QkpB?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPRXRxSE5MSXV3aE4zZHhWSWJKTHozZDgzQTBEWWg0bnBkREY3XzA0NmZ1MHZ2TUNPbVJheUl2UWtWcjRpSnlmbHBaMzlKek1fUXBEY2RuWUpmbzBoR2VQWlFsdWY5dFNQRW1WZmJUbT
+
+---
+
+### 何小鹏与机器人IRON到广州车展小米展台互动，现场喊“小米大卖” - 新浪财经
+
+**发布日期**: 2026-11-27
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxObWVvdGxaTm9UR2J5bkR2VFZkVkhZY2VaU3NuUFU2THZCV0NwSk4zeFdoMFMwSTFpWWJOMTVGQkR6ZUhLWTN0YUdqbGJTSWs5THhJaFdDTlZIdmlYcDVEY1g1TVlWa1JFMVg4R1VJMXZmTVJWWm9mbXpHbXNEUDE5NHln?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxObWVvdGxaTm9UR2J5bkR2VFZkVkhZY2VaU3NuUFU2THZCV0NwSk4zeFdoMFMwSTFpWWJOMTVGQkR6ZUhLWTN0YUdqbGJTSWs5THhJaFdDTlZIdmlYcDVEY1g1TVlWa1JFMVg4R1VJMX
+
+---
+
+### 何小鹏带着机器人打卡小米展台，与李肖爽合影，共祝小米大卖，小鹏大卖 - 新浪财经
+
+**发布日期**: 2026-11-27
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE9BOHNva2JTQWxPZ3JwcWhxZzNZVlpYN2lXODB2a0gyNHdiSUNLOXBjTVUwR0NCdHNSOWg4aXZrQXhIRHRjVEdYaFJ5UzZDaG5Ma1ZvWWRmTlJJQm1LdlRwM0d5ZVAyNC1Jamp3STBqbkQ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9BOHNva2JTQWxPZ3JwcWhxZzNZVlpYN2lXODB2a0gyNHdiSUNLOXBjTVUwR0NCdHNSOWg4aXZrQXhIRHRjVEdYaFJ5UzZDaG5Ma1ZvWWRmTlJJQm1LdlRwM0d5ZVAyNC1Jamp3STBqbk
+
+---
+
+### 小米发布Xiaomi Auto World Model 2.0：汽车与机器人共用一套架构 - 凤凰网
+
+**发布日期**: 2026-11-27
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HRENpYVF3UkVUZFR0eExvandXT0lGeFdrQ0ppelRLdC0wekxaTmstVk1UTkxtS3djTDJ5SlNTUk9vakh5eUFBUQ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HRENpYVF3UkVUZFR0eExvandXT0lGeFdrQ0ppelRLdC0wekxaTmstVk1UTkxtS3djTDJ5SlNTUk9vakh5eUFBUQ?oc=5" target="_blank">小米发布Xiaomi Auto World Model 2
+
+---
+
+### 何小鹏带着 IRON 机器人去小米展台串门 - 新浪财经
+
+**发布日期**: 2026-11-27
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE5LTXo1N2NWbHJpQWJyTGlOQVNTVWd0SXNsR3Y4aGdlUkVhQU1XaFRqMXJrbm9iUktkLTE5di1GRHJOVlpHVUxKVXZ0VEVkVVVJcFhBdzhadGp2bGxkREwyNXlQWXJMRnRMTzA5cUNialI?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5LTXo1N2NWbHJpQWJyTGlOQVNTVWd0SXNsR3Y4aGdlUkVhQU1XaFRqMXJrbm9iUktkLTE5di1GRHJOVlpHVUxKVXZ0VEVkVVVJcFhBdzhadGp2bGxkREwyNXlQWXJMRnRMTzA5cUNial
+
+---
+
+### 汽车和机器人开始共用“大脑”？小米公布世界模型2.0 - 光通信Pro
+
+**发布日期**: 2026-11-27
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UR2cwYjkyZHV6bEhKZUc2cVBCRDRROExLeGFDQXdTZmNrRkd1ODM3TjhsMkdLWUtnYnJwU2ZTRV9RbXROMmlGYXJvall0MXVSalVFWDU4OA?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UR2cwYjkyZHV6bEhKZUc2cVBCRDRROExLeGFDQXdTZmNrRkd1ODM3TjhsMkdLWUtnYnJwU2ZTRV9RbXROMmlGYXJvall0MXVSalVFWDU4OA?oc=5" target="_blank">汽车和机器人开始共
+
+---
+
+### 何小鹏携机器人IRON去逛了小米展台，称机器人“把我认作雷军，一直喊我雷军、雷军” - Sohu
+
+**发布日期**: 2026-11-27
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXllUVZUZ0ZjVEhlajR5SFZWMjhCTHFCZk5WeTViV1c5TmFXbWlJbDRRMHJnRlZ3VXpENEVLOFo3Y3JQUEEzMFBpVlVCdUtjcndHQU11S2RBaFBpbTJ5SXZLQkZPNXdkczFsNFdTVXQxdFY2Q2VoN0xvQ1RCbzgtaW41ckktYjRxdnFhTQ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXllUVZUZ0ZjVEhlajR5SFZWMjhCTHFCZk5WeTViV1c5TmFXbWlJbDRRMHJnRlZ3VXpENEVLOFo3Y3JQUEEzMFBpVlVCdUtjcndHQU11S2RBaFBpbTJ5SXZLQkZPNXdkczFsNFdTVX
+
+---
+
+### 扫地机器人推荐2026年哪款值得买？3个维度+5款实测说清+FAQ - 手机新浪网
+
+**发布日期**: 2026-11-25
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxQak9zOFVyYnowOVNkREYtbW16OU8yMS04NUs1UVRuNi03LVZfZ3JqcVk2b3A4ZUtzTWxueEx4SmszZG12cVpseldXVG0wdlR1S1hkdGdTTlNlcEVSc3FhZi15TGhxMFgxTnlmNUl3anRLa0FJNzBOVDM0ajFFVW5jUQ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQak9zOFVyYnowOVNkREYtbW16OU8yMS04NUs1UVRuNi03LVZfZ3JqcVk2b3A4ZUtzTWxueEx4SmszZG12cVpseldXVG0wdlR1S1hkdGdTTlNlcEVSc3FhZi15TGhxMFgxTnlmNUl3an
+
+---
+
+### 【大咖观点】小米雷军：具身智能机器人未来一定是一个巨大的产业机会，它的想象力会超过汽车产业 - 新浪财经
+
+**发布日期**: 2026-11-25
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMidkFVX3lxTFBTWmN6Tng0NGs2MVY5SDZpLWlDTTFmV1c4cUdHWUduSFBTSlFFZEVRdFotR05VQ0lHWkhINFo4YXJWSC1pVDFLWlc0d1ZRSEpTY2Z1RUhkQm5LNm41THJGSTROby1SSGRRdTJCZUstS2cwa2c3ZkE?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBTWmN6Tng0NGs2MVY5SDZpLWlDTTFmV1c4cUdHWUduSFBTSlFFZEVRdFotR05VQ0lHWkhINFo4YXJWSC1pVDFLWlc0d1ZRSEpTY2Z1RUhkQm5LNm41THJGSTROby1SSGRRdTJCZUstS2
+
+---
+
+### 扫地机器人小米怎么选？2026年米家全系避坑指南，3类人闭眼入+FAQ - 新浪网
+
+**发布日期**: 2026-11-25
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zaHo2TEVldzNFWUw2LWpkT0VfTFpoUlVFVWUxY2dCUnp0ZnBhb2M4a09SZkZaZ1BQNWljbE50cmNZcmRnNmZhY25MQzR1ejRDZ0dyNVBQelhvX01lcXc0?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zaHo2TEVldzNFWUw2LWpkT0VfTFpoUlVFVWUxY2dCUnp0ZnBhb2M4a09SZkZaZ1BQNWljbE50cmNZcmRnNmZhY25MQzR1ejRDZ0dyNVBQelhvX01lcXc0?oc=5" target="_blank"
+
+---
+
+## Sunday Robotics
+
+### Samsung To Unveil Its First Humanoid Robot At CES 2027 - Forbes Middle East
+
+**发布日期**: 2026-11-29
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZnYzMDB6c3RmdXUtdnZFOWFhcXVKNjBucHN0OHBlRHJycGVjYUxycHNNSDRtOF9KSjZDN1dVeW50MGFzdVZ1dVVta0d5N1dnS0s0ZlFqTlROSkM1QnB5Y0NiekJ6YTBxZE9hVkxVSF9GeHJTMlRpaXZOdUROQ01fZzRfb3owSl9RcUlybFBkVm5abFlkNkNfUlZKMWF5Znlja2ZnNGJOX3lwa3FLOHFJdzV0Q1JqV3JJ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZnYzMDB6c3RmdXUtdnZFOWFhcXVKNjBucHN0OHBlRHJycGVjYUxycHNNSDRtOF9KSjZDN1dVeW50MGFzdVZ1dVVta0d5N1dnS0s0ZlFqTlROSkM1QnB5Y0NiekJ6YTBxZE9hVkxVSF
+
+---
+
+### Samsung Electronics plans January debut for first humanoid robot - Mezha.net
+
+**发布日期**: 2026-11-29
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUHhFcU1ra2RiOE5HMHdTUXd4d25mY3RJVzRkeVVwOGJCMl8tNTZsSnpsZXVfeXNmRndZRS0wVWhHUnRUNkVPalFuOFlLZmQ1TkZZQ1lvU2VsU1RzM0NmSldoU09nZGVnMUx4QndhNXFJRXZLQW4ySnVxdkgxbFNjRzM2M3d5cnJsRXdDeg?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPUHhFcU1ra2RiOE5HMHdTUXd4d25mY3RJVzRkeVVwOGJCMl8tNTZsSnpsZXVfeXNmRndZRS0wVWhHUnRUNkVPalFuOFlLZmQ1TkZZQ1lvU2VsU1RzM0NmSldoU09nZGVnMUx4QndhNX
+
+---
+
+### Samsung to debut its 1st humanoid robot at CES 2027 - The Korea Times
+
+**发布日期**: 2026-11-29
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmhFd1hPOVA4V3V6aGRfRFpjOEt5dVJxVFY5amZoS0xPOEdJSTZ0N00zWWZRNWZfTGd3b2pyei1YN05qU1RDNGJqMndBNE9wc3BzNGVmRV9vOHB5REhLWVhfYTNwQTRQNUhEb3FJSnVVVzhmbzBqTUZybWpHSDRmVTBrb0RQWVdwLTczbjBpZkQxdlBOZnJZWEJMVUtYQmvSAaQBQVVfeXFMTi1OUWVDQ016UVh0ajFqNVNvMmZDWW9SYXBRX2NZR3VhTFFJZmJSMGNFSmM1ZTNOV2tGc1VkdTlHTU1hbzZnenRONzFlOGI0MFY3Nll4VDF4Um9YaDNOZFZiWkszUzR2VENqbzExLWh1RDd6V25CRzNVaU9ZX0dBNEV5RXZnd29iU2ZNemE4WGR4ZDkxQXhPR0hwX0F0NnVCNC1ONUE?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmhFd1hPOVA4V3V6aGRfRFpjOEt5dVJxVFY5amZoS0xPOEdJSTZ0N00zWWZRNWZfTGd3b2pyei1YN05qU1RDNGJqMndBNE9wc3BzNGVmRV9vOHB5REhLWVhfYTNwQTRQNUhEb3FJSn
+
+---
+
+### Samsung to deploy humanoid robots in production lines by latter half of 2027 - Hankyoreh : English Edition
+
+**发布日期**: 2026-11-30
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MQmpyVDN4b1d1QlZ4eTE0d0NKeW1VdS02RFA1QUVsbExKTUxmdmJ5Y256TTVLSWQ1Z1BqZEpQR1UyY0x6MWlfR0M2UW5hMUJmakhkN1pQeVlLdDFGUl8wQkRVSVZ4S05rbTluSVgzQW91Y015OXZDVTZZSQ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE1MQmpyVDN4b1d1QlZ4eTE0d0NKeW1VdS02RFA1QUVsbExKTUxmdmJ5Y256TTVLSWQ1Z1BqZEpQR1UyY0x6MWlfR0M2UW5hMUJmakhkN1pQeVlLdDFGUl8wQkRVSVZ4S05rbTluSVgzQW
 
 ---
 
 ## Industry News
 
-### China’s new export rules may block US access to robotics hardware
+### How Generative Bionics built a humanoid robot in six months
 
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/)
-
-
-
----
-
-### MassRobotics, AWS, NVIDIA seeking physical AI startups
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/)
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/)
 
 
 
 ---
 
-### China imposes export controls on robotics
+### How Generative Bionics built a humanoid robot in six months
 
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/)
-
-
-
----
-
-### Why humanoids need more than position feedback
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/)
-
-
-
----
-
-### Can robots help America build nuclear reactors faster?
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/)
-
-
-
----
-
-### MassRobotics, AWS, NVIDIA seeking physical AI startups
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/)
-
-
-
----
-
-### China imposes export controls on robotics
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/)
-
-
-
----
-
-### Why humanoids need more than position feedback
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/)
-
-
-
----
-
-### Can robots help America build nuclear reactors faster?
-
-**发布日期**: 2026-11-30
-**链接**: [查看原文](https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/)
+**发布日期**: 2026-12-01
+**链接**: [查看原文](https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/)
 
 
 
