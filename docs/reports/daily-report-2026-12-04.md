@@ -13,7 +13,7 @@ type: report
 
 本期共收录:
 - **学术论文**: 0 篇
-- **公司动态**: 31 条
+- **公司动态**: 49 条
 - **行业资讯**: 0 篇
 
 ---
@@ -38,131 +38,152 @@ type: report
 
 ## 🏢 产业动态
 
-本期收录 31 条公司动态：
+本期收录 49 条公司动态：
 
 
 ### Agility Robotics
 
-**Agility’s Digit Humanoid Robot Joins US Air Force To Inspect Aircraft - Forbes**
-- 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcl9WNnJFc0ZydVJPamttRVoxM2dPTXV3X0YyQUJJYTBjZXk5c0Y1Zy1YLU9GaU1vWVdxUnhCSDFfVlZJS0J0cE5CczlNOUp0OWJhT3JTMDJ0aUd2bEhLdTNlVEZmeUdNbFQxRld1SDlMVldFeHFCVnF4RDdrc3lqeU9pRl9xZXF4VUpyV0x2OXdINkwzbnVkb19JMWlud1U0R0FnQzdmOXdJVkFVbDhtUDVBNUVlbjQ2cWp3QkFCTEY?oc=5](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcl9WNnJFc0ZydVJPamttRVoxM2dPTXV3X0YyQUJJYTBjZXk5c0Y1Zy1YLU9GaU1vWVdxUnhCSDFfVlZJS0J0cE5CczlNOUp0OWJhT3JTMDJ0aUd2bEhLdTNlVEZmeUdNbFQxRld1SDlMVldFeHFCVnF4RDdrc3lqeU9pRl9xZXF4VUpyV0x2OXdINkwzbnVkb19JMWlud1U0R0FnQzdmOXdJVkFVbDhtUDVBNUVlbjQ2cWp3QkFCTEY?oc=5)
+**65-pound-deadlifting humanoid robot heads to US Air Force aircraft inspections - Interesting Engineering**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkl3RkJ3Y05icDVGTG9RcGZlOHlMN191VnZmTlV1WEMtYlNxaEI1YkpGcnd2V1c3T0RpdVdMMm82Q0hQWVRHOXNMVU1GNmdtRnowYXRBMDBzbEhmNTZmbVlVOFpXOS1pQU8zc0x3ZGhuZ0tHTUtOU2hrdXVqZC1xSS1QY1UxUmtiaV9ZcFM3djd3Rk0yUTlpakpJMG5XcE1UYU00?oc=5](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkl3RkJ3Y05icDVGTG9RcGZlOHlMN191VnZmTlV1WEMtYlNxaEI1YkpGcnd2V1c3T0RpdVdMMm82Q0hQWVRHOXNMVU1GNmdtRnowYXRBMDBzbEhmNTZmbVlVOFpXOS1pQU8zc0x3ZGhuZ0tHTUtOU2hrdXVqZC1xSS1QY1UxUmtiaV9ZcFM3djd3Rk0yUTlpakpJMG5XcE1UYU00?oc=5)
 - 简介: 
 
-**U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections - The Robot Report**
-- 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDFIQnI3RVpzTm5pRWFyZnd4WWlwZmlLazdoYjFLWDlhTk13WE84MWtDRVkyM09sUk5lcDdWVmZWTUh0dzdUakVKa3BmOWtPSWgySlBvUUVPaUotRkpEekhFWlRyMTF6ZUxUSm5PZmlzVmN3a2NCd1FjOWlqTjJWN3p0MVVlZF96Zkw1TUZRYnpnLVd2c2EwLTA2R0dFLW81dEpV?oc=5](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDFIQnI3RVpzTm5pRWFyZnd4WWlwZmlLazdoYjFLWDlhTk13WE84MWtDRVkyM09sUk5lcDdWVmZWTUh0dzdUakVKa3BmOWtPSWgySlBvUUVPaUotRkpEekhFWlRyMTF6ZUxUSm5PZmlzVmN3a2NCd1FjOWlqTjJWN3p0MVVlZF96Zkw1TUZRYnpnLVd2c2EwLTA2R0dFLW81dEpV?oc=5)
+**Digit Humanoid Robot Joins USAF Inspections - MiGFlug**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDkwUWhaQmxTNm92N0gyNHhLbEdxQlhrSG10RkNiSXR6RkJGVjd6d0hfVzdEQzNOQ3RxQThBdmVjdWZnZTB6Y0xmREdGaUpURjZJVHdibGhFc01pWXpJOUwtYTBlME5YRTNqc3doOXpRWjF0QkJ2TnYyeDVacVVmeUdJazNaNFlSRmlhenRIYU1MQ2pQUDItMTFwWm1xOGdEb3hVR0JVX0tBM1FWeWpUUFF5TFE?oc=5](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDkwUWhaQmxTNm92N0gyNHhLbEdxQlhrSG10RkNiSXR6RkJGVjd6d0hfVzdEQzNOQ3RxQThBdmVjdWZnZTB6Y0xmREdGaUpURjZJVHdibGhFc01pWXpJOUwtYTBlME5YRTNqc3doOXpRWjF0QkJ2TnYyeDVacVVmeUdJazNaNFlSRmlhenRIYU1MQ2pQUDItMTFwWm1xOGdEb3hVR0JVX0tBM1FWeWpUUFF5TFE?oc=5)
 - 简介: 
 
-**Asylon wins US Air Force contract for Agility’s Digit humanoid robot - Robotics & Automation News**
-- 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMikAJBVV95cUxQSHVtUjdqUF80WjNraGE1MVgxVmtsQjYyQWFTcFZmal9FeUVQQksxOTBqOGo5bjU3T1J2RkJaMzlGZ0ZYcWp4X05pN3FHYjJPZndlUlFUN0ZJNEcxRDl0S3FKOVZHbDFlTDNqTzc4MENkQ3JLQnE5NGJlUHg4X29BeEJzblJKVjVmT19INDlRU3NRdVV0cG5ldGI5M1oxblJmUHoxbVVTd01xUElNbTczZzlwVUtIa0Z3VFM5cktER3FuQmtYUTlWOUV3OW5Sa1ppQXUwQkNvNmVLVzVLdGZlczJoejlyYjZlMEdKZXIxOFFIMW5nMUxmb1ZjQzhLV3h0THdfSnkya2pXTWxmMGRiTA?oc=5](https://news.google.com/rss/articles/CBMikAJBVV95cUxQSHVtUjdqUF80WjNraGE1MVgxVmtsQjYyQWFTcFZmal9FeUVQQksxOTBqOGo5bjU3T1J2RkJaMzlGZ0ZYcWp4X05pN3FHYjJPZndlUlFUN0ZJNEcxRDl0S3FKOVZHbDFlTDNqTzc4MENkQ3JLQnE5NGJlUHg4X29BeEJzblJKVjVmT19INDlRU3NRdVV0cG5ldGI5M1oxblJmUHoxbVVTd01xUElNbTczZzlwVUtIa0Z3VFM5cktER3FuQmtYUTlWOUV3OW5Sa1ppQXUwQkNvNmVLVzVLdGZlczJoejlyYjZlMEdKZXIxOFFIMW5nMUxmb1ZjQzhLV3h0THdfSnkya2pXTWxmMGRiTA?oc=5)
+**US Air Force Adds Humanoid Robot to Aircraft Inspection Operations - The Defense Post**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3A2VmltOWZPZVU2eWtZdnhycG42NkpVUVZtSUxjaC00VWlVQ3RjSGppc21QbUhfZ1Q4U3lFRUVZWk1jWjBYZmp5LWpxanJranhocXB3YnFLT2U1dGxKMkdLc0psQm9PblZBU05HeXVRblpkSlczQlRqUkhqS19tVmRiWmxBWTNvUVhN0gGLAUFVX3lxTE9rcDZWaW05Zk9lVTZ5a1l2eHJwbjY2SlVRVm1JTGNoLTRVaVVDdGNIamlzbVBtSF9nVDhTeUVFRVlaTWNaMFhmanktanFqcmtqeGhxcHdicUtPZTV0bEoyR0tzSmxCb09uVkFTTkd5dVFuWmRKVzNCVGpSSGpLX21WZGJabEFZM29RWE0?oc=5](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3A2VmltOWZPZVU2eWtZdnhycG42NkpVUVZtSUxjaC00VWlVQ3RjSGppc21QbUhfZ1Q4U3lFRUVZWk1jWjBYZmp5LWpxanJranhocXB3YnFLT2U1dGxKMkdLc0psQm9PblZBU05HeXVRblpkSlczQlRqUkhqS19tVmRiWmxBWTNvUVhN0gGLAUFVX3lxTE9rcDZWaW05Zk9lVTZ5a1l2eHJwbjY2SlVRVm1JTGNoLTRVaVVDdGNIamlzbVBtSF9nVDhTeUVFRVlaTWNaMFhmanktanFqcmtqeGhxcHdicUtPZTV0bEoyR0tzSmxCb09uVkFTTkd5dVFuWmRKVzNCVGpSSGpLX21WZGJabEFZM29RWE0?oc=5)
 - 简介: 
 
-**Agility Robotics Stock Spikes on Humanoid Air Force Contract - Benzinga**
-- 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGE5WmE0aWI3WVhsdFU1NnRTTWU0VlZwdjgtU3hzX25GQ29ial9yS1RqX1F0RXZRTFBaaUNPV19CQURfcGttZUxDbncxajg0bVB3THJJTGFTZFM3dnZaLXJaYk5HR1czUm9QN1VDZ2UtWndaZUlIZ0ptOGRVdnlJd0RsdkxVbkFXLXdqSEhRb190dUZqMXVDbWxVdHJuMFYwTERmNkVzQnRibHRhRU50TVNENm5ncm9kWGJaRUlB?oc=5](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGE5WmE0aWI3WVhsdFU1NnRTTWU0VlZwdjgtU3hzX25GQ29ial9yS1RqX1F0RXZRTFBaaUNPV19CQURfcGttZUxDbncxajg0bVB3THJJTGFTZFM3dnZaLXJaYk5HR1czUm9QN1VDZ2UtWndaZUlIZ0ptOGRVdnlJd0RsdkxVbkFXLXdqSEhRb190dUZqMXVDbWxVdHJuMFYwTERmNkVzQnRibHRhRU50TVNENm5ncm9kWGJaRUlB?oc=5)
+**Asylon Wins Multi-Million Dollar Air Force Contract to Bring Agility's Humanoid Robot to Aircraft Inspections - AI Insider**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVJ4MVlGc3NvbkFsY19DdC1OcUlwRlVJTkN0MEM4OHFwLTVsa21LazFuQmRqOGc5VmNuWm5hbkZWdGI0d21LQnVVNXlPQkZqcEpYbEhxeVREWXhxNXBtMU1BU2VYN1VMY1NxbUtUVUFibk5vdldTNHlHZnMxSmkxZmUybVhPZnE5TllNc3M0UXlORk1NNl9pMHNQWHE1OENsc01CTmhrclk4N2lrem1zSF9ZYnQ3RXdFU0stR01OR1F2bXF6Y3dVMDRWNE1jcy00enlWajE5M0hocHZVMkQ0?oc=5](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVJ4MVlGc3NvbkFsY19DdC1OcUlwRlVJTkN0MEM4OHFwLTVsa21LazFuQmRqOGc5VmNuWm5hbkZWdGI0d21LQnVVNXlPQkZqcEpYbEhxeVREWXhxNXBtMU1BU2VYN1VMY1NxbUtUVUFibk5vdldTNHlHZnMxSmkxZmUybVhPZnE5TllNc3M0UXlORk1NNl9pMHNQWHE1OENsc01CTmhrclk4N2lrem1zSF9ZYnQ3RXdFU0stR01OR1F2bXF6Y3dVMDRWNE1jcy00enlWajE5M0hocHZVMkQ0?oc=5)
 - 简介: 
 
-**Asylon Robotics and Agility Robotics Win U.S. Air Force SBIR Contract to Deploy Digit for Autonomous Aircraft Inspections - Quiver Quantitative**
+**Agility Robotics, Inc. (AGLT) Digit Joins Multi-Million-Dollar Air Force Contract - TradingView**
 - 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2otTkxoazZFOVVacFVPVDNmOEN6VHdyQ0ZOcFYzWG51MUwxQTdaaloyR3h0c2lnRDZYMDJsMFU5dmZGT1dWYWR0Vnd5amFQT2xWclFaa3gxRkloeTFVWE5RZjc5dlB0bGF3RzNoWUhkWU94VVJwaGhzanBGeVQwZnAyajA5bjllMHNDV0ZSNFhNVXZhRUFaLVVHOWd1cVppbHcwWk5oTXF6TmlKY2dGQUtsUFhWNXBBWnJ1ZmU2UU1aNkhldDFkNHlYVHR1ZFU5WUJwQlBwdFFUT0FULU5JU3RCdXZQTm44Y0E?oc=5](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2otTkxoazZFOVVacFVPVDNmOEN6VHdyQ0ZOcFYzWG51MUwxQTdaaloyR3h0c2lnRDZYMDJsMFU5dmZGT1dWYWR0Vnd5amFQT2xWclFaa3gxRkloeTFVWE5RZjc5dlB0bGF3RzNoWUhkWU94VVJwaGhzanBGeVQwZnAyajA5bjllMHNDV0ZSNFhNVXZhRUFaLVVHOWd1cVppbHcwWk5oTXF6TmlKY2dGQUtsUFhWNXBBWnJ1ZmU2UU1aNkhldDFkNHlYVHR1ZFU5WUJwQlBwdFFUT0FULU5JU3RCdXZQTm44Y0E?oc=5)
+- 链接: [https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZHBqc3BKODBGc2RXS01UQjRJSEFDUDFvOHpZeGVWTFZWazRyQmJWVGg1VmEyZG5ZYkNjTWFPdW1HbVItenVOck5PODM5RzJabU1yTWx0NUJRb0pwTW1WNFJPVGlFUXdFNUhMVjdsZlZ0QnJOYTBJNDBHVnVUREVQNktfUU04Vkgtb01kVTNhRzl1ZWFFbFJtVmkzZmQzSUc0VDhEX0hwQmhRY3FqeUc3QXZ2TjNXbHFqYlVxc0plZFNjMENIdDNnZTdKQjJxeG1OVldWaktn?oc=5](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZHBqc3BKODBGc2RXS01UQjRJSEFDUDFvOHpZeGVWTFZWazRyQmJWVGg1VmEyZG5ZYkNjTWFPdW1HbVItenVOck5PODM5RzJabU1yTWx0NUJRb0pwTW1WNFJPVGlFUXdFNUhMVjdsZlZ0QnJOYTBJNDBHVnVUREVQNktfUU04Vkgtb01kVTNhRzl1ZWFFbFJtVmkzZmQzSUc0VDhEX0hwQmhRY3FqeUc3QXZ2TjNXbHFqYlVxc0plZFNjMENIdDNnZTdKQjJxeG1OVldWaktn?oc=5)
 - 简介: 
 
 
-### Industry News
+### Figure AI
 
-**U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections**
-- 发布时间: 2026-12-03
-- 链接: [https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/)
+**Top 15 Physical AI Companies Transforming the Robotics Industry - Market.us**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMihAFBVV95cUxPMDBrSXFtMENqUzFyakJxY2RXVkwtTFVTU0ZZRXJycTF5akt4dXZTd2F3bm43d2hNcGhXZy1COGd1aGV4bHozMzBZUWR3YVFBZ3Vza0hRajFOREtId1BZSktxZ2ZvOXh2a0R3aE9SWERnWHM4UVY0cEo1d2M1VmxKa2RLdkU?oc=5](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMDBrSXFtMENqUzFyakJxY2RXVkwtTFVTU0ZZRXJycTF5akt4dXZTd2F3bm43d2hNcGhXZy1COGd1aGV4bHozMzBZUWR3YVFBZ3Vza0hRajFOREtId1BZSktxZ2ZvOXh2a0R3aE9SWERnWHM4UVY0cEo1d2M1VmxKa2RLdkU?oc=5)
 - 简介: 
 
-**e-con Systems launches the Darsi Ultra edge AI compute platform**
-- 发布时间: 2026-12-03
-- 链接: [https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/)
-- 简介: 
 
-**U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections**
-- 发布时间: 2026-12-03
-- 链接: [https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/)
-- 简介: 
+### Sunday Robotics
 
-**e-con Systems launches the Darsi Ultra edge AI compute platform**
-- 发布时间: 2026-12-03
-- 链接: [https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/)
+**WATCH: China Unveils First Humanoid Robot Soldier Ahead Of Zhuhai Airshow Alongside Four-Legged ‘Robot Wolves’ - The Sunday Guardian**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUXlteV9fU1RrR0Z6QjN4Sk90aVY2dS0xTHQ0Wm5GOW5wN2JXdk12VUNqY0pZeTNSZm5qUjd5OTdVVGkwWURVMU92Y2g5WEdDdE90d3FZaHJFWm01MzZ4a2RnaUtxQzc3emRpU0puak1hbHNRcl9GUDZRS0ExZUtVV01DeHM4S2MtQTl2R1liQlVGWHN3dFpWeHNZZHZzS1lYYVVlZ3BlcFNfSHRSVURPVFFOTDhEVlBWVGNzU0N2aGhHbURDM252Q0ZRUlpjUWNhWm1vUVozZlNRa2M0ZWhTRno3OE9oX2E1c0ln?oc=5](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUXlteV9fU1RrR0Z6QjN4Sk90aVY2dS0xTHQ0Wm5GOW5wN2JXdk12VUNqY0pZeTNSZm5qUjd5OTdVVGkwWURVMU92Y2g5WEdDdE90d3FZaHJFWm01MzZ4a2RnaUtxQzc3emRpU0puak1hbHNRcl9GUDZRS0ExZUtVV01DeHM4S2MtQTl2R1liQlVGWHN3dFpWeHNZZHZzS1lYYVVlZ3BlcFNfSHRSVURPVFFOTDhEVlBWVGNzU0N2aGhHbURDM252Q0ZRUlpjUWNhWm1vUVozZlNRa2M0ZWhTRno3OE9oX2E1c0ln?oc=5)
 - 简介: 
 
 
 ### Tesla
 
-**Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next. - The Motley Fool**
-- 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMirgFBVV95cUxOMG1UNU5hLVdvNjNVclZjTWoxeTFRdjN3RFBpZmtwVjEtSHI5MTQ1aGlaXzRadXFhWkZkNGxseWpyZGd0OWNLb1NLV3AwaDFRa2c2NHMtUGR2clJYc1l2Y2pMWW9zSl9YVkNmV3RPQU9KT0ZfOThIYWdLTWZ6ZG5GOENzb0h0bUJPcWlNQWtEX0ZTLW9vLTQydTZOZHAtZk5WdVhEdDhnVVJQYktVa0E?oc=5](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMG1UNU5hLVdvNjNVclZjTWoxeTFRdjN3RFBpZmtwVjEtSHI5MTQ1aGlaXzRadXFhWkZkNGxseWpyZGd0OWNLb1NLV3AwaDFRa2c2NHMtUGR2clJYc1l2Y2pMWW9zSl9YVkNmV3RPQU9KT0ZfOThIYWdLTWZ6ZG5GOENzb0h0bUJPcWlNQWtEX0ZTLW9vLTQydTZOZHAtZk5WdVhEdDhnVVJQYktVa0E?oc=5)
+**Tesla Optimus Robots: 2025 Delivery Launch, 1M Annual Production Target, Elon Musk Claims Zero Global Rivals - 36氪**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVGlTYWVqejVUcU9XU2ZvdFBESnF4c1lPQTlYWlBlSVV0M3l6bXV2clJHa2l6VGthQU04LWFyT2lmRlNGMUlQa3o4QjM0bFVka2Jr?oc=5](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVGlTYWVqejVUcU9XU2ZvdFBESnF4c1lPQTlYWlBlSVV0M3l6bXV2clJHa2l6VGthQU04LWFyT2lmRlNGMUlQa3o4QjM0bFVka2Jr?oc=5)
 - 简介: 
 
-**Musk expects Optimus to be available 'in about a year' - Howl.Link**
-- 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMiO0FVX3lxTE5kWVl6M1BGeTJEZDBjN3BTRVlPUm9FWFpUbm9TNWNXYXhWUGhvSGxQQVlxdjdJakdna0RR?oc=5](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5kWVl6M1BGeTJEZDBjN3BTRVlPUm9FWFpUbm9TNWNXYXhWUGhvSGxQQVlxdjdJakdna0RR?oc=5)
+**Elon Musk Teases Launch Date For Optimus Orders In Shareholder Meeting - Forbes**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5wbjhtSDEwb0d2b1R6OHdnYm9vV0NxZnhmazR3Z3dCcXFtWTdDRWhKNDhUUkc1dDU1SUcxS2ZlMTJmeUdsV3dnNzNDS3ZRa3pvWHNZSjRZUlRCalJ1TURBaWg3RVJJQUlPV0tUNzlUOFpRVjFBeXkxMGJaNDJ4bVJIYTNCMHF2eWpTSmc2bk5acDhBUjZLSk8zd0tMWEF2NVExOXRRbVV0TlFvWGIxeHU3WjUteWFySGgzaFI2dHllUQ?oc=5](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5wbjhtSDEwb0d2b1R6OHdnYm9vV0NxZnhmazR3Z3dCcXFtWTdDRWhKNDhUUkc1dDU1SUcxS2ZlMTJmeUdsV3dnNzNDS3ZRa3pvWHNZSjRZUlRCalJ1TURBaWg3RVJJQUlPV0tUNzlUOFpRVjFBeXkxMGJaNDJ4bVJIYTNCMHF2eWpTSmc2bk5acDhBUjZLSk8zd0tMWEF2NVExOXRRbVV0TlFvWGIxeHU3WjUteWFySGgzaFI2dHllUQ?oc=5)
 - 简介: 
 
-**Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next. - The Globe and Mail**
+**Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next. - Nasdaq**
 - 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZkVUWkt2U3ljd2s4dXJ0TGFnMk1ySDkxZGN2WWN2WWI4WnZWV2dCcGluc1RRdy1jbXdMbFFwNDNmMm1oVURENWd2Z25zM20xVmpOSl9KZ0Rfd29sY1NfM1M3X2x2YVQ4SWdqNmFFNm9FYndHMGdpSHg4R0V2R1RJUlR5ZnFNaUZuMFdTYlI3ekExeWQydkptWFhmYmc3QnF4QkVOcHZvUy1hbTVObHozclpSV3lZdDVQUEhQZ1Vua0IxVnlTY1lDcGZZVDAwT0M2dzNzc2Z1dGxtMDBSTEtIT19SVUxMUQ?oc=5](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZkVUWkt2U3ljd2s4dXJ0TGFnMk1ySDkxZGN2WWN2WWI4WnZWV2dCcGluc1RRdy1jbXdMbFFwNDNmMm1oVURENWd2Z25zM20xVmpOSl9KZ0Rfd29sY1NfM1M3X2x2YVQ4SWdqNmFFNm9FYndHMGdpSHg4R0V2R1RJUlR5ZnFNaUZuMFdTYlI3ekExeWQydkptWFhmYmc3QnF4QkVOcHZvUy1hbTVObHozclpSV3lZdDVQUEhQZ1Vua0IxVnlTY1lDcGZZVDAwT0M2dzNzc2Z1dGxtMDBSTEtIT19SVUxMUQ?oc=5)
+- 链接: [https://news.google.com/rss/articles/CBMingFBVV95cUxOdUJWU01NVzhudGl0Sk41LXJFeEhycFhpT1pLMFppblZkYkpnUnYyNkx0U1EtalFzWmpoYlRwaF9iT0QzeEd1NThsaW8wWjN3NEJVSTNlWFRaR2JobGtPanl2Z1cwN19XY3VnR09VQmhWRXJieFQtRjJBMGt0TjRMek1NY1ZJU2VQY2pnOGNsMXZVZWNIQ2lXQ2g5cEtwdw?oc=5](https://news.google.com/rss/articles/CBMingFBVV95cUxOdUJWU01NVzhudGl0Sk41LXJFeEhycFhpT1pLMFppblZkYkpnUnYyNkx0U1EtalFzWmpoYlRwaF9iT0QzeEd1NThsaW8wWjN3NEJVSTNlWFRaR2JobGtPanl2Z1cwN19XY3VnR09VQmhWRXJieFQtRjJBMGt0TjRMek1NY1ZJU2VQY2pnOGNsMXZVZWNIQ2lXQ2g5cEtwdw?oc=5)
 - 简介: 
 
-**Tesla Commissions 1M-Unit Optimus Line at Fremont, AI5 Chip Set for Q2 2027 - BASENOR - Tesla Accessories**
+**Tesla Chair Steers Clear of SpaceX Deal at Shareholder Meeting - Bloomberg.com**
 - 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDBza25DV0ZVd1ZYMDl6MUlHYnJSVmxrY3lwaTJjLU93aVFRZ19EZEhWOXROaERIWk5Zd2VHa1JlMEJxX1k4bVZYUHR2NFBzcnh4WERmQk9ncnJiZVZmVkczeWpiLWFTRTY4OXc4S3loRVNNR3RqQTB2c3ZPaEhGaDl5OS1tM2ltb3lDRHJRajhqLTI4WHU2MkJ5TkdJWXY5TnllX2ZDcW9lZVctMXc?oc=5](https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDBza25DV0ZVd1ZYMDl6MUlHYnJSVmxrY3lwaTJjLU93aVFRZ19EZEhWOXROaERIWk5Zd2VHa1JlMEJxX1k4bVZYUHR2NFBzcnh4WERmQk9ncnJiZVZmVkczeWpiLWFTRTY4OXc4S3loRVNNR3RqQTB2c3ZPaEhGaDl5OS1tM2ltb3lDRHJRajhqLTI4WHU2MkJ5TkdJWXY5TnllX2ZDcW9lZVctMXc?oc=5)
+- 链接: [https://news.google.com/rss/articles/CBMiswFBVV95cUxQdk5BSFR5NlJoUHd5VnJERXNfeXdORUE4MVRiSVdiSmdvNkNuZDFkRklra2pRYzRqemx2ekpZVUpkYlo2WmY1cVhHSW4yMXprb0ExdmhJXzc5enhLVWhOeVNMVkhZakpiZDFzazFYeEJXUEJxSUJ5X1FRdEY1S0RHMmduaFF1YU1JenFkQjFGUjlWLVFmOFF3aHBCdDJHTUNEenllOWY4akRTNmdmREtydG5ldw?oc=5](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdk5BSFR5NlJoUHd5VnJERXNfeXdORUE4MVRiSVdiSmdvNkNuZDFkRklra2pRYzRqemx2ekpZVUpkYlo2WmY1cVhHSW4yMXprb0ExdmhJXzc5enhLVWhOeVNMVkhZakpiZDFzazFYeEJXUEJxSUJ5X1FRdEY1S0RHMmduaFF1YU1JenFkQjFGUjlWLVFmOFF3aHBCdDJHTUNEenllOWY4akRTNmdmREtydG5ldw?oc=5)
 - 简介: 
 
-**Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next. - Yahoo Finance**
-- 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2lTS0FjQlBuWjZ3dlZQMU5RWFQwSEFmb0RwU09iLWowMHI5Y1Rkc004TW1KeGVqOHNleEhWNlAwM0FzUnRFYkRnWnhwTk1rLTkxWFZBMlVZTlU4cFV6a21WNlllSzBJT2tpN2pQQzJ0X01iNWRjY01WTXAydWtXQldjQWowdHB5b1oyNFpFbVdUSmc?oc=5](https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2lTS0FjQlBuWjZ3dlZQMU5RWFQwSEFmb0RwU09iLWowMHI5Y1Rkc004TW1KeGVqOHNleEhWNlAwM0FzUnRFYkRnWnhwTk1rLTkxWFZBMlVZTlU4cFV6a21WNlllSzBJT2tpN2pQQzJ0X01iNWRjY01WTXAydWtXQldjQWowdHB5b1oyNFpFbVdUSmc?oc=5)
+**Tesla targets one Cybercab every 10 seconds as Optimus eyes 2027 mass production - Interesting Engineering**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmhBUmpyMGhXT1FkRjJhYjVTWm1iZFhGNWFQazhnTm45ZkVmTFI2QVhhUVVuWFpIV050LWZSNzcyUm1lVG9zVzlTMjdPYzAzQkpveC1HQ2o5aG5SMTM4VkFKOGlhTUZuekV2RnByckZuTGxDTXVkTHczQndfVmtpbWR6WTdveVNqZk9VS3lEMEpQYTA?oc=5](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmhBUmpyMGhXT1FkRjJhYjVTWm1iZFhGNWFQazhnTm45ZkVmTFI2QVhhUVVuWFpIV050LWZSNzcyUm1lVG9zVzlTMjdPYzAzQkpveC1HQ2o5aG5SMTM4VkFKOGlhTUZuekV2RnByckZuTGxDTXVkTHczQndfVmtpbWR6WTdveVNqZk9VS3lEMEpQYTA?oc=5)
+- 简介: 
+
+
+### Unitree Robotics
+
+**Humanoid robot shipments top 16,000 in a quarter as AgiBot leads - MLQ.ai**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMijAFBVV95cUxPWG1kalFuZVFjbk9qLTdPZlB5bFBDZmlnVGZWVGFnalJvM3NOOXJtV0ZTcllLMUZ2Y3dBWGRhZW4wZXJkdXNsZmdudjBHQTA3dHlMdmE1MFlKaHRQTHRmdkdTS21ydjI1enBCZkZjZ3ZudlgyWVA0NFRwR0ZodUl2TVRBZmhqZkZDQ3JJSA?oc=5](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWG1kalFuZVFjbk9qLTdPZlB5bFBDZmlnVGZWVGFnalJvM3NOOXJtV0ZTcllLMUZ2Y3dBWGRhZW4wZXJkdXNsZmdudjBHQTA3dHlMdmE1MFlKaHRQTHRmdkdTS21ydjI1enBCZkZjZ3ZudlgyWVA0NFRwR0ZodUl2TVRBZmhqZkZDQ3JJSA?oc=5)
+- 简介: 
+
+**In Depth: After a Funding Frenzy, China’s Humanoid-Robot Makers Face a Freeze - Caixin Global**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaG5ldkNVSEhQaGxMeE9ya3hQeDQwRjJBMUVxOEcya19nOWUwM2NCbU1pUi13ZDgyZEFZYkxyaGJmbUZkWU1jNGhLcjJVQ1ViSlNraV8ycFVXQVlEaXFNaUlvZzJ1dFlpVkhxT3MyLU1VVTBaQUxoYzl2VkRNNVJydlhWYVNVX0pzT29wNXlOSWFhb2NHaWxfNFFYWGU4VkZkTGxQbWxOZUpOaDhEcjRJQ2l1QUhhUE14MVhPZnh4WjEwLWlva2d1eA?oc=5](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaG5ldkNVSEhQaGxMeE9ya3hQeDQwRjJBMUVxOEcya19nOWUwM2NCbU1pUi13ZDgyZEFZYkxyaGJmbUZkWU1jNGhLcjJVQ1ViSlNraV8ycFVXQVlEaXFNaUlvZzJ1dFlpVkhxT3MyLU1VVTBaQUxoYzl2VkRNNVJydlhWYVNVX0pzT29wNXlOSWFhb2NHaWxfNFFYWGU4VkZkTGxQbWxOZUpOaDhEcjRJQ2l1QUhhUE14MVhPZnh4WjEwLWlva2d1eA?oc=5)
+- 简介: 
+
+**DeepSeek, Moonshot race into robot AI with $21M Unitree stake - Dealroom**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2FYVWp3U2N1LThrR29fTDBVZ2xPM2NQUXZNYXFkTWJ0X01tS2tFdjlBZTdiaW1QdC1SNGppUm5TTWJyRmJDejhDaHpFZE11MlJvSGExNFlTNE9uMVQtczZmcHhNU2NmZF83U1VOYzFtVlBuUm55MzJZMU5ra3ZOVkhJd1ZTbjZzTVBtRE5LRWpkLXJ0VV8taA?oc=5](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2FYVWp3U2N1LThrR29fTDBVZ2xPM2NQUXZNYXFkTWJ0X01tS2tFdjlBZTdiaW1QdC1SNGppUm5TTWJyRmJDejhDaHpFZE11MlJvSGExNFlTNE9uMVQtczZmcHhNU2NmZF83U1VOYzFtVlBuUm55MzJZMU5ra3ZOVkhJd1ZTbjZzTVBtRE5LRWpkLXJ0VV8taA?oc=5)
 - 简介: 
 
 
 ### 优必选
 
-**UBTECH’s Walker S3 Robot Promises 8-Hour Shifts, 30-Second Swaps - Thomasnet**
-- 发布时间: 2026-12-02
-- 链接: [https://news.google.com/rss/articles/CBMidkFVX3lxTE15N3dhLXNVYUdmNUtlbnlPYjgtbHZRYzhEUUdZTDl6eVM5SmRQUTRtM2wxMzNZS0FSLWo0X3hYb1RUdTdBTENmbWhOLWtHVDVkU0NxNlVpZGJPSTI3bnp3YXlsMjlpRi1Zdlp6MUNXTEs2eEhmU3c?oc=5](https://news.google.com/rss/articles/CBMidkFVX3lxTE15N3dhLXNVYUdmNUtlbnlPYjgtbHZRYzhEUUdZTDl6eVM5SmRQUTRtM2wxMzNZS0FSLWo0X3hYb1RUdTdBTENmbWhOLWtHVDVkU0NxNlVpZGJPSTI3bnp3YXlsMjlpRi1Zdlp6MUNXTEs2eEhmU3c?oc=5)
-- 简介: 
-
-**优必选发布Walker S3：减重14%，押注纯视觉降本 - 21财经**
+**UBTech Walker S3 Humanoid Robot Works 8 Hour Factory Shifts - Technetbook**
 - 发布时间: 2026-11-30
-- 链接: [https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHZYQ2lsOU1YZmxMTmUyRFZpNHFfSGFzZ2psc3FOcVVQaWFQUUo2bktGMFRadWRjQmRQaC01NWc2SXVmblY1UnJfQkk0MUpKSWRhMDZvS0F0U0VqZ2FyVWhkZTI4LXgzOVJ4NklTaXJKcmxpQ2ZsYlBkcU16Z2dLMEE0cF9vVE82Mlh2VmZuOA?oc=5](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHZYQ2lsOU1YZmxMTmUyRFZpNHFfSGFzZ2psc3FOcVVQaWFQUUo2bktGMFRadWRjQmRQaC01NWc2SXVmblY1UnJfQkk0MUpKSWRhMDZvS0F0U0VqZ2FyVWhkZTI4LXgzOVJ4NklTaXJKcmxpQ2ZsYlBkcU16Z2dLMEE0cF9vVE82Mlh2VmZuOA?oc=5)
+- 链接: [https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlcweklVY3dhZlJFajlma1FhdjY1WElKRzVQY3ZCek5iMFNGVW1NdVpfVERIY0tvWUhDUlJLYjBmeEtTMUYtaGRubURBbWRGQ2RMZ1NFYnJ5b2dKbzJ3d040NGhZaWZOSXBJSC12WUJQa3ZNb2I3Zks3Y2hFczV0czdTMkZ2WnNY?oc=5](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlcweklVY3dhZlJFajlma1FhdjY1WElKRzVQY3ZCek5iMFNGVW1NdVpfVERIY0tvWUhDUlJLYjBmeEtTMUYtaGRubURBbWRGQ2RMZ1NFYnJ5b2dKbzJ3d040NGhZaWZOSXBJSC12WUJQa3ZNb2I3Zks3Y2hFczV0czdTMkZ2WnNY?oc=5)
 - 简介: 
 
-**人形机器人龙头，最新发布 - 东方财富网**
+**UBTech Unveils Walker S3 Industrial Humanoid - Wisevoter**
+- 发布时间: 2026-11-30
+- 链接: [https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2c2eUFvY2JBUUsybHF1MV9hbHRGSGkyQnUtVFN1MktKTjFKWVJRMGxva1JLZndibHFIWE04YloyUlV1TFhISTZaSGNDWFlaMmVTcE9XdlAzT014STN2YU9QV1ppQldjcXlTZ2FLWEJjX25LNGNIYV91YnR6SHI4czdLTDRaZXdUYW5PMQ?oc=5](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2c2eUFvY2JBUUsybHF1MV9hbHRGSGkyQnUtVFN1MktKTjFKWVJRMGxva1JLZndibHFIWE04YloyUlV1TFhISTZaSGNDWFlaMmVTcE9XdlAzT014STN2YU9QV1ppQldjcXlTZ2FLWEJjX25LNGNIYV91YnR6SHI4czdLTDRaZXdUYW5PMQ?oc=5)
+- 简介: 
+
+**UBTECH details Walker S3 robot with eight-hour operation and 30-second battery swaps - Business Upturn**
 - 发布时间: 2026-11-29
-- 链接: [https://news.google.com/rss/articles/CBMiZkFVX3lxTE0td09acGg5bXJIWFU4d1B4UGFCbEp3UFl5SjdYNFVjRnhZMmhERUJxSnlNcGw2TUp3VG05S2t6SHBISnZNLTVmUzQzQjRlWUZZblVvZkJORHJGemlVSzE4RG1va2ZxQQ?oc=5](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0td09acGg5bXJIWFU4d1B4UGFCbEp3UFl5SjdYNFVjRnhZMmhERUJxSnlNcGw2TUp3VG05S2t6SHBISnZNLTVmUzQzQjRlWUZZblVvZkJORHJGemlVSzE4RG1va2ZxQQ?oc=5)
+- 链接: [https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSllWdVl3Q2gxeWtFM3NwMGFrZzZZeXRZdHhkRUJPOGtQenpFSzZHanBNUE00TlZVRE5pdmFtRVhOMXBXX0VNTFd0YUd5Zk13Wl9wQk12UEhBLW41alJIVGtKRm1Eb1hCR3FYeGE2TWRnNmFnRGdPdllPVlZFX1JlYlJHMDJIak1Db0FPVTRYd1dQWFdZMDFuYmJ2UXVWTVpnbHBlRktRNVFsUGtzRzQtVEJiT2FTeGxPOWVoZ3MwTWE?oc=5](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSllWdVl3Q2gxeWtFM3NwMGFrZzZZeXRZdHhkRUJPOGtQenpFSzZHanBNUE00TlZVRE5pdmFtRVhOMXBXX0VNTFd0YUd5Zk13Wl9wQk12UEhBLW41alJIVGtKRm1Eb1hCR3FYeGE2TWRnNmFnRGdPdllPVlZFX1JlYlJHMDJIak1Db0FPVTRYd1dQWFdZMDFuYmJ2UXVWTVpnbHBlRktRNVFsUGtzRzQtVEJiT2FTeGxPOWVoZ3MwTWE?oc=5)
 - 简介: 
 
-**优必选发布全新一代人形机器人Walker S3 - TradingView**
-- 发布时间: 2026-11-28
-- 链接: [https://news.google.com/rss/articles/CBMiakFVX3lxTE8yTXhzSUl5NHRPRG9NMWotWjVjbTgwY2ZYN3FwdjJRbUZabFNIclBYSFpYZU43VjlETGJ2VmVjM2tuYTVxakkwWVA4aEZteEN5UHpLNEpmUVdfX2M4SHQyakVwcXUzb1hkelE?oc=5](https://news.google.com/rss/articles/CBMiakFVX3lxTE8yTXhzSUl5NHRPRG9NMWotWjVjbTgwY2ZYN3FwdjJRbUZabFNIclBYSFpYZU43VjlETGJ2VmVjM2tuYTVxakkwWVA4aEZteEN5UHpLNEpmUVdfX2M4SHQyakVwcXUzb1hkelE?oc=5)
+**优必选(09880) - 最新资讯 - 雪球**
+- 发布时间: 2026-12-03
+- 链接: [https://news.google.com/rss/articles/CBMiRkFVX3lxTE5zQ096UEJqSGphdm5PR0ZKcnRWODJ4VENneTY2d21GajlBOUdFSGVwczRyTW1oN051NFhxUW5zYnJxNjM3bGc?oc=5](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5zQ096UEJqSGphdm5PR0ZKcnRWODJ4VENneTY2d21GajlBOUdFSGVwczRyTW1oN051NFhxUW5zYnJxNjM3bGc?oc=5)
 - 简介: 
 
-**优必选早盘涨超5% 优必选发布全新一代人形机器人Walker S3 - 新浪财经_金融信息服务商**
-- 发布时间: 2026-11-30
-- 链接: [https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1FQRV9VNDdKNU5neUs5b3lrMmFFN0tDdExleVY5RzhyQUpFa285WVJsbi16S3FuUUMtMDZXZkdzVzNZRTNWOUdDalJYSWxtaTFSd1ppaUVYMlRob1FvenJPenBkbk5ObFhGZlNNUGJUNUpTNm1lZlpfLW1UcjlGZ1BXS3B0Y29sTzFpX1JfMGxPVUdwb3hNa2tzWjJENWY3Q2RvVHltVU5GcW52bmc?oc=5](https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1FQRV9VNDdKNU5neUs5b3lrMmFFN0tDdExleVY5RzhyQUpFa285WVJsbi16S3FuUUMtMDZXZkdzVzNZRTNWOUdDalJYSWxtaTFSd1ppaUVYMlRob1FvenJPenBkbk5ObFhGZlNNUGJUNUpTNm1lZlpfLW1UcjlGZ1BXS3B0Y29sTzFpX1JfMGxPVUdwb3hNa2tzWjJENWY3Q2RvVHltVU5GcW52bmc?oc=5)
+**永达汽车将采购400台优必选超仿生人形机器人 - 汽车之家**
+- 发布时间: 2026-12-03
+- 链接: [https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iUHpodS1PSmpTZ0hnR0tETjVFdWM0TnVXcFVLclN3RGFYNmdrdXJ3NzB3LWVybEVoQk1OdWstM0ptUDJmSV9iVGhNTWNGT3N0VnE5QVNNb0U1c3c?oc=5](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iUHpodS1PSmpTZ0hnR0tETjVFdWM0TnVXcFVLclN3RGFYNmdrdXJ3NzB3LWVybEVoQk1OdWstM0ptUDJmSV9iVGhNTWNGT3N0VnE5QVNNb0U1c3c?oc=5)
 - 简介: 
 
 
 ### 小米机器人
 
-**A Future of Robot Elves: Embodied AI for the Holidays - ETF Trends**
-- 发布时间: 2026-12-01
-- 链接: [https://news.google.com/rss/articles/CBMipAFBVV95cUxQekdBajJrS1JDSVBXVlVWQ3dSRzZzRlUycVZvcTNkcy1DNWJIMUIxcGpveXp4clZFX2hpSERlVXdwUHh2UEQzck13R3ZPcWZfSk05OEJIQ1NTczlMSWRQY1doREJOYUl0eW1zbzU0YXBkNExqVkxQb3AwTHNiR3Y1MnFmc0x4R3ZvOWFsU3JhT0xZV2tRTUVRVWZNVHJtTzlHOGZqNNIBqgFBVV95cUxPNU5ZSmhUTUUxUjd4RXJGNE1ZdHU4dVRfQmZRUm9aWXFZR2l3aWFaaVdHSTA2U0tDOVotbUktVDdxakY3V1h5eDJ5dzlhN1pOSXpDLWdRTC15WGJ1TFYxeTVQZThEZ1R5RmNQSXAtOUZXN3RBMDIxeDUwV1R6MlZYa3p3LTVaU2VaNXN3ckt0Z1hvWDJiUTJONTFZRjRtSEVqWWYtcE5oNmN4Zw?oc=5](https://news.google.com/rss/articles/CBMipAFBVV95cUxQekdBajJrS1JDSVBXVlVWQ3dSRzZzRlUycVZvcTNkcy1DNWJIMUIxcGpveXp4clZFX2hpSERlVXdwUHh2UEQzck13R3ZPcWZfSk05OEJIQ1NTczlMSWRQY1doREJOYUl0eW1zbzU0YXBkNExqVkxQb3AwTHNiR3Y1MnFmc0x4R3ZvOWFsU3JhT0xZV2tRTUVRVWZNVHJtTzlHOGZqNNIBqgFBVV95cUxPNU5ZSmhUTUUxUjd4RXJGNE1ZdHU4dVRfQmZRUm9aWXFZR2l3aWFaaVdHSTA2U0tDOVotbUktVDdxakY3V1h5eDJ5dzlhN1pOSXpDLWdRTC15WGJ1TFYxeTVQZThEZ1R5RmNQSXAtOUZXN3RBMDIxeDUwV1R6MlZYa3p3LTVaU2VaNXN3ckt0Z1hvWDJiUTJONTFZRjRtSEVqWWYtcE5oNmN4Zw?oc=5)
+**Xiaomi Robot Clocks 8 Hours on EV Line: Results [2026] - shattered.io**
+- 发布时间: 2026-11-27
+- 链接: [https://news.google.com/rss/articles/CBMifkFVX3lxTFA5aHd0S01RRDFVanpnRkNGemZEQW4wQnQzUndpenR3bWxFNE1TUWFnZFphQWROWTd4QThLcHVCeWdqM0dWdV9lTXBLN0FLTUpBTFMycVI5Um5ZMUR2SDBMcThUYWVFUWZ3SkhIbmtReVdQMFZrRHhIcVRsMmpUdw?oc=5](https://news.google.com/rss/articles/CBMifkFVX3lxTFA5aHd0S01RRDFVanpnRkNGemZEQW4wQnQzUndpenR3bWxFNE1TUWFnZFphQWROWTd4QThLcHVCeWdqM0dWdV9lTXBLN0FLTUpBTFMycVI5Um5ZMUR2SDBMcThUYWVFUWZ3SkhIbmtReVdQMFZrRHhIcVRsMmpUdw?oc=5)
 - 简介: 
 
-**阿里字节小米，开始抢机器人饭碗？ - 光通信Pro**
-- 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EbVFkWTRndXN4LVJnS3cyQkY4ckgxSUgxQkdVUGtZeEVhcnRlY1ZWQVJUNGtmSmNURm51dUVjTHJ2cmlGc2pDdHNITVYySFZ0RF9XT0Eydw?oc=5](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EbVFkWTRndXN4LVJnS3cyQkY4ckgxSUgxQkdVUGtZeEVhcnRlY1ZWQVJUNGtmSmNURm51dUVjTHJ2cmlGc2pDdHNITVYySFZ0RF9XT0Eydw?oc=5)
+**一句话改三个视角，小米让机器人少采数据 - CSDN博客**
+- 发布时间: 2026-12-04
+- 链接: [https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sMDF6VEpKbnJ5X3NYTVJncDR2V09vOVBkNzMzZ0h2MFpEX2M3YnFSaHM0SmxUVVZKSWVFTXFyRGZHbTRYTzdkQzVncHQwblZQMlMyY0hVZzd6NnZicHgzNVI0dkxXb1E?oc=5](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sMDF6VEpKbnJ5X3NYTVJncDR2V09vOVBkNzMzZ0h2MFpEX2M3YnFSaHM0SmxUVVZKSWVFTXFyRGZHbTRYTzdkQzVncHQwblZQMlMyY0hVZzd6NnZicHgzNVI0dkxXb1E?oc=5)
 - 简介: 
 
-**小米发布具身智能通用多视角模型 一句话即可编辑机器人视角画面 - 机器人大讲堂**
+**APEC峰会雷军称具身智能潜力超汽车 - 新浪网**
 - 发布时间: 2026-12-03
-- 链接: [https://news.google.com/rss/articles/CBMiTkFVX3lxTE94S0MyVnJxbnAtbHpsWnRJdk9rMXF5LWZnMDFlS25xVFFSSjdjbkpOWUc4NVprUk5BNng0Nm54bVpmemZRWmNPUnRkbGdfQQ?oc=5](https://news.google.com/rss/articles/CBMiTkFVX3lxTE94S0MyVnJxbnAtbHpsWnRJdk9rMXF5LWZnMDFlS25xVFFSSjdjbkpOWUc4NVprUk5BNng0Nm54bVpmemZRWmNPUnRkbGdfQQ?oc=5)
+- 链接: [https://news.google.com/rss/articles/CBMickFVX3lxTE03ZzY2OFhVdkhhalNNUUF4V3RfRWZSYkg5V01zNG4tNFQ5QXZtbE00R3RGNkZCUE1NcVlfSkE4RFlpVWwyN1JDZ1Z4aVVzdEtlTzZuampSYzVONjkyUENsaUJTNVo0YWhjTFhHaGxFTFNiUQ?oc=5](https://news.google.com/rss/articles/CBMickFVX3lxTE03ZzY2OFhVdkhhalNNUUF4V3RfRWZSYkg5V01zNG4tNFQ5QXZtbE00R3RGNkZCUE1NcVlfSkE4RFlpVWwyN1JDZ1Z4aVVzdEtlTzZuampSYzVONjkyUENsaUJTNVo0YWhjTFhHaGxFTFNiUQ?oc=5)
+- 简介: 
+
+**阿里字节小米，开始抢机器人饭碗？ - 36氪**
+- 发布时间: 2026-12-02
+- 链接: [https://news.google.com/rss/articles/CBMiTkFVX3lxTE55am1xMHJ0a2hCUE5YMnJxeUktUkh4ZVI3SjNkRnRoMy1fTUJiMTF4SUpfNkxmNi1sby0wRnRZR0hnMUoxZTE3SHB1YTRrdw?oc=5](https://news.google.com/rss/articles/CBMiTkFVX3lxTE55am1xMHJ0a2hCUE5YMnJxeUktUkh4ZVI3SjNkRnRoMy1fTUJiMTF4SUpfNkxmNi1sby0wRnRZR0hnMUoxZTE3SHB1YTRrdw?oc=5)
+- 简介: 
+
+**扫地机器人小米怎么选？2026全系横评：从1660到4975元，3类人闭眼入+FAQ - 新浪网**
+- 发布时间: 2026-11-29
+- 链接: [https://news.google.com/rss/articles/CBMigAFBVV95cUxPWTZjeVVOc1lXSkxTcE5LNWlIdlpLd3paQnh5alh6NVp2RHNYVWx0RUZzMVF6akRlTlNHeXpxSVdoOVk3SzluZjdIT2FOa3psM0JyR3hNNnZnYkNpcGNvWXJIQjI4OE9tVHNBdkE4Z2NnN3M2NVFNYTNVeXZEbUkwUw?oc=5](https://news.google.com/rss/articles/CBMigAFBVV95cUxPWTZjeVVOc1lXSkxTcE5LNWlIdlpLd3paQnh5alh6NVp2RHNYVWx0RUZzMVF6akRlTlNHeXpxSVdoOVk3SzluZjdIT2FOa3psM0JyR3hNNnZnYkNpcGNvWXJIQjI4OE9tVHNBdkE4Z2NnN3M2NVFNYTNVeXZEbUkwUw?oc=5)
 - 简介: 
 
 
@@ -177,7 +198,7 @@ type: report
 - 公司动态: 官方网站和 RSS 订阅
 - 行业资讯: 微信公众号
 
-**生成时间**: 2026-12-04 00:00:35
+**生成时间**: 2026-12-04 13:25:39
 
 ---
 
