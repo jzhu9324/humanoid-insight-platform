@@ -6,487 +6,170 @@ type: company-news
 
 # 人形机器人公司动态 - 2026-12-12
 
-本期收录 7 家公司的 52 条动态。
+本期收录 6 家公司的 17 条动态。
 
 ## Tesla
 
-### Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla’s Long-Term Revenue. Asked When Friends Can Have One, He Said “Probably In About A Year” - Yahoo Finance
+### Lucid Veteran Leaves for Tesla to Work on Optimus Humanoid Robot - Electric Vehicles
 
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0FLWG0wX2RUeG9udUxiVHFzYjJZQ3dHTDNnSlJDREV6MHQ5ZUx1UFQ0SWQ1bmpfeHhfSEZpQU9tMHpsTzRYYnZlMUhQMjA4OGlTRFhCNVFtcGt0YUFkZGEtX29FeU5sMmJXTU5lTDV1TWxHUEFzUFdSSXVfaVVfQ2taY3F3dVl2YWh5dGdSWHZfOTN0cXk5U0RCZw?oc=5)
+**发布日期**: 2026-12-12
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkZ6NDZuYWVBeUh5YVlTaW05ZlJfNUdzbmRUcGlpRlNlaGZjRjVXRVgwclI2OEcyZXpyMm5rcDNIWGkxUWUyZWdSVGpCYTY2ZDNNSC1pUHdpVFhLREhsSWxEbUlpYmo4U2RQbk1RNUpPTWRnOEhTTFNWaWc5VkNSdy1tLUl6cVJaSlNWVzE4NUVMSXR0M3FrRGIzVWtiakJQQlE?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0FLWG0wX2RUeG9udUxiVHFzYjJZQ3dHTDNnSlJDREV6MHQ5ZUx1UFQ0SWQ1bmpfeHhfSEZpQU9tMHpsTzRYYnZlMUhQMjA4OGlTRFhCNVFtcGt0YUFkZGEtX29FeU5sMmJXTU5lTD
-
----
-
-### Musk Says Tesla Is Building Optimus “in Our Image.” To the Robots, “We Are the Gods” - TIKR.com
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmdLX3B1NkJhVFRrMVdyUUNtcWxfQkhJdlo4bk5lMjZMblg1Sl9EcUdna3RhQmgzd1QyZUVBTHFreWV2ZThTRmVIbHgwNDI2Q3RrTkp0LWhsYWZvODgyeHRPS1Z0dDU1N0ZQWXRNUkNlZ0R0aFZCUGVDdU0ta3VoVjczbllBZFctaWQ5ZllqckwxRXNJcFkzTVpQeTJlQS1kUXNqSF96OA?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmdLX3B1NkJhVFRrMVdyUUNtcWxfQkhJdlo4bk5lMjZMblg1Sl9EcUdna3RhQmgzd1QyZUVBTHFreWV2ZThTRmVIbHgwNDI2Q3RrTkp0LWhsYWZvODgyeHRPS1Z0dDU1N0ZQWXRNUk
+<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkZ6NDZuYWVBeUh5YVlTaW05ZlJfNUdzbmRUcGlpRlNlaGZjRjVXRVgwclI2OEcyZXpyMm5rcDNIWGkxUWUyZWdSVGpCYTY2ZDNNSC1pUHdpVFhLREhsSWxEbUlpYmo4U2RQbk1RNU
 
 ---
 
-### Elon Musk Is Saving Tesla's Best Chip for Optimus. Here's the Supplier That Wins. - Nasdaq
+### Tesla’s Optimus ambitions are already priced into the stock, Wells Fargo says - Yahoo Finance
 
 **发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFyS25SUGRRYmFBWmFRRjkxMnhWVmhSdTE5ZElXSGZXNXVqVFpDM2taQlRQcTVMc2lrd2ZWdmFmZi15YjJtdzVhVWMwVzhtdnZPYkRoM24xZWg4S0lNZ0RVcVBrZHYtclYxbzRfV1VxRHpQSk5RSlh6TmtRd3BfdGZ4NmJTM3lub0dKNkdib291N3l0czZjRA?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdExya2FSbGZHeEJhdjBKRC0yRm1DaGZSb0NLQWY1aHNxdnZ3UU5HYmpXOGJUUTBDdjdpbTlpLUo0R3I3WGVFUnJKVzR2WTJnNklCakJONC1wTjBRT2VXTTBvNzNqVnVpVUw3bVlPRWtvVmMxY1YzMXVvcVdJUUEzVGVKT1ZzR0lxdFdGdk0wNm4wWkF3ZF8xcFFLQjYwR3ZybGVnVGNR?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFyS25SUGRRYmFBWmFRRjkxMnhWVmhSdTE5ZElXSGZXNXVqVFpDM2taQlRQcTVMc2lrd2ZWdmFmZi15YjJtdzVhVWMwVzhtdnZPYkRoM24xZWg4S0lNZ0RVcVBrZHYtclYxbzRfV1
-
----
-
-### Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla's Long-Term Revenue. Asked When Friends Can Have One, He Said "Probably In About A Year" - 24/7 Wall St.
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMipwJBVV95cUxOeXZKTnU4YUdFWFktSENjYk5US0x4WUlvTUZPY2VpYkhVcF9JUmYtQzZWeVZLODN1WUQxS0x1Q2FmdHJRVjc2azgzby0zTzlDTUlmREJzeXB2SDR1cVcwbm42c044bFUzVXQ0bzQ2UzBuWm1lcG1od2RHVXNacUZHWmYtY3piQjZBYUdPbC1CT01LVlVSd0dDZkxRR3doSnZYZWQyRGZhV202QjZOeWo4Yl9wQjFCeUNLWjliV29UR09STmdUMGZkeXlkRzFGVDNNN2NNMC1fSjNCNDV4UEhoR3oyeU9QclFHVi03Rl9zV2gtQzcwQ05BcFZsQ3p4R3ZIcVFZOTVqR3JHTy0yR0VuekxYMm1UZHh2T19Qem9nbGZDbzNKVlQ4?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMipwJBVV95cUxOeXZKTnU4YUdFWFktSENjYk5US0x4WUlvTUZPY2VpYkhVcF9JUmYtQzZWeVZLODN1WUQxS0x1Q2FmdHJRVjc2azgzby0zTzlDTUlmREJzeXB2SDR1cVcwbm42c044bFUzVXQ0bzQ2Uz
+<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNdExya2FSbGZHeEJhdjBKRC0yRm1DaGZSb0NLQWY1aHNxdnZ3UU5HYmpXOGJUUTBDdjdpbTlpLUo0R3I3WGVFUnJKVzR2WTJnNklCakJONC1wTjBRT2VXTTBvNzNqVnVpVUw3bVlPRW
 
 ---
 
-### Volk Consulting's Ilya Movshovich Outlines Miami Business Opportunities as Tesla Launches Cybercab Rides - The Columbus Dispatch
+## Agility Robotics
+
+### Agility Robotics Shares Rise 14% as Digit v5 Draws Attention - www.tokenpost.com
 
 **发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaVNjWDdfSm16MEFmbjZPWEE2aGJ4X1VOZ2ttT1AzZkFwSGRyVWk3WkZtU2JJYXQwaUVTWDNCOFlyOGZkblZKYkctYVBOa1BSN0g4d19sX1ZSbkszaXdUMnZzSmRMYzN2MXVTcURfazI2TEtGVDQtb1dpUVpteGpqYWxjVk90SEhSQ2xqX2Z3dmRjdDNGRnlER2xETUFGOTREQVFUd0xaMFN3ejQtT3JDOGpVUFJESlhCdXo1MXdkUnFvWmIzNGF5aXJpVWd5cUF0M3BONFNtdE9Td3N4dzIwMkhicjFtYmJ4bWFSYg?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LMV9KNml0Q1lVbnUwM2RxaHZGV2tjcGZJenRxQ01sTUFpRnctaVc2RHVDb1Rnc1RmZWoxSWc4S3JWZVhjbXdOcTVsdENVZmZCWDFFMXNqSWY2Zw?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaVNjWDdfSm16MEFmbjZPWEE2aGJ4X1VOZ2ttT1AzZkFwSGRyVWk3WkZtU2JJYXQwaUVTWDNCOFlyOGZkblZKYkctYVBOa1BSN0g4d19sX1ZSbkszaXdUMnZzSmRMYzN2MXVTcURfaz
+<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LMV9KNml0Q1lVbnUwM2RxaHZGV2tjcGZJenRxQ01sTUFpRnctaVc2RHVDb1Rnc1RmZWoxSWc4S3JWZVhjbXdOcTVsdENVZmZCWDFFMXNqSWY2Zw?oc=5" target="_blank">Agili
 
 ---
 
-### Sell Tesla Above $350: Why Musk’s Delayed Optimus Timeline Leaves a $20B Spending Gap - 24/7 Wall St.
+### Agility Robotics gains 14% as recent upswing continues (AGLT:NASDAQ) - Seeking Alpha
 
 **发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbF8xbkhDcE1zQW5iaHBsS3ZwZFZnYkhoUHlZcUV5Ti12UzdKVTF5VWNMWEpWSjNxVldYb01ETXphbU1qUWVSN1phNnFMa1NLTHU2ODJXekJLc0dIWkdOdUZyN3N2MllaV0dCOWY3VDR1YU1GWmZudjcyUnoxOHdlUUNUNXU5VDNYWjUyRExIVGZQbXNSQlJnV296TDMxUGJSd0lGSW1tTnZIdVUya0lTSDJfTWFzVlllR19DbU1fNThXQXc?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1IyTi1wbWFldXl3TkJ1VTgxWnYwN0FscE8wdXM4M2pWZmI1emFleVBBdDhieVNJbVhEcWpWQllUYVhPZ1dKdXRmcElhS1VFUVFTX1JqMUpwaGxKNFFuTTdVVEx3bWdweUI0TjdYTVA0bFZUMkI0ZnJZdFp0cGtGYmFXU2FlcDEwSzB4Zzd3bmRoLUV5RWc?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbF8xbkhDcE1zQW5iaHBsS3ZwZFZnYkhoUHlZcUV5Ti12UzdKVTF5VWNMWEpWSjNxVldYb01ETXphbU1qUWVSN1phNnFMa1NLTHU2ODJXekJLc0dIWkdOdUZyN3N2MllaV0dCOWY3VD
-
----
-
-### Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars) - The Motley Fool
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxOUElvQ1JZbUxTOE1UcTI2Q2hMdWM2RXNnZk1ZTWVFc1h4TDRPaWthN1l4eWlCNFJpMFVMeW9mS1VzVlRyUzVmcy0xOWZ5NndMYW44enZacFZRMUVmTkdWYUp4VDRBc0ZyT25YVUxaMEFIUS1mdVBjLWRwTnY2Sm5TUTdHdGRaNTRXZk5yRnJNT0I0UGNMU0FTTXhHcmRuZHMxSHJsdHBNdDBtUS1YRzVJ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOUElvQ1JZbUxTOE1UcTI2Q2hMdWM2RXNnZk1ZTWVFc1h4TDRPaWthN1l4eWlCNFJpMFVMeW9mS1VzVlRyUzVmcy0xOWZ5NndMYW44enZacFZRMUVmTkdWYUp4VDRBc0ZyT25YVUxaME
+<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1IyTi1wbWFldXl3TkJ1VTgxWnYwN0FscE8wdXM4M2pWZmI1emFleVBBdDhieVNJbVhEcWpWQllUYVhPZ1dKdXRmcElhS1VFUVFTX1JqMUpwaGxKNFFuTTdVVEx3bWdweUI0TjdYTV
 
 ---
 
-### Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars) - Yahoo Finance
+### Agility to Host Business Update Call on December 16, 2026 - Yahoo Finance
 
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMingFBVV95cUxNUEQ0ZFQ5dGQ5MDVwVXBDTzJuUFV3amFhYlpOdS1FMlRlSHVPMmEtdzQwcFlhd3VZRDNNRkgzUng4OHgwbGdONG5OcklLQzV2UTlaVEhwSnlYUVRxY18xdDRBMjVxaXJuakRuQUNwaXUzVUpOTjRPTUpRcmp1Zy02V2JHQVM4SGM0R0VGSmpqdVluQ2RpdWJGQTNEOXlMQQ?oc=5)
+**发布日期**: 2026-12-07
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2VESEt3M3dhcFVNZkVJZy1SbTZoQzdwOWNqelJBRzQwZkhhcWstb1VVMTU0ZDdOTTJudDFPSC00X3pobFp5dDZjanpHMC1PaV8zbFhBNjBtLUU4TFFrSnN1dTM5b01YN1pUT3JramhvVktOV29LUEg0aTc4Rm92Qk5kdW9wYmNxYWdZeGRYeC1QQVV2LWpJYTBzRmtOa2FM?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNUEQ0ZFQ5dGQ5MDVwVXBDTzJuUFV3amFhYlpOdS1FMlRlSHVPMmEtdzQwcFlhd3VZRDNNRkgzUng4OHgwbGdONG5OcklLQzV2UTlaVEhwSnlYUVRxY18xdDRBMjVxaXJuakRuQUNwaX
+<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2VESEt3M3dhcFVNZkVJZy1SbTZoQzdwOWNqelJBRzQwZkhhcWstb1VVMTU0ZDdOTTJudDFPSC00X3pobFp5dDZjanpHMC1PaV8zbFhBNjBtLUU4TFFrSnN1dTM5b01YN1pUT3Jram
 
 ---
 
-### Mostaque on Tesla's $20B Capex: Hemorrhage Money? - shattered.io
+### Norristown Robot Company Adds a Humanoid to Its Air Force Inspection Crew - MONTCO.Today
+
+**发布日期**: 2026-12-08
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxQT18xMGw5NVpMaG1JTEhyNW5zZW05VXl5SFV4VlZZVDFPNnhzWjltVTBWb3dnak5qVW9MNFpRTDJaRnQyeWZrZ3daOGdBMWRtM2dhWG52S0J0R2h5RXFtS1FYNU5PQ3JIeXpQdmlmU2tVNFJ2T3ZnWC1Ud3FPMjhxVWlzRzRHXzhXM20ydw?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQT18xMGw5NVpMaG1JTEhyNW5zZW05VXl5SFV4VlZZVDFPNnhzWjltVTBWb3dnak5qVW9MNFpRTDJaRnQyeWZrZ3daOGdBMWRtM2dhWG52S0J0R2h5RXFtS1FYNU5PQ3JIeXpQdmlmU2
+
+---
+
+### Agility Robotics: Project Hail Mary (NASDAQ:AGLT) - Seeking Alpha
 
 **发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ2VDbVJwN3hvNXIwcFNUSS0wYkRFbS13cno1S0h0dGkwSjdIWlpaS2lFajVSdWRKR0cwN0FjWHdHOVQwT2lFR3JKWlZ3ZkJNR3VoYlRUdEVnQ2pXTzY1OGlGcml4UmhlMGpNWVVPTC1TUVZwR0NlVmtLY1BuWWlGSDVob3hMTXNydkg2TWF0UDVLQkhqbWhYZlZ3?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMjU2dDZ1UUFBSmRzQmNUYkszZjdoclRMOFZ6ZmlCLVNYZzc2OExFYWdnNkhxNDZwVlRPQzhBZk1Nd0xoaWNVbnQ2Tl9Mekp0YUZSbEpRVUdsVkVQNWZTV2I2YXJaMDFvRno2TzlPZWhmczhLSmdyS2Y4Q2g5QUdYdA?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ2VDbVJwN3hvNXIwcFNUSS0wYkRFbS13cno1S0h0dGkwSjdIWlpaS2lFajVSdWRKR0cwN0FjWHdHOVQwT2lFR3JKWlZ3ZkJNR3VoYlRUdEVnQ2pXTzY1OGlGcml4UmhlMGpNWVVPTC
-
----
-
-### Sell Tesla Above $350: Why Musk’s Delayed Optimus Timeline Leaves a $20B Spending Gap - The Globe and Mail
-
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOc2o1b0FsMGZvZTgxUW1LMHNNcEthWkduVjJWUUZLRzB0cnBVUERPSmdxUlcwLU9kck00d2wxZnVnNE9JaG9mTEx5b1k1NUZlc1pPQmhLbVVmcjJLR0daR2s0ajFaSmVqZFhqWDZZTmgzbnhkYy1MNzlmYVpOVUpLWFl3dTJiN3NramRpWU85WkFteUhPdXFoT19EWFBKZTE1WlpPbW02WU0xV1ZoeEM1a2V3Vi1Wbm5YZ0ItcjNkQWVOWFkyZ2t5aEY2NHNCakpLVmx3ZFhZZ2ZkeTJPd2JTYVlSTGNmNDB4clNZc3Rhem1WUmNCLU1mUHZR?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxOc2o1b0FsMGZvZTgxUW1LMHNNcEthWkduVjJWUUZLRzB0cnBVUERPSmdxUlcwLU9kck00d2wxZnVnNE9JaG9mTEx5b1k1NUZlc1pPQmhLbVVmcjJLR0daR2s0ajFaSmVqZFhqWDZZTm
-
----
-
-### Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars) - The Globe and Mail
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3dpU00zY212eGEtWUVibERiNmxtbUtCclJhNDV1OFRDOG5EX2JjdFB3VnUxdlZmcmdCSVFnZDU5Smd5dF9XU3dQdTd6LTNELXJmdGtERzRwOTV0Z0RDdDZDaG9idXd2aC1XalZ6bkhlZEo2YmRKYkZyNjhLcURvdWN5UWZ1bEdPc2p1Q3E3dElzTjR4ZUdRUWNXbzdPcm9YOV80eEk0cjZ6bXljWGVVNnY1dzJpRjlUeVkwU09Ka3o1QVA3SUhLTno1endmUnY4QjZoQTJOcHlRTHJ1Z19MaQ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3dpU00zY212eGEtWUVibERiNmxtbUtCclJhNDV1OFRDOG5EX2JjdFB3VnUxdlZmcmdCSVFnZDU5Smd5dF9XU3dQdTd6LTNELXJmdGtERzRwOTV0Z0RDdDZDaG9idXd2aC1XalZ6bk
-
----
-
-## Figure AI
-
-### Figure 03 Humanoid Robots Walk the Las Vegas Grand Prix Track and Pit Lane - TechEBlog -
-
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMVpabkFIVjlTbDZ4WTFlWmh4aDVnZHFsQWFMNzh3SHI2ZnR0RXVsLWlCT1ZVNzdjZDdZZzZNMzFuNkt2WU9Xd2ZmbnVTdllUdTV0U0RFMTJaVmctdUNIVE5MeHIyQmUxTWY3WTBWWWEzY1JqRWdrS2FObXM?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMVpabkFIVjlTbDZ4WTFlWmh4aDVnZHFsQWFMNzh3SHI2ZnR0RXVsLWlCT1ZVNzdjZDdZZzZNMzFuNkt2WU9Xd2ZmbnVTdllUdTV0U0RFMTJaVmctdUNIVE5MeHIyQmUxTWY3WTBWWW
+<a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOMjU2dDZ1UUFBSmRzQmNUYkszZjdoclRMOFZ6ZmlCLVNYZzc2OExFYWdnNkhxNDZwVlRPQzhBZk1Nd0xoaWNVbnQ2Tl9Mekp0YUZSbEpRVUdsVkVQNWZTV2I2YXJaMDFvRno2TzlPZW
 
 ---
 
 ## Unitree Robotics
 
-### Global shipments of humanoid robots reached 16,000 units in Q3, with Zhiyuan and Unitree leading the pack. - 富途牛牛
+### China Wants Humanoid Robots to Admit They Are Not Human - Industry Odisha
 
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxNU052UzJLUGtWOGRUcF9QRDdIRmJoLUtXVFpIR2VPd3dwaV9CT21tMmZITF8yMDluX1A5VUFOamFWbDQya3ZwZFprM3NzNU9Cdjh4MGlSUmxJeEZ3RHREVTZEMWtOQU40ODR4YXNkS3JQYS1XMWZjZ1plb19UXy1tM1VaZmJzVDZEY25vb1NNZHRsQ1AxZ2dXVms2OTVfZW8wMnJhNG1mNA?oc=5)
+**发布日期**: 2026-12-12
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMingFBVV95cUxQenBZUFlndmFXVjBzTWlvcHNHaTB1eGtMaEZtd3lmb1p0RnptYWRJTkFTYkpyQlg0UTVGSmVZMmxjaTFCVWczV2ZqZXBXR3V4SFlJYXpuM3FOa2d4Vkt3OVRFZEwyWUc1X1RSU3doSnNVR1dIc0d5cndEUm5DYWZtbUlNQU5oNDYyUENxUkItV0tvZm9PVXlGVzN2ZkltQQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNU052UzJLUGtWOGRUcF9QRDdIRmJoLUtXVFpIR2VPd3dwaV9CT21tMmZITF8yMDluX1A5VUFOamFWbDQya3ZwZFprM3NzNU9Cdjh4MGlSUmxJeEZ3RHREVTZEMWtOQU40ODR4YXNkS3
-
----
-
-### Robot Dogs and Humanoids Go on Sale in Colombia From US$2,407 - ColombiaOne.com
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxPcWkxVXdPckQ1cE5TM0ozLXE5WDZZX0EwM2QyTDk0X0FlaUJVUllwazNRY3RIRDZVRHRVOENlN3AwMW1ybEY1dUpXUS1Tb2tlN3JxU1dJOUhkREJMbUtWT3d3ZFFwMHpDWlkyY3Blc1lFZHh4R1dIRjZrYWc5ZlhUcQ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPcWkxVXdPckQ1cE5TM0ozLXE5WDZZX0EwM2QyTDk0X0FlaUJVUllwazNRY3RIRDZVRHRVOENlN3AwMW1ybEY1dUpXUS1Tb2tlN3JxU1dJOUhkREJMbUtWT3d3ZFFwMHpDWlkyY3Blc1
+<a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQenBZUFlndmFXVjBzTWlvcHNHaTB1eGtMaEZtd3lmb1p0RnptYWRJTkFTYkpyQlg0UTVGSmVZMmxjaTFCVWczV2ZqZXBXR3V4SFlJYXpuM3FOa2d4Vkt3OVRFZEwyWUc1X1RSU3doSn
 
 ---
 
-### Unitree's Revenue Will Grow Rapidly, but Competition Will Erode Market Share and Profitability - Morningstar
+### GITEX Launches Dubai Robotics Show With AGIBOT And Unitree As Launch Partners - SMBtech
 
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTXVJSlpjeElDZ1ZtMEJ5Y016dG5WT0tYb0NtM2wxVXQwZENhenNiWVFBQkFqNmQ2SldJNmI1QXFwb2VnYUh5QTNQQXAyM2xtSjNJaWNZMno3bzdlcDd0aURodEQxV3M1Mk1QVW9COEo2UG1vZDhuOW94ck1wYXlXOS0xU181elNKeENYODRLNkFqMnY4bkwxSFlhNnF5S2VKYnAzaHgxcWJURWxjR2ZELWh2ZmhBdzlybGh0SF8tRmFXUmpjRmZOcUlOcUlOOVF4Si1QdWVzd1JoMk4x?oc=5)
+**发布日期**: 2026-12-12
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQloyYmRNd1AyUWdlMUotRWRQdU1oQjlTMXRvaHpsbXJCSEN1TGhqOUx1RjdxZzNVRTNoQTZLbzROYU5iT044TnRXVkpDU05LT0lfbFQwZ29QMVJMYUVYbmVuTlR6ZHZGS0prem9UNG5mTkg4ZDdzVGlPMnNwcmJBRWtnS094Y2dQamdJSU5LWkxFQUs0X3RUaGJsZnlQbU90alIyUw?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTXVJSlpjeElDZ1ZtMEJ5Y016dG5WT0tYb0NtM2wxVXQwZENhenNiWVFBQkFqNmQ2SldJNmI1QXFwb2VnYUh5QTNQQXAyM2xtSjNJaWNZMno3bzdlcDd0aURodEQxV3M1Mk1QVW9COE
-
----
-
-### US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race - South China Morning Post
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEZ1eVNXaDhYdF9rQ2llMUtFa0RJZi0zRzhuVW1aUWtXcEowcG9WRUpSZGRfS1NEM0tCdDFoamtzWE9qZUFqU1pEZlJwd1NRNTF2RUs4MGlhaEhxQ2FQVG05emRMdTlvNEF0NEY3bVVNTEp3Wjk2VTM3YUxsNHNGTWRNN2RlWm1OczRmbDFNVHg2TWQwZWFTaHpaSmN2eDVWaXNMbHI3R3lLN1g1aFp0ZGRxMEd5Nm56cVdGMXk3SmtRcF85Nk9OdmFOa9IBywFBVV95cUxOQTFwcFJxZG9OcWFPNTNXYnRnM19NYV9ZVkZPTERwNUZDd2s2YWNUVFVFOUlpd3JMYzRudVR4dmJPdWZ4ZGZ6eERUUDNyNmU5WV8weVVqWWo1anBiZ3FnNFdLN2w3bGV4NU9weFVtRUl0Y2hxNFNqc050R1RueFdJWm5MYkllQjlUbDBrQWJsZXgtMDRmSzFObjRIcUg5WUdBNFBIU0czc3JNSFk0cF84a25zSEk5aFE5ZzRYZGFSVlM0MHRCcE5ITnY4OA?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEZ1eVNXaDhYdF9rQ2llMUtFa0RJZi0zRzhuVW1aUWtXcEowcG9WRUpSZGRfS1NEM0tCdDFoamtzWE9qZUFqU1pEZlJwd1NRNTF2RUs4MGlhaEhxQ2FQVG05emRMdTlvNEF0NEY3bV
-
----
-
-### 16,000 humanoid robots sold in Q3 - Electronics Weekly
-
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NTlpzQ1VLaDlUaHRLMG1kUXFkbHppRjhRcWZLMllmUVk5R0dUdmVjNUlkaTEzcmotSVBvcjRsME0yX0YybkRvclQ2NzZvWm1obTBNT093?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NTlpzQ1VLaDlUaHRLMG1kUXFkbHppRjhRcWZLMllmUVk5R0dUdmVjNUlkaTEzcmotSVBvcjRsME0yX0YybkRvclQ2NzZvWm1obTBNT093?oc=5" target="_blank">16,000 huma
-
----
-
-### Musk Expects Humanoid Robot Production to Hit 1 Million Units by End of 2027; China A-Share Concept Stocks Rally - BigGo Finance
-
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hS0VsX3JXLXZCbmRyTi0zVnFWc3dCSHFJMnhfVWoydXRTTkRLenRyWDlpSVZJVzhaeUItMGlVTm1hUnJoWUV6bnJWanlFRmlQUFN4eGh5UTlTX0ZpRGcteVl3ams0cVJpMXVrM0N5UGtWdXV3ZWc?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1hS0VsX3JXLXZCbmRyTi0zVnFWc3dCSHFJMnhfVWoydXRTTkRLenRyWDlpSVZJVzhaeUItMGlVTm1hUnJoWUV6bnJWanlFRmlQUFN4eGh5UTlTX0ZpRGcteVl3ams0cVJpMXVrM0N5UG
-
----
-
-### Morgan Stanley’s Major Outlook: Humanoid Robots to Enter Mass Deployment in 2027! Unitree Robotics and Agility Robotics Included in Top 100 List - 富途牛牛
-
-**发布日期**: 2026-12-08
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdF9iX1pJU1k5RFpWMTh5c2FHQ092Z3N6R3lvVHk5S1BHWElUUVk4MlBLU2U0b0hJNE10U2JsdkpWQnVZaWx3bk5VOXhBX1JDM1lmVHYxSlJYRmJEY0poLU9zQXZfLWNjZ3JRUUE3bnBzS0F3eTFxX0FzTGhxYmZMRlRRbzNKV293ckRaRF90d0VFMW9Oc2hadjhWdTRjZzJGOVRGMTRn?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNdF9iX1pJU1k5RFpWMTh5c2FHQ092Z3N6R3lvVHk5S1BHWElUUVk4MlBLU2U0b0hJNE10U2JsdkpWQnVZaWx3bk5VOXhBX1JDM1lmVHYxSlJYRmJEY0poLU9zQXZfLWNjZ3JRUUE3bn
+<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPQloyYmRNd1AyUWdlMUotRWRQdU1oQjlTMXRvaHpsbXJCSEN1TGhqOUx1RjdxZzNVRTNoQTZLbzROYU5iT044TnRXVkpDU05LT0lfbFQwZ29QMVJMYUVYbmVuTlR6ZHZGS0prem9UNG
 
 ---
 
 ## 优必选
 
-### 优必选入列中东首只人形机器人ETF前十大成份股 - 东方财富网
+### 优必选入列中东首只人形机器人ETF 前十，居中国核心资产权重之首|具身智能|阿布扎比|证券相关基金|产业|资本 - 新浪网
 
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nUlZUN0RtYlBEdW9vMXZZXzg3ZHZINXBoZ2I1Rm1YVzFvSG4xbjNOdkpReGxjLWtOTDZNM0VaV3FUNUJ4cEI0Vm5CZWZkSkhsS3Z5M3pUZHlJSzdUWXkyRHNjdkRrUQ?oc=5)
+**发布日期**: 2026-12-12
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOR0FEdXV0YjI4WVBHMVVpUkpndmU1akZDeDF2NzhnVm1wNE9iSEh0Zm5SaXVBUEtsVWZvcnY4elhqR1pZVFdMeHU2azA2VEkxWnpUVEFiWHRFU2NOWmhZOXZtMGp3SjdKaFczV3FXRHVrNU13VDF2ZEU5Y3RadXpUTEJvVER5Z0FYel8tRnZvSUVjWnpwSUFNZEl1OC1oNFJ1MnFlQTB3Q0wtVjFGN0JGU0NlTWxNVjB3ZUlKcUJHVlBsa293U1o4dmxFLVpET1dQYWNHeXZOeHZjend5NVlVWEttSU9OamlXSGZ5UEFqVklxSTU3ZzZkTnFlVGQ2WU92elhJZXI4VExVYmV1aEdCWlpzX3BkSzVWVUNHRkpITFY5Z2tEaFRWVXpMdUxnUTV0MjFjU1JJVW5fTUJNSm43UEVqVFZvcDc1MjdCdlVUdjhKTGFBRkpxNGpTYVhwNmFw?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nUlZUN0RtYlBEdW9vMXZZXzg3ZHZINXBoZ2I1Rm1YVzFvSG4xbjNOdkpReGxjLWtOTDZNM0VaV3FUNUJ4cEI0Vm5CZWZkSkhsS3Z5M3pUZHlJSzdUWXkyRHNjdkRrUQ?oc=5" targe
-
----
-
-### 优必选(09880)_优必选怎么样 - 热门讨论 - 雪球
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nSjcxQmV4bWtVRUx3RmZUaUQ1aDhqY29zakZUN2tsOXBnYlNvX3BCQ3oyLVRGWHczMm1IbGUwdy1waHpXSnNKQU1Jaw?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nSjcxQmV4bWtVRUx3RmZUaUQ1aDhqY29zakZUN2tsOXBnYlNvX3BCQ3oyLVRGWHczMm1IbGUwdy1waHpXSnNKQU1Jaw?oc=5" target="_blank">优必选(09880)_优必选怎么样 - 热门讨论<
+<a href="https://news.google.com/rss/articles/CBMi4AJBVV95cUxOR0FEdXV0YjI4WVBHMVVpUkpndmU1akZDeDF2NzhnVm1wNE9iSEh0Zm5SaXVBUEtsVWZvcnY4elhqR1pZVFdMeHU2azA2VEkxWnpUVEFiWHRFU2NOWmhZOXZtMGp3SjdKaFczV3FXRH
 
 ---
 
-### 优必选入列中东首只人形机器人 ETF 前十，居中国核心资产权重之首 - 新浪网
+### Q3人形机器人出货超1.6万台：智元份额第一、优必选跃升第三，服务场景成最大增量- 产业链 - 光通信Pro
 
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeGE5X1VWZHlMR2RjdjhaUGVSRFpSbld0cnFwTHZKbkJmaWU5Wnc1WmwxZ2phNXpJYndvNVc1a2QxdjVkQnVCVzBqZHVsTUFsZDl0b2xzd0NxTlJmUndVWDMzWkRQNWR5dUc1OWJfYzl0dXptQmstRXlvNC1kR0RjVld2R010V3BqWTU1NkNweWRLWmZTalJPM3BoWjZucE1ZbGtRUEZtaDhoVnlHdm9ndFJxSmVOQlJVazgyY3IyUzdNdkRXSzJuaG1zTU5vYUctRnhxQml3ODcxd21HUklGdmR2WlQzVXVXdlk5aXJEb3pHUQ?oc=5)
+**发布日期**: 2026-12-12
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1McDB0UVRleWl0VUFnaHJZM2RKSllINTB0Q2cwTENNX1pwZnRjd01YaWFYRkxPTGVNR1M2QXRsUVlYR1ZHcWk0cnROeGlQTGo0NEtXSXpXTQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeGE5X1VWZHlMR2RjdjhaUGVSRFpSbld0cnFwTHZKbkJmaWU5Wnc1WmwxZ2phNXpJYndvNVc1a2QxdjVkQnVCVzBqZHVsTUFsZDl0b2xzd0NxTlJmUndVWDMzWkRQNWR5dUc1OWJfYz
+<a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE1McDB0UVRleWl0VUFnaHJZM2RKSllINTB0Q2cwTENNX1pwZnRjd01YaWFYRkxPTGVNR1M2QXRsUVlYR1ZHcWk0cnROeGlQTGo0NEtXSXpXTQ?oc=5" target="_blank">Q3人形机器人出货
 
 ---
 
-### 天翼电信终端公司联合优必选发布超仿生人形机器人营业员“小优” - 东方财富网
+### 天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展 - 新浪财经
 
 **发布日期**: 2026-12-08
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE15LXItY2ZIYzZiY0p5RktQSEY0N3JPd2FQb0syYk9mOVdoa1pDVG52V1lwUnJOTy1ENmNDUjh3S2EwMVQtUzNvQjRxLUI3cEVkS3lrdFBnb29OOG9UZHgzMV82MldmZw?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yRHpXSUpUSnVEX0VCdFNUR1dvYnpCbS1CWURoYXFjb2YweHpPQldoVU96WklxVkoyZE1WSlRScmlERzdPQXlBckU3Wm1FR1FYZHZDb1o2emVJWXY4WFB4MC1GekhodGJUWW9kY2xSS043WU9NX0FiU0pXamI1TDQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE15LXItY2ZIYzZiY0p5RktQSEY0N3JPd2FQb0syYk9mOVdoa1pDVG52V1lwUnJOTy1ENmNDUjh3S2EwMVQtUzNvQjRxLUI3cEVkS3lrdFBnb29OOG9UZHgzMV82MldmZw?oc=5" targe
-
----
-
-### 中国核心资产权重之首：优必选入列中东首只人形机器人 ETF 前十 - 新浪网
-
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi2wRBVV95cUxORGo0ZHU2ZTVjNUZ1Q08teWcyRW02ZmwyVkU2LWk3VHNEMGtubFY5NnhMQnVqOEhMN2tsUlFLWTI0QUR2d3FrQWNEUnBSMW9sRTRpTm85TVNoSTdySFlSY291eGplRXFwalJTUlhlRHVTSDFsQ3BPTmF1QkVVMlY3bUxrSHRsRk0xb0d6V1ZtREczTU1NS2xwcHlTcm5wQjJEVXZKSWNwUUtnMjZoNGlfVUwxRksxdXlqOW02a0IwTGFYZGRDeHNxX2pDX3NXWTlSVWV0Q0FhTUo5U0dRRndNTVBLTVRoNkdFcTlSRHZkLUdDX05FRDNqSTAwUHUzLVY3aFhMbm4yYU5rclRIWVd4dGI3REhTU1NFMEdtcFEtZ1RzZTI0QlN0aEc4a295TGFYMVVIVGw1emVYQTV2anM0Z3h2TGlZbzlmS3ctVHBmaU9lMjZjWnBTZEl4THA1M2w4c1ZuVlZwWE92anZEMmEtTlRfY3NnZ1lxbWhEcmdiUGxNbGlKbW1qalNKSnJmTzJGeEF0R2U4QXBaSVEyQjUybFFPTTJTN2gzOUxBanVsaWl2ZWNTU0pkd1IxU3E5cUo4QTRiZXZBSDJGT1JBdUZ2RkhXVTNhUFJSU2NENjE1WlZBdzM4STZra3daS3dueFlxcTdsSzF5T2dneFdDaEFMNW1QUmFKN2E5eGJia0htUU45MDgzMnRVUDBHelo4OEpVR0V5SjVZNHhZNHVTbld6Z1pqdUVXdjRlZDZKbUxJYkxldjN6QU83UUc0ZG91Um9uV2RLSHAtaVZmeW8?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMi2wRBVV95cUxORGo0ZHU2ZTVjNUZ1Q08teWcyRW02ZmwyVkU2LWk3VHNEMGtubFY5NnhMQnVqOEhMN2tsUlFLWTI0QUR2d3FrQWNEUnBSMW9sRTRpTm85TVNoSTdySFlSY291eGplRXFwalJTUlhlRH
+<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE0yRHpXSUpUSnVEX0VCdFNUR1dvYnpCbS1CWURoYXFjb2YweHpPQldoVU96WklxVkoyZE1WSlRScmlERzdPQXlBckU3Wm1FR1FYZHZDb1o2emVJWXY4WFB4MC1GekhodGJUWW9kY2xSS0
 
 ---
 
-### 天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅网点拓展 - 新浪财经
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWGZVVXE1OENmUENWTUwxY2gyeTJCMFBOOVJIRDRYeTRpdE1BNWpiMU1sSzlhVExKMkZId1FmREQtamwwSHNmQnFIcE1jTDByQ2ZTZHhBZnVlMmg4Z1pzX1p3T2x6amZIZVd6R1dSaFE2a0lJcmpESEFuTDFNT2pSSTVUckpFMWJBT3NYUkd0N1F0aFowQjgzNzRocWtqZC0zTmdFbTRka3lORk11emVaWmFXcE5nQmFTTC1CQXk3OHF2SkNMdlloLWJNWE91Q281V04tekZRcDJfdmEzX2NFcjUwbEc?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWGZVVXE1OENmUENWTUwxY2gyeTJCMFBOOVJIRDRYeTRpdE1BNWpiMU1sSzlhVExKMkZId1FmREQtamwwSHNmQnFIcE1jTDByQ2ZTZHhBZnVlMmg4Z1pzX1p3T2x6amZIZVd6R1dSaF
-
----
-
-### 优必选入列中东首只人形机器人ETF前十大成分股 - 新浪财经
+### 优必选入选海外人形机器人指数基金前十大成份股 - 新浪财经
 
 **发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMieEFVX3lxTE5TZnJLdXlTcUQ0Y3FFakFQS2ZIXzg5cVlRQllmc1o2eU5pdnZ5YnpISm1YY2tOd3hfUjRkQ2VXYmU1bnRwWjdWNUdxOTdLQVFiakpGMG0wSmNZbjNaNl95NDd2Ry1Md19MVERIRXgwWGgzdU9mZ1FRUA?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1Nic2hDdVdrRk5xcGZpRk9LZGpVU09qRzYzVlpEX3JHdkVMZE1SbVN3SFh0ZWVYZFFMa3ltSUFEVU44dlhrLWRvaUpMRFZQNWRKbE9mQTdURWMydlAyVUJkMmlBTEhzOWNsUXRjcndzRzhhZUl6Sm1NRGhnQ1ptY2dfeU5yZms?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5TZnJLdXlTcUQ0Y3FFakFQS2ZIXzg5cVlRQllmc1o2eU5pdnZ5YnpISm1YY2tOd3hfUjRkQ2VXYmU1bnRwWjdWNUdxOTdLQVFiakpGMG0wSmNZbjNaNl95NDd2Ry1Md19MVERIRXgwWG
-
----
-
-### 全球人形机器人出货最新排名出炉：智元第一、宇树紧追，优必选升幅最大 - 新浪网
-
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMickFVX3lxTE1FUFBBaXdESlE3aTlOaDBUWXJJWWlqb0pEX01Yd2ItT3RNYTZXOUt3eDU1MzAxV1N6RkMxTzA4MnQxMW9KNmE4V2VtRk1jWVNGLUtfLXBjNml5UjhtTDlpUXYzS09RbzFjaWNMMGlOZjZSZw?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1FUFBBaXdESlE3aTlOaDBUWXJJWWlqb0pEX01Yd2ItT3RNYTZXOUt3eDU1MzAxV1N6RkMxTzA4MnQxMW9KNmE4V2VtRk1jWVNGLUtfLXBjNml5UjhtTDlpUXYzS09RbzFjaWNMMGlOZj
-
----
-
-### 全球人形机器人TOP5出炉：智元第一、宇树紧追 - 驱动之家
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CcXlMSUlsdUJoRWJ5WVVGZHdWckV6VEJVNUxSMDJUdUlaZlpLSm1ma2lKbXJ4VGtwcFBqcU1lWkFjaDB4M3g3RHhLdjV3RlBRQUYyVVVFSHo?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CcXlMSUlsdUJoRWJ5WVVGZHdWckV6VEJVNUxSMDJUdUlaZlpLSm1ma2lKbXJ4VGtwcFBqcU1lWkFjaDB4M3g3RHhLdjV3RlBRQUYyVVVFSHo?oc=5" target="_blank">全球人形机器人T
-
----
-
-### 09880，海外人形机器人指数基金十大成份股 - Sohu
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQi02WmtveWd3WHRCTXJ3RlBtbXQyZjBWMW82OFI5R1hzLXlhRFlaeVgxNzZ0bHlmbVZiS1Etc210XzRVVUY0MVVWdWhRdWZ4QzRzMnJXZUdQeksyQ1RHUW9lTE04ajQ2bW9KNW9GX01JUnIzUTBDMWxnd3c2SGRFMjY3dkZRMzNhT09hMw?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQQi02WmtveWd3WHRCTXJ3RlBtbXQyZjBWMW82OFI5R1hzLXlhRFlaeVgxNzZ0bHlmbVZiS1Etc210XzRVVUY0MVVWdWhRdWZ4QzRzMnJXZUdQeksyQ1RHUW9lTE04ajQ2bW9KNW9GX0
-
----
-
-### AI机器人周报：DeepSeek已布局4家具身智能公司；星动纪元被传筹备港股IPO；它石智航完成股改；优必选联合天翼电信发布机器人“小优”…_科技_i黑马 - iheima
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPR1c3azF0enVLaU5tek5xaTZoMmFNMWdTaE9tVVl0NGZzbUpjT3NuWnM1X2p3M0RaM25VVGlBOUxzeTJfRmZnZHFoNFpaT3NOaXdZ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPR1c3azF0enVLaU5tek5xaTZoMmFNMWdTaE9tVVl0NGZzbUpjT3NuWnM1X2p3M0RaM25VVGlBOUxzeTJfRmZnZHFoNFpaT3NOaXdZ?oc=5" target="_blank">AI机器人周报：DeepSee
+<a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1Nic2hDdVdrRk5xcGZpRk9LZGpVU09qRzYzVlpEX3JHdkVMZE1SbVN3SFh0ZWVYZFFMa3ltSUFEVU44dlhrLWRvaUpMRFZQNWRKbE9mQTdURWMydlAyVUJkMmlBTEhzOWNsUXRjcn
 
 ---
 
 ## 小米机器人
 
-### 扫地机器人小米怎么选？2026全系横评：从954到4999元3个维度说清+FAQ - 手机新浪网
+### 扫地机器人小米怎么选？从946元到4799元，5款机型3个维度说清+FAQ - 手机新浪网
 
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yeFhyUUhNX1lkYm5JTFFsRVI1aDZBWV9yWUV1bTJYQVM5T3I3c1dBeHdqTG9WYVJsZ0M0MElyX1k4MGFOeGNwSXhBLVlXZUQ2UzBZTGZmVC12Smo0SDJF?oc=5)
+**发布日期**: 2026-12-12
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LNXAwTkNuR3FJR0ZTUFNEZXMyVTl4bndvRk5IS1ZSajdCTHNxcXBrTFFhUGxjLUtIZUtUTW1DX1drMUpSWmVYSU5rS2dBTDB2OUR6bnhsckZiMFliRnl3?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yeFhyUUhNX1lkYm5JTFFsRVI1aDZBWV9yWUV1bTJYQVM5T3I3c1dBeHdqTG9WYVJsZ0M0MElyX1k4MGFOeGNwSXhBLVlXZUQ2UzBZTGZmVC12Smo0SDJF?oc=5" target="_blank"
-
----
-
-### 新浪网· - 新浪网
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xUFRMTnBnV1l1dG9pQVNCa2ZNM0lpdHVTNFB4ZVNZbVFCV0VuVndibGRpLU5Wa3dJSHhKdi1Ib0lwbFNSZTRLV2VlMUpEb1NLcTJvNGR2U0Y0Y0hMX081c1hCUQ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xUFRMTnBnV1l1dG9pQVNCa2ZNM0lpdHVTNFB4ZVNZbVFCV0VuVndibGRpLU5Wa3dJSHhKdi1Ib0lwbFNSZTRLV2VlMUpEb1NLcTJvNGR2U0Y0Y0hMX081c1hCUQ?oc=5" target="_
+<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LNXAwTkNuR3FJR0ZTUFNEZXMyVTl4bndvRk5IS1ZSajdCTHNxcXBrTFFhUGxjLUtIZUtUTW1DX1drMUpSWmVYSU5rS2dBTDB2OUR6bnhsckZiMFliRnl3?oc=5" target="_blank"
 
 ---
 
-### 扫地机器人扫拖一体怎么选？2026年底4款热门机型差价全藏在版本里+FAQ - 新浪网
+### 扫地机器人品牌排行榜前十名怎么挑？2026年3个维度说清+FAQ - 手机新浪网
 
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQVFVYN2Rqb2FqWTdIT3lRanJfWnNQalo3VXNreThXWXU0OXRBZ2taMC1CQ0RCb0pSbENVTXIxbWhiQXNBV0Z4SEtTcDVRUDBtNHVrN0ZuNTU5Z0xHcE1r?oc=5)
+**发布日期**: 2026-12-12
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5paWlXS2NaOEdiNDFuZ1lDMGFUcnZzTlI0UU9wYTJTYkFxd08wSlBZR3hlbXRJZUwyRUNEbGFOeUthLV9nUVdUUjJQeGo0c1RTSUIwazc0aEY0ZEtWRGZv?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQVFVYN2Rqb2FqWTdIT3lRanJfWnNQalo3VXNreThXWXU0OXRBZ2taMC1CQ0RCb0pSbENVTXIxbWhiQXNBV0Z4SEtTcDVRUDBtNHVrN0ZuNTU5Z0xHcE1r?oc=5" target="_blank"
+<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5paWlXS2NaOEdiNDFuZ1lDMGFUcnZzTlI0UU9wYTJTYkFxd08wSlBZR3hlbXRJZUwyRUNEbGFOeUthLV9nUVdUUjJQeGo0c1RTSUIwazc0aEY0ZEtWRGZv?oc=5" target="_blank"
+
+---
+
+### 扫地机器人小米哪款值得买？2026年全系5款横评，3个维度说透+FAQ - 新浪财经_金融信息服务商
+
+**发布日期**: 2026-12-07
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE51VkRqeTVhdC1rVV9IX1hrci02MWQ1ZnktRGlfZ04weUk1eUpzNVlDak0yM3pwMFUxcWN1aGc4ckoweE94QS1WSE8zWjJWWlAzWWdDQ0V0V2prYzEyWWpoejd0aEk3Z0lFeW9VczZ6NA?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE51VkRqeTVhdC1rVV9IX1hrci02MWQ1ZnktRGlfZ04weUk1eUpzNVlDak0yM3pwMFUxcWN1aGc4ckoweE94QS1WSE8zWjJWWlAzWWdDQ0V0V2prYzEyWWpoejd0aEk3Z0lFeW9VczZ6NA
 
 ---
 
 ## Sunday Robotics
 
-### Mecka raises $126M at a $1.4B valuation for its robot data business - The Rundown AI
+### WATCH: Awkward Moment Visitor Publicly Knocks Over Unitree Humanoid Robot Inside Exhibition Hall, Leaving Crowd Frozen - The Sunday Guardian
 
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxOdFBfOThJQzd0Si1FZ1N0anAyc0ZiUi1WVGxMSFhaNTNrSzRXYzhNNW5fWGJRQUNRS0NhZFd1dnJ1UlM5NjZqTnZmN2hHbHlPUE9meVhjblVzMjdOY2RBTDVuSDJNNFRZX3oxdWZYVkJBY0dWb0UzMFlBVFBfWVdSNjhn?oc=5)
+**发布日期**: 2026-12-12
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSjNUTWZGVUlfZndPa2lLeDhZbFRBRHp2Rmptd3Nxbk16RV9zLWNQRk8xX1VDUHNmMnZyWjRYZ0ZJQ01iZjE5c29kZnZpNzlYLUpoRU00Z2QwTDRRZTUyMDV1aFJ5UUJ2ZVpRbUlUaHY4azZlWWIxNERSd1pkYU52cXM0WVM4VlNpdjVSWW53T0VfdlBTZzRHQlJEbG5wS3hUQUxucDZqUDNoSFVYV3VqSkxnU1Ztak95NGVoVnhXaXhLZ2M5M2VYcmM5N0RDRVlQZUdsOUdEUDFJbzRGdy1tb3QwNktNU2tBVFdTamhmZ3lCeUlHS2JJ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOdFBfOThJQzd0Si1FZ1N0anAyc0ZiUi1WVGxMSFhaNTNrSzRXYzhNNW5fWGJRQUNRS0NhZFd1dnJ1UlM5NjZqTnZmN2hHbHlPUE9meVhjblVzMjdOY2RBTDVuSDJNNFRZX3oxdWZYVk
-
----
-
-### WATCH: American Influencer IShowSpeed 'Shocked' As Humanoid Robot In China Repeatedly Gets Back Up After Being Kicked To The Ground - The Sunday Guardian
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMihwJBVV95cUxOM2k1VUJRQzZfTHJqN0VPTWxZSW0xRTY5OUE4LWwwcG1nNE11Vmdqbk9UX2pXTDFzTGdKT2ltMlQ5SndDaVdIaW5UUjVSd2RCYldHWG5ObnpFT1J3Z1NnN3ctdjlOUVhzSEFLbnBBd2xfaDV3R3pEZkxBVHZ3YXk5UUJ5NFJDb2J2LWVxSUpWeV9xV0YzdW1DZHgwRE15R2ZlcGhIYlZ6ZlZMdHJkMk5OMVdHSVZiZmFFTjIyVktlU3pqRW9uVFZKWnJNN1hpMDJhX2VfWmdEWUhyVGc2ZDlTZEdzWmJQbHZnY2U0UkdodHpOYTlTenVfRHNEbVFoeUQ4dDBTX2lHMA?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMihwJBVV95cUxOM2k1VUJRQzZfTHJqN0VPTWxZSW0xRTY5OUE4LWwwcG1nNE11Vmdqbk9UX2pXTDFzTGdKT2ltMlQ5SndDaVdIaW5UUjVSd2RCYldHWG5ObnpFT1J3Z1NnN3ctdjlOUVhzSEFLbnBBd2
-
----
-
-### WATCH: Chinese Defence Giant Norinco Unveils Armoured Humanoid Robot Soldier Crawling And Saluting At Zhuhai Airshow - The Sunday Guardian
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaXNvOGNpbkxxVll0cG5fMm5ndmRaODliMkZZd2J2UEhSYnF2aE5OMnhpNjVCSzFveU9RcmlBcDZJZjhtbFZKanV1STFUTlk5MjEzd1V6YXNqQ2lSRjhPOHJkOG1sLWRfMTJLTmMzMUg1bjhlOVFXQnR1RlVyTWRXN2dETTJfR0ZONmJfU2FCeTNTYXZYaWJzMzNfcGFEWkJJNFRDdVBIQWhlMkx0N0hDTmNlQ0tSYTJlYVUzMWVRb0xUdGlULU1fRVVPb3pyT01xUGlNeUROS3VFeEE0cndQVG1VRjVMUU9HSURrQmljckR1bzFvMnc?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaXNvOGNpbkxxVll0cG5fMm5ndmRaODliMkZZd2J2UEhSYnF2aE5OMnhpNjVCSzFveU9RcmlBcDZJZjhtbFZKanV1STFUTlk5MjEzd1V6YXNqQ2lSRjhPOHJkOG1sLWRfMTJLTmMzMU
-
----
-
-## Industry News
-
-### The hidden data problem holding back physical AI
-
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/)
-
-
-
----
-
-### Why cataract surgery is an eye-opening challenge for robots
-
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/)
-
-
-
----
-
-### How Hai Robotics doubled its contracted robots in three months
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/)
-
-
-
----
-
-### Black Forest Labs acquires mimic robotics
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/)
-
-
-
----
-
-### Teradyne Robotics sues China’s Dobot over cobot patents
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/)
-
-
-
----
-
-### ARLOG turns AutoStore ports into 24/7 automated picking stations
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/)
-
-
-
----
-
-### Inside Neuralink’s brain-controlled robot arm
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/)
-
-
-
----
-
-### A surgeon’s take on J&J’s Monarch robot for kidney stones
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/)
-
-
-
----
-
-### The hidden data problem holding back physical AI
-
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/)
-
-
-
----
-
-### Why cataract surgery is an eye-opening challenge for robots
-
-**发布日期**: 2026-12-11
-**链接**: [查看原文](https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/)
-
-
-
----
-
-### How Hai Robotics doubled its contracted robots in three months
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/)
-
-
-
----
-
-### Black Forest Labs acquires mimic robotics
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/)
-
-
-
----
-
-### Teradyne Robotics sues China’s Dobot over cobot patents
-
-**发布日期**: 2026-12-10
-**链接**: [查看原文](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/)
-
-
-
----
-
-### ARLOG turns AutoStore ports into 24/7 automated picking stations
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/)
-
-
-
----
-
-### Inside Neuralink’s brain-controlled robot arm
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/)
-
-
-
----
-
-### A surgeon’s take on J&J’s Monarch robot for kidney stones
-
-**发布日期**: 2026-12-09
-**链接**: [查看原文](https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/)
-
-
+<a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSjNUTWZGVUlfZndPa2lLeDhZbFRBRHp2Rmptd3Nxbk16RV9zLWNQRk8xX1VDUHNmMnZyWjRYZ0ZJQ01iZjE5c29kZnZpNzlYLUpoRU00Z2QwTDRRZTUyMDV1aFJ5UUJ2ZVpRbUlUaH
 
 ---
 
