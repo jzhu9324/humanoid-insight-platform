@@ -8,7 +8,7 @@ title: 公司动态
 
 ## 最新动态
 
-- [2026-12-18 公司动态 (18条)](/company-news/company-news-2026-12-18)
+- [2026-12-18 公司动态 (23条)](/company-news/company-news-2026-12-18)
 - [2026-12-17 公司动态 (52条)](/company-news/company-news-2026-12-17)
 - [2026-12-16 公司动态 (63条)](/company-news/company-news-2026-12-16)
 - [2026-12-15 公司动态 (12条)](/company-news/company-news-2026-12-15)
