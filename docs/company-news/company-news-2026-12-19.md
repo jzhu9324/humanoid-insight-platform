@@ -6,397 +6,346 @@ type: company-news
 
 # 人形机器人公司动态 - 2026-12-19
 
-本期收录 7 家公司的 42 条动态。
+本期收录 4 家公司的 37 条动态。
 
 ## Tesla
 
-### US robots will outshine Chinese droids in 2027 - Breakingviews
-
-**发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxON3paYloyWl9zT1JsRUdFa1lwakRSQllXQnRzYmJ5UXpBcGNjX2h1SFNiQ3ZOWWE2aWZCREY1dVhSdk1PMXYyNU1QSXRtZWxzdUQyWGlmSzlqdHM0Qk1VZ2pvS0M5dGhneDFqY0VxSF9wNEN3YVU2SEFtOGVNSlZSbW1lVWlfcWlXSDNheksxNzlWWWhOUGszbUsycE41c1N4NmtEdHRDd2FXdGxRMGc?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxON3paYloyWl9zT1JsRUdFa1lwakRSQllXQnRzYmJ5UXpBcGNjX2h1SFNiQ3ZOWWE2aWZCREY1dVhSdk1PMXYyNU1QSXRtZWxzdUQyWGlmSzlqdHM0Qk1VZ2pvS0M5dGhneDFqY0VxSF
-
----
-
-### Musk: “The Only Solution to Not Going Bankrupt Is Superintelligence Robots.” Tesla’s Optimus Has to Deliver - TIKR.com
-
-**发布日期**: 2026-12-17
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMixwFBVV95cUxNc2QySThTWFk2U1ZyRm5ZWmd1VkJxVWNaS0p1WEVrQTdkWEFiLU56emdhd3BoX1p3c1NrUUpLSHR4aExva2VLblRHLW84NGgwSFkxRVltS1d6ZWdUMlNJcUliTHpYXzJrNXFJWlBNaTdOS1ZBdkpLY2MyNmx5YWM1bklGVXhxWlZaNW1KaG1WcnhfM014YVZ5MWNNeTRvRXB6cnViYUdwS3VSYWRQaE5wREJHR09VMlB4OVZ6Vzk1ajZiWHZDTGZv?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNc2QySThTWFk2U1ZyRm5ZWmd1VkJxVWNaS0p1WEVrQTdkWEFiLU56emdhd3BoX1p3c1NrUUpLSHR4aExva2VLblRHLW84NGgwSFkxRVltS1d6ZWdUMlNJcUliTHpYXzJrNXFJWlBNaT
-
----
-
-### What Robotics Experts Think of Tesla’s Optimus Robot - IEEE Spectrum
-
-**发布日期**: 2026-12-16
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMF9mVE01aUNmVDdtNlF1Z3N3SWJSR0h2RVBERUdTclc5YkZDMFhnTTJHY3NTZU9YV1NELWtsd01ad3QtRFJxQkE3a3VEVHlXUmZUMG1lOXpwTUZFdTR0cWJ0UWlnSkNsYlJpalhLVFNXMG5VVFJ1MFptcFJwb2dXTmhyX3hTSHRQRzBxbThTR1Q2Qms1RFhuSEYxaHVfT29LUW5HaGZpSlNwbnF2R00wQTYtYll0TlZSTVdrZEFiZ3kzWmVBa2JLSUdfaDhBelJ2bEFlREFETkVuT21fMXpXcjJTZDV1a21UTEVJUkhfQXkwNVlGQWZSWDczd3RTY2g0aGNMUnE0QnhZM3M?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMF9mVE01aUNmVDdtNlF1Z3N3SWJSR0h2RVBERUdTclc5YkZDMFhnTTJHY3NTZU9YV1NELWtsd01ad3QtRFJxQkE3a3VEVHlXUmZUMG1lOXpwTUZFdTR0cWJ0UWlnSkNsYlJpalhLVF
-
----
-
-### Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet. - The Motley Fool
+### Tesla Optimus 80% of Revenue: 0 Outside Deliveries - shattered.io
 
 **发布日期**: 2026-12-19
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHdtNWlhMzZiZWYwdnZBQlJ6ZHFid2d4MjQxZW5vdVFUWTZtWUMzOVFrM2p2dUp4bFQydFdza0k2QnNGREdaVEpaa1YyUlhJWWhUNDAtOTlIUXBDdThvRXQzOXk1SkdfY21KSG9jOU1BWGZKVXhoSmxTZU5XWm5UXy05MW5QVHNtT2FpNE42Uy1kRnJuUkczLXgtTFJtQ1E3UU5VbkpyU1lMcFdDR29mVmN1d0dsaHozajNXYjRpQjJ5MWtBYThfeFJJdTJNWVAwaHpRcEozQWlwbXVWLU1KcGkwLTZWT3Y1c0xHN2dNVHpEUUsyYlNtWA?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRF9KeTY0QlhkUFFfNTRoSkZoQTVzVVZ6dTdjX3pVaWd1aTBuMEwwRFVxQ20tMUd5ZUJaWWxxZ2xibkdfaHhJV1pvSjdHR1o3UkJudVdmTDVNa0EwVVdpN2x5M24wZmNtZkprUWtVckJPS2ptMU03bGI2WVEwOEJNYkt2bDliWGYzS0xvYS1MemVQQ01f?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHdtNWlhMzZiZWYwdnZBQlJ6ZHFid2d4MjQxZW5vdVFUWTZtWUMzOVFrM2p2dUp4bFQydFdza0k2QnNGREdaVEpaa1YyUlhJWWhUNDAtOTlIUXBDdThvRXQzOXk1SkdfY21KSG9jOU
+<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPRF9KeTY0QlhkUFFfNTRoSkZoQTVzVVZ6dTdjX3pVaWd1aTBuMEwwRFVxQ20tMUd5ZUJaWWxxZ2xibkdfaHhJV1pvSjdHR1o3UkJudVdmTDVNa0EwVVdpN2x5M24wZmNtZkprUWtVck
 
 ---
 
-### Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027 - Not a Tesla App
+### Tesla spent 2026 quietly quitting the car business - The Verge
 
 **发布日期**: 2026-12-17
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2kwMUZxbmRER2F5aGs4V1JJaGFGcFdmYUdCeWpZZndEdlpOWmZNTktZMS14aVpWRlU5bi10V0ZubzJ5NXVnRVg5WkNDaTNIdWFyTy1aRGhFMjd5UmNiUUVIeWdjZUF3N1YxZHRtTm1Nc0lfbnJINWYwc3FISnNSb05jaXF1eDZxQWJ4VHdsVjNHTWJrbnJuS3VtZktpMzRmZ29KWWRzdzdlVG5GVFFKaQ?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUFuZXNaSng1VHAtQnNhNzZBa19DTHVpTnhucjNNQk1jU2t5OVBQYmFUYVBaMTJZZ25EbTR2VmVBWUo4UDF3NEtCX29BMnRobnpENkViTGRSSjlBVk1obVhTanpfZlQwWVltaXBiNHdxcUEzeW5WV3FMYW8zbFN1dGJnRzJ5dllCOG8xVEFyMEkyYlJ0cF9zRzhZRmdiT1J3aDNOQUlFMGdrdw?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2kwMUZxbmRER2F5aGs4V1JJaGFGcFdmYUdCeWpZZndEdlpOWmZNTktZMS14aVpWRlU5bi10V0ZubzJ5NXVnRVg5WkNDaTNIdWFyTy1aRGhFMjd5UmNiUUVIeWdjZUF3N1YxZHRtTm
-
----
-
-### HK Stock Concept Tracker | Tesla Optimus Unlocks New Scenarios! Commercial Boundaries of Humanoid Robots Continue to Expand (Related Concepts Included) - Moomoo
-
-**发布日期**: 2026-12-16
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2FWWGNuTGRlVlQ4YkxqbkkxSEltRmljejY4Vi1pX1UyYjFJM2theUszRXhLSnlsMGFRb2ttQ1pSb1laclhPSUl3ejVndkhZUnZicU1pNFdpRGVfdVBoUk5XZnV4QUt0Z2h6Wk8xQlk4ZHhFcXE0UlJmSlZmd3RZcC1jcGpvMkZTQTJoeTJYNkFyYTY3cmlmMGtsLVZJOTFzQXcxRlZVeGVsR29pUlk2T2lxd0s2QQ?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2FWWGNuTGRlVlQ4YkxqbkkxSEltRmljejY4Vi1pX1UyYjFJM2theUszRXhLSnlsMGFRb2ttQ1pSb1laclhPSUl3ejVndkhZUnZicU1pNFdpRGVfdVBoUk5XZnV4QUt0Z2h6Wk8xQl
+<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUFuZXNaSng1VHAtQnNhNzZBa19DTHVpTnhucjNNQk1jU2t5OVBQYmFUYVBaMTJZZ25EbTR2VmVBWUo4UDF3NEtCX29BMnRobnpENkViTGRSSjlBVk1obVhTanpfZlQwWVltaXBiNH
 
 ---
 
 ## Boston Dynamics
 
-### Boston Dynamics targets 2x speed improvement after Atlas pilot - The Robot Report
+### Introducing Sherpa - The Robot Report
 
-**发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXRJMm14V0xzckszUlJ3cjBnZmtFZUNMcjZzZVdrblcwaFp1VkN5TkFfS0l6TnhzR1VlMlRNelRRaGtIRUJYSHh4Z1ZPMWp6dUpiZHNqSXhxczVSajVXU1JFR2NVUDVoc19aUDM1c21iWUNnUkNpZ2hSSmVCRS1WYXN5cXVZeEM5b2ZEZWp5ZG1pZC1SSnhiRUhR?oc=5)
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fTjVYekI1NllNemtjelRWRnZpclpBUFdqYWszbUFfeEUxMkljSWNLdXdGX3VCNWhXMW9KaTRqWkhYSmNlbTlDS3JfV2tORUl5ODYwdVdhRGhnUlJRX19J?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXRJMm14V0xzckszUlJ3cjBnZmtFZUNMcjZzZVdrblcwaFp1VkN5TkFfS0l6TnhzR1VlMlRNelRRaGtIRUJYSHh4Z1ZPMWp6dUpiZHNqSXhxczVSajVXU1JFR2NVUDVoc19aUDM1c2
-
----
-
-### Boston Dynamics Aims to Double Atlas’ Factory Speed - The Defiant
-
-**发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUGV2ZFJtTmlyazlXTXExVEJhR0VaTDExS3B2YVUzaVhYRE5jN0VSZnU0UW04aXJpa3liMVRmQmNoUHpJenNTQ25kbDV2QzJvMGVpNlpmOGFJcF9yTm9PamZ3TnVVNUhickZTT2I5eFZsMTlUbEJ5WjlpMGR6dEJZLWRyb2libzdvOXF0RmRsMWY3WWswbDA0?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOUGV2ZFJtTmlyazlXTXExVEJhR0VaTDExS3B2YVUzaVhYRE5jN0VSZnU0UW04aXJpa3liMVRmQmNoUHpJenNTQ25kbDV2QzJvMGVpNlpmOGFJcF9yTm9PamZ3TnVVNUhickZTT2I5eF
+<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fTjVYekI1NllNemtjelRWRnZpclpBUFdqYWszbUFfeEUxMkljSWNLdXdGX3VCNWhXMW9KaTRqWkhYSmNlbTlDS3JfV2tORUl5ODYwdVdhRGhnUlJRX19J?oc=5" target="_blank"
 
 ---
 
-### Boston Dynamics CEO wants Atlas in factories 'before everyone else' - The Next Web
+### Boston Dynamics to demo new logistics robot at ProMat 2019 - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhjZXRVa2U2MDhtcjg5dzMyZzhTRnhDQUFhaHJwWGV2WnBvS0MyQ1BzODItUUpfb2dCWTB1cWp3YnJxcFdlMy14cGZPTGpVMllEczVjN3ZoUjZabVppbjg3dk1NUGZLRXJSZHhXZzlzU0pGLW9NN1Z1WFNIREVQOXZTX1JCRW9qSWozNjM5V25lYU40?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhjZXRVa2U2MDhtcjg5dzMyZzhTRnhDQUFhaHJwWGV2WnBvS0MyQ1BzODItUUpfb2dCWTB1cWp3YnJxcFdlMy14cGZPTGpVMllEczVjN3ZoUjZabVppbjg3dk1NUGZLRXJSZHhXZz
+
+---
+
+### How to Select a Mobile Robot - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TWV9LVm5uSnJoSG5xYzRNcm16X1dfbFZMZkJaSVRtSUE4OU91ak5tZFlUa2o0UVlmVzhxcVhqUGZOZkxaR3l3aTV5Z1hsWFdnN2VjXzY4MkcxSS1PbkJqaUZIaFJJZGEySUN6OQ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5TWV9LVm5uSnJoSG5xYzRNcm16X1dfbFZMZkJaSVRtSUE4OU91ak5tZFlUa2o0UVlmVzhxcVhqUGZOZkxaR3l3aTV5Z1hsWFdnN2VjXzY4MkcxSS1PbkJqaUZIaFJJZGEySUN6OQ?oc=
+
+---
+
+### Boston Dynamics’ Stretch ready to automate trailer unloading - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZG5VanJCcHN2bUtnUmNub1NCMG1ZZU1TVEdDVGRfREtDODhkVzd4dF9UUDk0dmNsRjd1dElnS1BNVzJiSDlDb3lpeG5RYnowaUg5dGlzNzM4bFJxY0FRbWxHUWFFTWZGbW12bURIekJwWjAtYzFEN3FfalJybzFCUmNmRHFkQ0FjTzgyZm9qajRtLVZlZ2c?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNZG5VanJCcHN2bUtnUmNub1NCMG1ZZU1TVEdDVGRfREtDODhkVzd4dF9UUDk0dmNsRjd1dElnS1BNVzJiSDlDb3lpeG5RYnowaUg5dGlzNzM4bFJxY0FRbWxHUWFFTWZGbW12bURIek
+
+---
+
+### OMRON LD250 Autonomous Mobile Robot - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UbFF6Zi1iZVVDbGlieGNXRHVaWGZRX1E3YVl3X2xpOWNmNmE4OVR0Q1hJR3dncGhlQlp1ekEtLWF2SHJWZG9rRTlOQlJ1d0ZhNUprc2syOVhBUFlOZ1RWZmNSQjFNcF9TWF8xUmMyeU9NS1F1Umc?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5UbFF6Zi1iZVVDbGlieGNXRHVaWGZRX1E3YVl3X2xpOWNmNmE4OVR0Q1hJR3dncGhlQlp1ekEtLWF2SHJWZG9rRTlOQlJ1d0ZhNUprc2syOVhBUFlOZ1RWZmNSQjFNcF9TWF8xUmMyeU
+
+---
+
+### 2019 Year in Review: Waypoint Robotics - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMieEFVX3lxTFBDUmVlZ1p4a2xVcldELUo3Uk9EV3lBSVNrcVNIZzZPQWJfVEpFazVUXzVJcDQzU0dJT0gtQjd5NUhfV19HenhUWm1qT3l3RDNwVVBHZU9tTEh0SHdESkxueTlVbFVVdlVjZWtWV3JHcElFQVFza2JHWQ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFBDUmVlZ1p4a2xVcldELUo3Uk9EV3lBSVNrcVNIZzZPQWJfVEpFazVUXzVJcDQzU0dJT0gtQjd5NUhfV19HenhUWm1qT3l3RDNwVVBHZU9tTEh0SHdESkxueTlVbFVVdlVjZWtWV3JHcE
+
+---
+
+### Built Robotics - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVlNsNzF0UWhtZTJjVWJkTXRjbmRTb1h4czdNaXZGLXM5VzJUNTREdEFwTjhUdVdFMmg2dDZvc1J0MTV0RHAwd0hPUGVJUnhlWVRqT2MwTWpWdw?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVlNsNzF0UWhtZTJjVWJkTXRjbmRTb1h4czdNaXZGLXM5VzJUNTREdEFwTjhUdVdFMmg2dDZvc1J0MTV0RHAwd0hPUGVJUnhlWVRqT2MwTWpWdw?oc=5" target="_blank">Built
+
+---
+
+### Open Robotics focusing on interoperability at Robotics Summit - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONmxQc1FlQnU1MWpjWGRxWHdCTlBoT3JWRk9QRFgwaE0xWG1xaVotTEpVOFhJOFh0UzFBMFJOVDlueUtNSWdNZTI1Unh2clYxaEVxQW1fMG81N0JIbUVJSlhaNWlIX1RpSk10VGIwZFV4SU0yZDA3VDZMRjJIaFgxdVR5cE9OM2NUOGJF?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxONmxQc1FlQnU1MWpjWGRxWHdCTlBoT3JWRk9QRFgwaE0xWG1xaVotTEpVOFhJOFh0UzFBMFJOVDlueUtNSWdNZTI1Unh2clYxaEVxQW1fMG81N0JIbUVJSlhaNWlIX1RpSk10VGIwZF
+
+---
+
+### Blue Ocean Robotics Acquires Telepresence Robot Beam - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1JaS09VQ05za1hXaGdpend4ZFNXaTFSSkNBaktVN3FuMGZ0RTUyRUZFR0R4aHBDTm1vdjhjcnQwUE1lbVZMRGxhTW5aTzZtRmVEWkplOWtrbnRQSHU1bmFZWk5FWnUzMWV4VU9tVlNTQzc1RnV5WHRybGZKelJLOTNlY3d3bzZqZlo3Ng?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1JaS09VQ05za1hXaGdpend4ZFNXaTFSSkNBaktVN3FuMGZ0RTUyRUZFR0R4aHBDTm1vdjhjcnQwUE1lbVZMRGxhTW5aTzZtRmVEWkplOWtrbnRQSHU1bmFZWk5FWnUzMWV4VU9tVl
+
+---
+
+### Vecna Robotics Unveils New Website - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DdVQtV2VDMFlsdnRYdHV4TzF4bldwa0NodzgydUQ2aFg0WXNqTEpBeEk5emQwQ2Y3WGZ2RnR6WmdYNEU0V3pCVnhuZFp3d2ZVZjNsckxqLURfVHI0WG9xQ2NHZFlzT3MzOVliMm1ucGtqdDNB?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5DdVQtV2VDMFlsdnRYdHV4TzF4bldwa0NodzgydUQ2aFg0WXNqTEpBeEk5emQwQ2Y3WGZ2RnR6WmdYNEU0V3pCVnhuZFp3d2ZVZjNsckxqLURfVHI0WG9xQ2NHZFlzT3MzOVliMm1ucG
+
+---
+
+### 2019 GroceryShop Robotics Show Guide - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RWWQ0ems4M2hmRzlCTXR4NXRXcjZFSFh0clY0YkYwVHBZclBtQThHMTY3TWJoZU5GdnRVeU0wOXVzUk9WSmloZjZzODZueTdoUFRLMm44NXA5VW9SSUdPQWpLT21Ndm5BMXA0YUI3VG8tVWVjVmln?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE9RWWQ0ems4M2hmRzlCTXR4NXRXcjZFSFh0clY0YkYwVHBZclBtQThHMTY3TWJoZU5GdnRVeU0wOXVzUk9WSmloZjZzODZueTdoUFRLMm44NXA5VW9SSUdPQWpLT21Ndm5BMXA0YUI3VG
+
+---
+
+### Locus Robotics partners with Manhattan Associates - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONmEyNVNmdUt5d0lzcHBJSjVxMzhXRFlfTklyREMxOWJGeG9TaDhjOFJ5czFDWmNoR29hUUVYeUxrbFBaYW9rT1V3S0pZWVRnY0pzOXhyczBJaGhoejZINVBSdDV3VWU4Ui0zRDQwYjFSX1pSaWdTb3ZkbW9CMUYwNks2SFNRajB3?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxONmEyNVNmdUt5d0lzcHBJSjVxMzhXRFlfTklyREMxOWJGeG9TaDhjOFJ5czFDWmNoR29hUUVYeUxrbFBaYW9rT1V3S0pZWVRnY0pzOXhyczBJaGhoejZINVBSdDV3VWU4Ui0zRDQwYj
+
+---
+
+### Keenon Robotics opens US office in Irvine CA - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVllhYkJWOG5WMmVrc0w2ajVwTmg5RGNZdlZrOUM1SGllekllNHRWSjZIVWRWcUx3dlZFQkVjRXFpR2ZCMWRBemk4Mzc1YTc2S2dwbkJUdFFQRVhIVkJGOUtJSG4xUzZvRjVZbk1RLVRmZFpPMGQ0cVo3Z090UXZmR1hB?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOVllhYkJWOG5WMmVrc0w2ajVwTmg5RGNZdlZrOUM1SGllekllNHRWSjZIVWRWcUx3dlZFQkVjRXFpR2ZCMWRBemk4Mzc1YTc2S2dwbkJUdFFQRVhIVkJGOUtJSG4xUzZvRjVZbk1RLV
+
+---
+
+### MiR Robotics and Universal Robotics Team Up to Open New Collaborative Automation Center - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnRzZVA0UFVLZjJ1UU5rN0pwNGFaSVlCZW51Q19Bc2Jyd2d5TGF3SGRoQXRWOGdzVmdOd3c1RzBxWGM4VDBjclk3TnRBYlFBdFNydkQ1Wm5rbmxTQjZ3Yk9ZY0lQZVh6UXZvYldSdnhpMU0ydlpIOGtLMTNjd3M2TDdWRDdjVUE3ekE5dnZ1dUkydjRRQ1VvbmlkWk5ncTJra0U5MW1JdVNxVTc2VHJIc2o0OS1FQ1pCSWxJ?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnRzZVA0UFVLZjJ1UU5rN0pwNGFaSVlCZW51Q19Bc2Jyd2d5TGF3SGRoQXRWOGdzVmdOd3c1RzBxWGM4VDBjclk3TnRBYlFBdFNydkQ1Wm5rbmxTQjZ3Yk9ZY0lQZVh6UXZvYldSdn
+
+---
+
+### Burro agricultural robots are easy to use - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DWHdKdWFxZVBsUEpReXJTa00wNUhtOERFNmY3bk1wTEx5QXN0bFFWNTdINU9XRFhOZHVUeDlFSDhaQXdnZVozTko3OVZwWUZnN18za19wWlhnNFFvWlU1a19ueEZDcnFiSFZ0WWFxaWVLdnFVQ05SQ2JpOVNhZw?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9DWHdKdWFxZVBsUEpReXJTa00wNUhtOERFNmY3bk1wTEx5QXN0bFFWNTdINU9XRFhOZHVUeDlFSDhaQXdnZVozTko3OVZwWUZnN18za19wWlhnNFFvWlU1a19ueEZDcnFiSFZ0WWFxaW
+
+---
+
+### Reliable Robotics achieves major FAA milestone - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BRldoMG1qUFFmMlo0ckJQbi1aZEpsd1l0R2E3anFBSEQ3ZWh0dTZ5MVdMMUR4YllsZ1l5ZE5TOWMydzZ6djFENWZLTXJYZGptSkN5dHVfOVF4Ml85eHc?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BRldoMG1qUFFmMlo0ckJQbi1aZEpsd1l0R2E3anFBSEQ3ZWh0dTZ5MVdMMUR4YllsZ1l5ZE5TOWMydzZ6djFENWZLTXJYZGptSkN5dHVfOVF4Ml85eHc?oc=5" target="_blank">
+
+---
+
+### Pudu Robotics mobile robots help quarantined Hong Kong residents - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnV6VU5lQTNHUS00Yk1lQ3FlbHNsd1p2SUppM2V3Z2UyXzc1Qk1XUUNBdmRIdG00c0xyRkxRZDBmdnZVTWVDOUlfOGRITzMtSW04N2NOYTdHT0JZX0J1NnI3M3pCSzFNUWtzTkd3LTBKYmtNbEplUW02N0d5R0ozVDhGM2xIMDVQM1FRM2FuWmwwVzRmVnYxUTFmZms?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnV6VU5lQTNHUS00Yk1lQ3FlbHNsd1p2SUppM2V3Z2UyXzc1Qk1XUUNBdmRIdG00c0xyRkxRZDBmdnZVTWVDOUlfOGRITzMtSW04N2NOYTdHT0JZX0J1NnI3M3pCSzFNUWtzTkd3LT
+
+---
+
+### Field Robotics Engineering Forum call for speakers open - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDF6Uk1uNXNpVnJBOXQ1Rk9EUnVUaUxRZDZidWVOYk1Zdkp5NUNnbUpLX1FlUWNucjhfcXpXVS0tN2I1YktYUkZ2OE5HMVhXUTNVZjg3RmxtN0E5SXJ3MWVHZ2tvc3NXX015ZVdlWnVCRGQ1Zkg0b0puSkFaVnVjbzhB?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDF6Uk1uNXNpVnJBOXQ1Rk9EUnVUaUxRZDZidWVOYk1Zdkp5NUNnbUpLX1FlUWNucjhfcXpXVS0tN2I1YktYUkZ2OE5HMVhXUTNVZjg3RmxtN0E5SXJ3MWVHZ2tvc3NXX015ZVdlWn
+
+---
+
+### Lidl to unload containers with Stretch robots from Boston Dynamics in 2026 - The Robot Report
 
 **发布日期**: 2026-12-17
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVXB1Znh3elc3WkVCSW4tY0xjTFJSRXVUb2hvbjFmUXpfcXpEU19UYWZ5d3c4TFp4S1lycWtvdFZYU3B1VDFEdzFZU0J6RnRMejVzMjJZRTQ3d1c5cGZHVGEzWm5nWjRDU3Vjd0NLY1Vlbk5zYk1PdUFBcjFKZWU1czhOaDhhdXRudExBRUx4d0Y?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxORzlsNENDVUVuUTFHMFFjYUFTNERHdFhFR05Ma3hfU3MyM1hSRVc1ZjlPVGRnSWZRelRSWE1LbHA0ZzlxaDl3YVFGSEFadDFjQTVncENnLU5wU0xEejZnSWtUbjdVSnNDRnpUMURmS2pLSzR6Q3ZLYWxMZEptcDlkb0Vnc2tjYUdOZS1SejdxOWxKQjlw?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxOVXB1Znh3elc3WkVCSW4tY0xjTFJSRXVUb2hvbjFmUXpfcXpEU19UYWZ5d3c4TFp4S1lycWtvdFZYU3B1VDFEdzFZU0J6RnRMejVzMjJZRTQ3d1c5cGZHVGEzWm5nWjRDU3Vjd0NLY1
+<a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxORzlsNENDVUVuUTFHMFFjYUFTNERHdFhFR05Ma3hfU3MyM1hSRVc1ZjlPVGRnSWZRelRSWE1LbHA0ZzlxaDl3YVFGSEFadDFjQTVncENnLU5wU0xEejZnSWtUbjdVSnNDRnpUMURmS2
 
 ---
 
-### Boston Dynamics Atlas Needed Human Help Every 20 Minutes in Hyundai Test - International Business Times
+### Keenon launches new T8 delivery robot at IREX2022 - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEpocGd6U3BuengxTmxrcUVRcWhGZXo2ZEVTeW84akFnc0g4UGM2SE0zclZVVGJjUzB0QlpoLVdnM1hMMEdYQ3dFOExvX243M2E1Q2kxcE1fdFZaUlJjX2dtMlZLR21YdWNRZTgySXJaeFJYVVFMZDhYYktUb2RzWWVtaFlRZERV?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEpocGd6U3BuengxTmxrcUVRcWhGZXo2ZEVTeW84akFnc0g4UGM2SE0zclZVVGJjUzB0QlpoLVdnM1hMMEdYQ3dFOExvX243M2E1Q2kxcE1fdFZaUlJjX2dtMlZLR21YdWNRZTgySX
+
+---
+
+### Magazino is ready to deliver largest robot order to Zalando logistics centers - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0VWWVFGZTNWalBpWTdLTXZaTGN1bHA1M2pzbnFNVEo4endyOFFsaTBLVGI2T0xuWjE3U2psZEdjT1RjNk9hQTM2Tjc1Wnd6OE11WnlnUy00blRnZUhkQXBabm1ZSWNYc2VwR25UcENGbzBOTEhPVXRXeF93LTE3eFptdUFsMXZiOXdsUVJtekpYbUh6Q0lNaVJ0UTdjb09Id0UyY1E4bURhdGkyYmc?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0VWWVFGZTNWalBpWTdLTXZaTGN1bHA1M2pzbnFNVEo4endyOFFsaTBLVGI2T0xuWjE3U2psZEdjT1RjNk9hQTM2Tjc1Wnd6OE11WnlnUy00blRnZUhkQXBabm1ZSWNYc2VwR25UcE
+
+---
+
+### The Research Robotics Market Heats up with new Dingo Robot by Clearpath Robotics - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbG1VNmd4d1d4dHpFRk80bUotUHNfMlp5cDU5MkxDbWIzMHlJLTlIREpwZFJncUh0Q0V1VTUtV19XRzE4dFhDcGVSYmtsSm80bTBWM2VzRGJhTEp5cVNDYzBsdFdFS0l3ZVA0WjlIYzNDbVFlLXlaUm9DQnJUQmE4clNRNnVvckJ6cDZpNFVjY09IWWxveWRqV2gtWUhmaERHZF93SlhMWWhQekk5QTM2T3dB?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPbG1VNmd4d1d4dHpFRk80bUotUHNfMlp5cDU5MkxDbWIzMHlJLTlIREpwZFJncUh0Q0V1VTUtV19XRzE4dFhDcGVSYmtsSm80bTBWM2VzRGJhTEp5cVNDYzBsdFdFS0l3ZVA0WjlIYz
+
+---
+
+### Carbon Robotics unveils new robotic LaserWeeder implement at World Ag Expo 2022 - The Robot Report
+
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2NDSTRiWVVueWtEUnd6WEtLZ0ZfVVUtTDJkY2JUUGk5UUI5Z29lU0txUU9GcjhyRlgyRXJlcFBhanoxVU8yVWpFMFNGR2JYaHhtcDZUNEtRR2ljbG5aRlJOOGN2Yll4Y1hFYjctbkVhOUtMN1IzRGk1WlN4UDJOT3I1U0hNU2M5VGZpd1FIclYwRnNsNUw3b1daQTlIWG4xNnRKay1GS0ZMRUFYTTlBUg?oc=5)
+
+<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2NDSTRiWVVueWtEUnd6WEtLZ0ZfVVUtTDJkY2JUUGk5UUI5Z29lU0txUU9GcjhyRlgyRXJlcFBhanoxVU8yVWpFMFNGR2JYaHhtcDZUNEtRR2ljbG5aRlJOOGN2Yll4Y1hFYjctbk
+
+---
+
+### Boston Dynamics' Atlas Robot Successfully Completes Automotive Parts Sorting Task at Hyundai Factory - TechRitual
 
 **发布日期**: 2026-12-17
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMidEFVX3lxTE02aGdkVkowMkVISWJqdzNBcFdtamJyZjB3Tk1wOUVhVnQ1SG1uVndyZmo4eENjd1BRcWlUNXdvWVlxbEhQSFFSUm14QS02YTlUeDMwS1hWc3BpLVN3QVh6OGFKdGlwQjVqa3BKSXBNd1l6WlRx?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMieEFVX3lxTFA0SjBkMGVWM1FtRF9xT3FjOUg4QkdDOWVfYVNHa3RXRG0xNkppV1NBQmEycHUwZ2ZMSnUxWVgtLVBrdk1JTFNnZG5UdU9XTmNENXdGaXdrSDFLTkFfbmg3ZGE1Z0p1RVlTd19CRGZzb3M4d0NDR1VVUA?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE02aGdkVkowMkVISWJqdzNBcFdtamJyZjB3Tk1wOUVhVnQ1SG1uVndyZmo4eENjd1BRcWlUNXdvWVlxbEhQSFFSUm14QS02YTlUeDMwS1hWc3BpLVN3QVh6OGFKdGlwQjVqa3BKSXBNd1
+<a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFA0SjBkMGVWM1FtRF9xT3FjOUg4QkdDOWVfYVNHa3RXRG0xNkppV1NBQmEycHUwZ2ZMSnUxWVgtLVBrdk1JTFNnZG5UdU9XTmNENXdGaXdrSDFLTkFfbmg3ZGE1Z0p1RVlTd19CRGZzb3
 
 ---
 
-### Hyundai's Atlas robot completes 98% of parts-handling tasks - 동아일보
+### WINIT partners with HAI Robotics to modernize UK e-commerce warehouses - The Robot Report
 
 **发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LZ3E1NkVUMmJOUGU5ejc5WnJuS2wxeS13ZG0yVEFSdW5UVXd5Q3dGOWg4Y2JKSEVwQU03RGxSckt5OTFGZkE1TWxzX3lxUkNUMnhzVFJaQ09KRi1KWGFwV19RSjFfZw?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2V3MlRtOU5RRTRCTzNBenN1SS11bDNaS05vM0E4M19Gc3FjbjJONXM4djYzN292RGZRYWJWVWFTTnFOYU85RkxrdGVkX21FbXNucUllTVpyeDZKNHNLMVZGdG05X2tzZ2dIVUpvOTlEck1qakctNDZranFqOWpmekdhRXFJUHctTklzWkVobFYzbGNSZUE5QjRFODB6RTBseXJWLQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LZ3E1NkVUMmJOUGU5ejc5WnJuS2wxeS13ZG0yVEFSdW5UVXd5Q3dGOWg4Y2JKSEVwQU03RGxSckt5OTFGZkE1TWxzX3lxUkNUMnhzVFJaQ09KRi1KWGFwV19RSjFfZw?oc=5" targe
-
----
-
-### Boston Dynamics’ Atlas advances autonomous task execution in manufacturing - 아시아투데이
-
-**发布日期**: 2026-12-17
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE1GNGxUbmllODdZbkFES1pVRWl2SHVETHZyNmt6bkgyRmhzTU9rZUFhbExpSk9wV1pmME1maGVNOTVjLWhhQ090UmY4TWt2SXljSURKRU5WT0hfcGMyV2ZwWmt0X3pWb1lVYmhB?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1GNGxUbmllODdZbkFES1pVRWl2SHVETHZyNmt6bkgyRmhzTU9rZUFhbExpSk9wV1pmME1maGVNOTVjLWhhQ090UmY4TWt2SXljSURKRU5WT0hfcGMyV2ZwWmt0X3pWb1lVYmhB?oc=5"
+<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2V3MlRtOU5RRTRCTzNBenN1SS11bDNaS05vM0E4M19Gc3FjbjJONXM4djYzN292RGZRYWJWVWFTTnFOYU85RkxrdGVkX21FbXNucUllTVpyeDZKNHNLMVZGdG05X2tzZ2dIVUpvOT
 
 ---
 
-## Figure AI
-
-### Improved standards eyed for humanoid robots - China Daily
+### Savoye shows first HAI ROBOTICS AMR in Europe - The Robot Report
 
 **发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jOGM3TEZvSWY2VG55X2phc05kSXJKZVU0aGxvdXpQWGZGSGdvelNjYkZYb0dIUktpMkhTU2ZUNmgzaThDcG5JdWZMRHptZDRIM012TUtRVE1pSzFWNThlWkdzbFlSaFRWWE94QVpYN3FRVWJCcXhhQkU2MHdOQQ?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMigwFBVV95cUxQakNGWVB3ZmEwQjFfTUk3S2huMlE4ejdBM25oV2ZEZU5PWUhVN01LMFRzZ0czNTFFZk42VXdRMEgyR2ZBeHJpUklGTnM1RFU1OEFNQVl4Mi1rSlRSZnM3d0lKbnoya0JNSWxiNTBRSUMxZWxaSVpaak9FQTJfRUQ1TUpUQQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9jOGM3TEZvSWY2VG55X2phc05kSXJKZVU0aGxvdXpQWGZGSGdvelNjYkZYb0dIUktpMkhTU2ZUNmgzaThDcG5JdWZMRHptZDRIM012TUtRVE1pSzFWNThlWkdzbFlSaFRWWE94QVpYN3
+<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQakNGWVB3ZmEwQjFfTUk3S2huMlE4ejdBM25oV2ZEZU5PWUhVN01LMFRzZ0czNTFFZk42VXdRMEgyR2ZBeHJpUklGTnM1RFU1OEFNQVl4Mi1rSlRSZnM3d0lKbnoya0JNSWxiNTBRSU
 
 ---
 
-### Amazon's Home Humanoid Robot Sprout Stumbles Repeatedly in Demo, Priced at $50,000; Developer Says Home Entry Still Years Away - BigGo Finance
+### Robotnik launches new RB-ROBOUT mobile robot - The Robot Report
 
 **发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMidkFVX3lxTFBNczlDMWFwemxqeWRydXoxeEVzNVREV3dRWUNNakNYTmhHRlFBdWlOSTFTeDVGRXJRZHZJWTZRMUExaWVoSVlONEFJT0Vyd3RTRlFyZjRKZjNHU1otRjNndzVtM2hUclBXQlJYVWRMcVVQVGNwV0E?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdVJaMHFlckM1MUlqU1JGeWpLTGtQZEtTdU5qbmVIczJlQ0FMbGhkV1VhT08zME9Ha2o2WmY4SzZWMmpZMmhvMnpVQUhLY21aX2ZEWGFKLTVVWW9TTlo3RDFNN2loT0lNSjFOZ09jSmRFTHozOEZ1eUFtSUFjMUpEWFdn?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBNczlDMWFwemxqeWRydXoxeEVzNVREV3dRWUNNakNYTmhHRlFBdWlOSTFTeDVGRXJRZHZJWTZRMUExaWVoSVlONEFJT0Vyd3RTRlFyZjRKZjNHU1otRjNndzVtM2hUclBXQlJYVWRMcV
+<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPdVJaMHFlckM1MUlqU1JGeWpLTGtQZEtTdU5qbmVIczJlQ0FMbGhkV1VhT08zME9Ha2o2WmY4SzZWMmpZMmhvMnpVQUhLY21aX2ZEWGFKLTVVWW9TTlo3RDFNN2loT0lNSjFOZ09jSm
 
 ---
 
-## Agility Robotics
-
-### Agility Robotics Soars 24% on Upbeat Update Touting $9 Billion Humanoid Robot Opportunity - TIKR.com
+### Future Robotics Debuts at the 2019 China International Hi-Tech Fair - The Robot Report
 
 **发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmhkQnlmQXRTaU8wM0o2eWdJYXZ6NElMRGE0eW9vOFQ5cDhXTlRXTU5KamJ4RmU0bkpCMlpON1RPU0E1M2tPTzBvVlVZQzNUbk13a2VtMFBDeTMwQlpBTnJDcUk3T2FTd2R2bWJnY2ZzS2l0R0swNzU3M0E5dkNWSkNyS0FFa2NXVEZGQTZ3MXJOZGtDUW9XWTBMU3RzOEVITzdNZzM3ZFgwdF9DbnZfVzFkeWZJOEU?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxOODFCanhNVk9SWnY5cHJQQWtIUXJCd09ManhuSC0wMEVTNldKNm02NzlsejJ4U204QTFZRVM2b29fbV9VOG0tODBMdWJYOWtPLWwwLUp6QWZHNEp2M0ZiTnA5QnJLbkYxSVVJUDdoRy0zRDgtRWZpYkV6MHJIWXdVbmY2cV9PUnpCUUpoNTZHNnVVUDlQQTF2R3VKUXFpTEYwWHZTUQ?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmhkQnlmQXRTaU8wM0o2eWdJYXZ6NElMRGE0eW9vOFQ5cDhXTlRXTU5KamJ4RmU0bkpCMlpON1RPU0E1M2tPTzBvVlVZQzNUbk13a2VtMFBDeTMwQlpBTnJDcUk3T2FTd2R2bWJnY2
+<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOODFCanhNVk9SWnY5cHJQQWtIUXJCd09ManhuSC0wMEVTNldKNm02NzlsejJ4U204QTFZRVM2b29fbV9VOG0tODBMdWJYOWtPLWwwLUp6QWZHNEp2M0ZiTnA5QnJLbkYxSVVJUDdoRy
 
 ---
 
-### Agility’s Digit 5 humanoid has new legs, batteries, and safety upgrades - The Robot Report
+### Locus Robotics records more than 230 million picks during holiday rush - The Robot Report
 
 **发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxOem1pZ09kZmRGU1VoZlU3eUZBMlFPWkpoVnh6TWJoQUpvcFdSYUhUblM3cDlpeXNENkREOU9OZmJHeXFoeFl2U1dzX1JTSXBHRXdXV1cyZGZLcVc1WDBZWWxxVWp2Z0VjUXVnOFJpTlVKb2xOYnEwa1FGQ1d5WGJxNUtIdWdsRU9rUU5rNWcxV0U4MzNESEtoaGs3T2ttXzkxVGc?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkN4cXhCTTY5RmxlRmVwZ3BKMDlQbzFxdldtNkR1UEJ4WFNqblFTUW9wNzVrUkRoZHJFd2JDNTRMLVhSX24xU1FuUktBLVVHUWgxTkJXTmtkQkRiU205dnpyajBmb1JnOWVJT2pxal9MWW5iVGJQcFRITi1sa1c3STdXZ1llcGloeW9aVEZSYk1oX0s0T000NnFxb3JZUUoxZ0o3Rw?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOem1pZ09kZmRGU1VoZlU3eUZBMlFPWkpoVnh6TWJoQUpvcFdSYUhUblM3cDlpeXNENkREOU9OZmJHeXFoeFl2U1dzX1JTSXBHRXdXV1cyZGZLcVc1WDBZWWxxVWp2Z0VjUXVnOFJpTl
-
----
-
-### Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI - Yahoo Finance
-
-**发布日期**: 2026-12-16
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVlHeHhFYnVQN0ZVRl96ZXREMlVZaVN1alk1eUU1bm5jOUhEb3N0LW1hT2cwTlZLYThBTVpZWE5LdzBUREpGbllMM3RkNW1rUUdOc25QSkllQWtQQjZEZV9ESzExYW5qVDhteW1FNUZFaFhNT1VVYmdWeW8tUzNKZ3B3WUM1M0FEOTZtekkyTU5iX1c3dC1YR1VjN2JHR1liaDFYVTRIa3VrU0h0a01J?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVlHeHhFYnVQN0ZVRl96ZXREMlVZaVN1alk1eUU1bm5jOUhEb3N0LW1hT2cwTlZLYThBTVpZWE5LdzBUREpGbllMM3RkNW1rUUdOc25QSkllQWtQQjZEZV9ESzExYW5qVDhteW1FNU
-
----
-
-### Agility Robotics Shares Hit Record High as Humanoid Robot Orders Top $300 Million - BigGo Finance
-
-**发布日期**: 2026-12-17
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdS14N01wU0E2MGJZbkhEX2dHdk1KTnpvOWJhNnJBRVhYZENLVTFSaVZaQmczUjNZTG4wcG5kMU1FSVB2MHRkSDdPSU1MTFVnNmhWaC1GRHpDc0xUdlFyN2c1TVVuaVJ4bFAwUnQzbWtDelJBQnc?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdS14N01wU0E2MGJZbkhEX2dHdk1KTnpvOWJhNnJBRVhYZENLVTFSaVZaQmczUjNZTG4wcG5kMU1FSVB2MHRkSDdPSU1MTFVnNmhWaC1GRHpDc0xUdlFyN2c1TVVuaVJ4bFAwUnQzbW
-
----
-
-### Agility Robotics (AGLT) Stock Jumps 15% on Digit 5 Progress and Battery Work - GuruFocus
-
-**发布日期**: 2026-12-17
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxQLXNjdjJpaVpBeGwwbVBqZm5zVkl3U1luTWVCS3R5QU10TDdtcUxZWGV3Z2NwUkphRVZnOUZnVl8yTGthSWQ5OGdUVjhxYXBSbG4yM2pQUVVKTWNFYnhZaExkbE9jbWswdFg1WWJFV2hqWEFIZ091cG1vUW1MWDNfcTdtOWFvVXFXSXdMZy1XR2VlUzNUclpvYzZtdTdXcl91ZUdONXdSLURldklNT3A1Wll3?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQLXNjdjJpaVpBeGwwbVBqZm5zVkl3U1luTWVCS3R5QU10TDdtcUxZWGV3Z2NwUkphRVZnOUZnVl8yTGthSWQ5OGdUVjhxYXBSbG4yM2pQUVVKTWNFYnhZaExkbE9jbWswdFg1WWJFV2
-
----
-
-### Agility Robotics Signs 8 Facility Deployment Deals in 2026 - StockTitan
-
-**发布日期**: 2026-12-16
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2p3WWtsVGx3TkJBckZkVzM3RkNFNFgxN243TXM4b1JmNXF4MktJZkVXdExtaFRQNUNuMThfVU9MZDNmVHZMMjJ0WHo2bGVpbUVVeE82dEtNa2hWMS1pZ3lndHpZeHdYSzd6NEJqWHBwU0pRNE9nUEhaM3pBOVpZVkkwUzM2U1FUcFBOTlF5TnFmUmpSdl9uY2dnV3BzdFQ4S2F1UEZCYUc0UjZldVh2UDNmMjJsWTdGQzAxOUVxcE8?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2p3WWtsVGx3TkJBckZkVzM3RkNFNFgxN243TXM4b1JmNXF4MktJZkVXdExtaFRQNUNuMThfVU9MZDNmVHZMMjJ0WHo2bGVpbUVVeE82dEtNa2hWMS1pZ3lndHpZeHdYSzd6NEJqWH
+<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkN4cXhCTTY5RmxlRmVwZ3BKMDlQbzFxdldtNkR1UEJ4WFNqblFTUW9wNzVrUkRoZHJFd2JDNTRMLVhSX24xU1FuUktBLVVHUWgxTkJXTmtkQkRiU205dnpyajBmb1JnOWVJT2pxal
 
 ---
 
 ## Unitree Robotics
 
-### Toborlife AI Returns to CES 2027 with Unitree to Demo Humanoid Teleoperation and the Toborverse Data Platform - Detroit Free Press
+### Toborlife AI Returns to CES 2027 with Unitree to Demo Humanoid Teleoperation and the Toborverse Data Platform - Milwaukee Journal Sentinel
 
 **发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN2RURzRReF84TGlOTVNrd2owTjgzdTk4UkplTGtGUFM1X3MyVTVMcDRWRXI4SUx4d1lJbFltd2xiUGhzWG93bm1faG5GNThROWdPQXpFdDVKOHNQTWRJeE9BVmxtVmFibmpvQmhZX1VxUlNyYmMzeTZ6LTlRMUdMZEhXelgxcGQwcHloU0M0bE1oNEpHOE5adkR6cERvRzNCNjM2R0F6Yll4c0QwQ1lWTWlXZ0FBc193WHVfSlU2bTRCUnZtMWswM3ZzaEJKWnVRemVHMU5TYmVYT3lCY2ZHenpPS0Q4RGgxSFd3VVo3ZUQ?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWk5SZHpLOHRGMWRsYTZTRFYtMEI5QUV4VUJReTVBSjFBZTV6TC1DejJYNU91N0I0eTZsRUNPci1EbEgxbkF5Z1RkX0hwZ2FESGtLbVkyb2RzUUkzUFR5dllDazlmWTNLQVUwMFJINWsyaTMtT3pzRVJGR3hkZTdpZWVNOThkZkpiTDJ6MXlza3drVFJQWmNqdkkwRGZmSlliLW1fY1kyUXNIdVdJcHNKNlE4VW9OamhBVV9Wb1dxWlQxUXp6XzhmcG9zOUVWWlRLRWpZY3VVcnduYzdobmhNTVdkc3djNGlrSGg4dHloUlVrcGFL?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN2RURzRReF84TGlOTVNrd2owTjgzdTk4UkplTGtGUFM1X3MyVTVMcDRWRXI4SUx4d1lJbFltd2xiUGhzWG93bm1faG5GNThROWdPQXpFdDVKOHNQTWRJeE9BVmxtVmFibmpvQmhZX1
+<a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWk5SZHpLOHRGMWRsYTZTRFYtMEI5QUV4VUJReTVBSjFBZTV6TC1DejJYNU91N0I0eTZsRUNPci1EbEgxbkF5Z1RkX0hwZ2FESGtLbVkyb2RzUUkzUFR5dllDazlmWTNLQVUwMFJINW
 
 ---
 
-### Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation - Pandaily
+## 小米机器人
+
+### 扫地机器人图片怎么选不踩坑？3个维度看懂2026旗舰真面目+FAQ - 新浪网
 
 **发布日期**: 2026-12-19
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjFmV3F2U3dfU21VUHpYZS15TWVMZWdMTV9qXzJVSnRhcGRiWXdYOHZjaWoyemZQck1Gd1JEcTFKVWV4U21LalBjYmw1TkNHbE0xRXJjbkVCUU5EV2Y0NEF3YlcyekVscmFNOGxhWHlXSnYtamxyRUhBSHd1eFA0Nk5rT3dlZmc0aVpqSGJXOA?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxNa2VDb3cxOXVTWGlDUkFVOTlEVVhTMFJzUDNLSnpaM2hpV21pQUxIOEk0YmRTSFZXZXZZcWNZemxQLVRyRnZkRF81RTc1dTdNZFotdFFoYUJCcGVZZFNoWWVxNF8tWklVYWVOX0ZJZHViVzZ2WmJQQnZ2akdydEFaZA?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjFmV3F2U3dfU21VUHpYZS15TWVMZWdMTV9qXzJVSnRhcGRiWXdYOHZjaWoyemZQck1Gd1JEcTFKVWV4U21LalBjYmw1TkNHbE0xRXJjbkVCUU5EV2Y0NEF3YlcyekVscmFNOGxhWH
+<a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNa2VDb3cxOXVTWGlDUkFVOTlEVVhTMFJzUDNLSnpaM2hpV21pQUxIOEk0YmRTSFZXZXZZcWNZemxQLVRyRnZkRF81RTc1dTdNZFotdFFoYUJCcGVZZFNoWWVxNF8tWklVYWVOX0ZJZH
 
 ---
 
-### Improved standards eyed for humanoid robots - China Daily
+### 原字节跳动高管孔涛携团队加盟小米，执掌机器人基座模型研发 - 新浪财经
 
 **发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jOGM3TEZvSWY2VG55X2phc05kSXJKZVU0aGxvdXpQWGZGSGdvelNjYkZYb0dIUktpMkhTU2ZUNmgzaThDcG5JdWZMRHptZDRIM012TUtRVE1pSzFWNThlWkdzbFlSaFRWWE94QVpYN3FRVWJCcXhhQkU2MHdOQQ?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMif0FVX3lxTE5kQzF3T0ZrR1I4NnNuamxQQ3Bub19Lek5MZ0NJZUZ4blA5N0VqaG93U29lMENERjNKVnotNVNETXBxNjJ5RUpHY1FscVc2aHhCaTd3VXdtX09NUEMtVDEzaVI5VGJyZU5RMkF3bG96eTRmSUw5VEYzeWxnY2hhY1U?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9jOGM3TEZvSWY2VG55X2phc05kSXJKZVU0aGxvdXpQWGZGSGdvelNjYkZYb0dIUktpMkhTU2ZUNmgzaThDcG5JdWZMRHptZDRIM012TUtRVE1pSzFWNThlWkdzbFlSaFRWWE94QVpYN3
-
----
-
-### Will humanoid robots be cheaper than a car? - WION
-
-**发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGt4LUF2OXhGS3FsalJuN1pXNnQtbkxxUDUzSFNtenFBblhxR0VJUkpYWHR6N3N6alFaOVVXc0VXV2JoY1ZyY1RCZjM1a3JCUnV0Ykl5M1lON2dQU1ZjWkhnbGFseTE5NnhMQUM2eTRFQUVCZmtINkdCX1JsaGxYNTdXNTZIUkJuZjlXOTN4UG5oZENiN2fSAZsBQVVfeXFMUEREYmljQjdrblVQMU9HR2htbENfdkVvLTduaFhTbzRFaW52SEdsYkhRSkQ5LVFEYWktMzZyMEVpOHhlZjNsa2tXS3ZrYS1HNjR2RjJMRVdRNDlreGkxMEdwcF8yVkxEX1pib0poRUtPU3Iwek9hek54VjkzdF93TU1HbzFNWW1kTTFMXzZxRHU3dFVGSm80UXhaeTg?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGt4LUF2OXhGS3FsalJuN1pXNnQtbkxxUDUzSFNtenFBblhxR0VJUkpYWHR6N3N6alFaOVVXc0VXV2JoY1ZyY1RCZjM1a3JCUnV0Ykl5M1lON2dQU1ZjWkhnbGFseTE5NnhMQUM2eT
+<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5kQzF3T0ZrR1I4NnNuamxQQ3Bub19Lek5MZ0NJZUZ4blA5N0VqaG93U29lMENERjNKVnotNVNETXBxNjJ5RUpHY1FscVc2aHhCaTd3VXdtX09NUEMtVDEzaVI5VGJyZU5RMkF3bG96eT
 
 ---
 
-### US robots will outshine Chinese droids in 2027 - Breakingviews
-
-**发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxON3paYloyWl9zT1JsRUdFa1lwakRSQllXQnRzYmJ5UXpBcGNjX2h1SFNiQ3ZOWWE2aWZCREY1dVhSdk1PMXYyNU1QSXRtZWxzdUQyWGlmSzlqdHM0Qk1VZ2pvS0M5dGhneDFqY0VxSF9wNEN3YVU2SEFtOGVNSlZSbW1lVWlfcWlXSDNheksxNzlWWWhOUGszbUsycE41c1N4NmtEdHRDd2FXdGxRMGc?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxON3paYloyWl9zT1JsRUdFa1lwakRSQllXQnRzYmJ5UXpBcGNjX2h1SFNiQ3ZOWWE2aWZCREY1dVhSdk1PMXYyNU1QSXRtZWxzdUQyWGlmSzlqdHM0Qk1VZ2pvS0M5dGhneDFqY0VxSF
-
----
-
-### Unitree open-sources 300-hour UnifoLM-WBT dataset for G1 humanoid manipulation - news.lavx.hu
+### 扫地机器人小米怎么选？3款机皇差价2000元，2个建议说清+FAQ - 手机新浪网
 
 **发布日期**: 2026-12-19
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzEtZ2M3VnFHcUxRWWlNZzNGWDczTWJuLXA2azBfZ1BVTGFuWFRfUXdfNUpLa1BDUE9NRjdOR1k1WXRzdFNWXzU5OFk4UWRqcFBSNUpvY01HR0k0NDFXQjFqYW5RQXpzXzZ1RXR5MGN0YzdOcHQ0Zi1GbndNLXNsM29nLU1jNjg4VmdjYlo5aUUyMUo2emNJMDFHUDRQSUJOZl9IWTEtRmNBa2c?oc=5)
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LTEtjVk95a0pNWERyR2JtbmNQcEc2RkhsdFB0VzNnekJxOElIU2pSWjFwZTNaUnhRWEhRYV9WNjR0TThHTzMxX2YwU3A0c2gwT0xILWtHTEwyUGJaSlpN?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzEtZ2M3VnFHcUxRWWlNZzNGWDczTWJuLXA2azBfZ1BVTGFuWFRfUXdfNUpLa1BDUE9NRjdOR1k1WXRzdFNWXzU5OFk4UWRqcFBSNUpvY01HR0k0NDFXQjFqYW5RQXpzXzZ1RXR5MG
-
----
-
-## 优必选
-
-### Humanoid robots shown helping trapped miners in cave 'rescue' video — as UBTech's Walker S3 demos its life-saving potential - TechRadar
-
-**发布日期**: 2026-12-14
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMihgJBVV95cUxNRVg0d29Ebl83WS03b3huWk9ob0ZzejluMl91TmNtZmZaWGZCbkhDeVVYaUdTbGVqQlF2bmtib2FoRFV5bjVpMG13cXRfRkJiS29vTXpOR1Q4bnhaUG5pUmhFclY3NmRpeE53bjVjekVVMXYtSEtWR3VtMV9LOVpsMFZvckFHNXN0ekRQbDFVX240bE11T0tJa1VoTm8tclZGM3pSX0QtdnNjZ2JTcjhPRkdDM0RRd1ZNN3RST1JVd3VoclFPdHFwbHRVSG41VHhaTkU5UFpRcHBtdXhpcFNBY2dTWGJiZkhxak9lNDN2WldlTDg3VFdDQUo3SXFBTXVOSWR6VHRR?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxNRVg0d29Ebl83WS03b3huWk9ob0ZzejluMl91TmNtZmZaWGZCbkhDeVVYaUdTbGVqQlF2bmtib2FoRFV5bjVpMG13cXRfRkJiS29vTXpOR1Q4bnhaUG5pUmhFclY3NmRpeE53bjVjek
+<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LTEtjVk95a0pNWERyR2JtbmNQcEc2RkhsdFB0VzNnekJxOElIU2pSWjFwZTNaUnhRWEhRYV9WNjR0TThHTzMxX2YwU3A0c2gwT0xILWtHTEwyUGJaSlpN?oc=5" target="_blank"
 
 ---
 
-### 60 GHz Wireless Link Lets Humanoid Robot Offload AI Workloads - Assembly Magazine
+### 扫地机器人小米怎么选？3款米家扫拖机器人横评，看完不纠结+FAQ - 手机新浪网
 
-**发布日期**: 2026-12-17
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUQ0bm5mMV9qZGVLWGlSM0RPczNoMzhZcy1QUEJ5bmJxbnNSbmQ1MVg3ZDJxNFhHNmdpMnVQeG04ajFONFJDeFRYdkpJdlgtQl9IZ2lnLUFFZ0U0ejJfWXlNU3NCSmRsRThEYkxMaVgwVlBZcEhMYTVRTlhVNF9VdWpFcm9xOGZJUUw3RDAxVjB0RTBBRV9KRVBWajJrWVI3SWNBb0d2YzY?oc=5)
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE56bWp4S2dVREc4cUViR1pLNHEtOXN1bnZzbU1ZU1hGYkRwVGEzcnFZLVRzazRkYXJZUnNxUWtiQ0tBYTNpMzJreWE0dng1VHdzOFgzVFplZElfWTBjSmt3?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUQ0bm5mMV9qZGVLWGlSM0RPczNoMzhZcy1QUEJ5bmJxbnNSbmQ1MVg3ZDJxNFhHNmdpMnVQeG04ajFONFJDeFRYdkpJdlgtQl9IZ2lnLUFFZ0U0ejJfWXlNU3NCSmRsRThEYkxMaV
-
----
-
-### 优必选(09880)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球
-
-**发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TbkJCdl8xSUFuNXBkNGthZFJBSVhwWHNYbHVDR0xCN1F2bUlOeTdJaHF3eUgwNjNMeXNnR1ZGbFUwNGtmRDlhUWhFb3IwRWNadU5MaEV1aWJIalljSUhySThpTF8?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TbkJCdl8xSUFuNXBkNGthZFJBSVhwWHNYbHVDR0xCN1F2bUlOeTdJaHF3eUgwNjNMeXNnR1ZGbFUwNGtmRDlhUWhFb3IwRWNadU5MaEV1aWJIalljSUhySThpTF8?oc=5" target="
+<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE56bWp4S2dVREc4cUViR1pLNHEtOXN1bnZzbU1ZU1hGYkRwVGEzcnFZLVRzazRkYXJZUnNxUWtiQ0tBYTNpMzJreWE0dng1VHdzOFgzVFplZElfWTBjSmt3?oc=5" target="_blank"
 
 ---
 
-### 优必选CFO张钜：人形机器人定价锚转向交付与现金流 - 东方财富
+### 扫地机器人2025新款怎么选？3个维度说清旗舰与千元机差距+FAQ - 手机新浪网
 
-**发布日期**: 2026-12-17
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Yb1dsQ0V3ekM0SGVvOGlRM0lrdG5XZ3dYblFFRVg2QzRwd2oxTk5EeXR5ZC1Jd0w5TUEydGs3LXhaWjVUU3VSZldTOFlvYmFOb3QzY2hzWG9sR2RvZkVYTUxNMA?oc=5)
+**发布日期**: 2026-12-19
+**链接**: [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50YVZjRXJ5bTlTdk01X2piZ0F2aTRhaXNrb0otY1ZZYnNuSjNqaUxfRUVGN253Rmc1RlZZem1PTUxkZVZvYjB2NnpmaHFva1BUb2lVV3FURjlzNmF5enAw?oc=5)
 
-<a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Yb1dsQ0V3ekM0SGVvOGlRM0lrdG5XZ3dYblFFRVg2QzRwd2oxTk5EeXR5ZC1Jd0w5TUEydGs3LXhaWjVUU3VSZldTOFlvYmFOb3QzY2hzWG9sR2RvZkVYTUxNMA?oc=5" target="_
-
----
-
-### 优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架 - 新浪财经
-
-**发布日期**: 2026-12-13
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMif0FVX3lxTE0tMVJsOW42ZklHS2lraE9qV3FpTW0wOXlVUXVrY0xobW1oclU4X045V0RPX3BLbk00dGlXOGxhaklHX2V0djhOaVY5bHA0b3B3c3RibzhpT2xBYUhmWlh4MHN0MHFlQ184eVpCVFkzenNGelRocDRHaUxudk91X0E?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE0tMVJsOW42ZklHS2lraE9qV3FpTW0wOXlVUXVrY0xobW1oclU4X045V0RPX3BLbk00dGlXOGxhaklHX2V0djhOaVY5bHA0b3B3c3RibzhpT2xBYUhmWlh4MHN0MHFlQ184eVpCVFkzen
-
----
-
-### 【百强透视】机器人板块集体走强！图达通（02665.HK）大涨逾12% - Sohu
-
-**发布日期**: 2026-12-18
-**链接**: [查看原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFhzMlYwNzd0N0lybmVQYTRnc242d3F5Mkc5a0U0SW9TdWV5LUF4RUJhWGprV3R2NEJoNEhxWFRUVG1zSWpyVG5XWHRNbXVTSmktYkp3cEg3alZtNmt6WkZ2QTlIaDJSelllOEZiTzNyeGYwRkQ3MkZYaGlFUDU1NlE3ZDZ5d09D?oc=5)
-
-<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFhzMlYwNzd0N0lybmVQYTRnc242d3F5Mkc5a0U0SW9TdWV5LUF4RUJhWGprV3R2NEJoNEhxWFRUVG1zSWpyVG5XWHRNbXVTSmktYkp3cEg3alZtNmt6WkZ2QTlIaDJSelllOEZiTz
-
----
-
-## Industry News
-
-### Boston Dynamics targets 2x speed improvement after Atlas pilot
-
-**发布日期**: 2026-12-18
-**链接**: [查看原文](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)
-
-
-
----
-
-### CreateMe wants to use robots to change how we make clothes, starting with T-shirts
-
-**发布日期**: 2026-12-17
-**链接**: [查看原文](https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/)
-
-
-
----
-
-### Intel’s VP of robotics on how physical AI can move from demos to deployments
-
-**发布日期**: 2026-12-17
-**链接**: [查看原文](https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/)
-
-
-
----
-
-### Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue
-
-**发布日期**: 2026-12-16
-**链接**: [查看原文](https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/)
-
-
-
----
-
-### The best of times, the worst of times: robotics investing in 2026
-
-**发布日期**: 2026-12-16
-**链接**: [查看原文](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/)
-
-
-
----
-
-### Boston Dynamics targets 2x speed improvement after Atlas pilot
-
-**发布日期**: 2026-12-18
-**链接**: [查看原文](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)
-
-
-
----
-
-### CreateMe wants to use robots to change how we make clothes, starting with T-shirts
-
-**发布日期**: 2026-12-17
-**链接**: [查看原文](https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/)
-
-
-
----
-
-### Intel’s VP of robotics on how physical AI can move from demos to deployments
-
-**发布日期**: 2026-12-17
-**链接**: [查看原文](https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/)
-
-
-
----
-
-### Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue
-
-**发布日期**: 2026-12-16
-**链接**: [查看原文](https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/)
-
-
-
----
-
-### The best of times, the worst of times: robotics investing in 2026
-
-**发布日期**: 2026-12-16
-**链接**: [查看原文](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/)
-
-
+<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE50YVZjRXJ5bTlTdk01X2piZ0F2aTRhaXNrb0otY1ZZYnNuSjNqaUxfRUVGN253Rmc1RlZZem1PTUxkZVZvYjB2NnpmaHFva1BUb2lVV3FURjlzNmF5enAw?oc=5" target="_blank"
 
 ---
 
